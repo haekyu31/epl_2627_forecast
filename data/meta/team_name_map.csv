@@ -1,0 +1,21 @@
+fpl_id,fpl_name,fpl_short,football_data_name,color,text_color
+1,Arsenal,ARS,Arsenal,#DB0007,#FFFFFF
+2,Aston Villa,AVL,Aston Villa,#670E36,#FFFFFF
+3,Bournemouth,BOU,Bournemouth,#B50E12,#FFFFFF
+4,Brentford,BRE,Brentford,#C8102E,#FFFFFF
+5,Brighton,BHA,Brighton,#0057B8,#FFFFFF
+6,Chelsea,CHE,Chelsea,#034694,#FFFFFF
+7,Coventry City,COV,Coventry,#59CBE8,#1A1A1A
+8,Crystal Palace,CRY,Crystal Palace,#1B458F,#FFFFFF
+9,Everton,EVE,Everton,#003399,#FFFFFF
+10,Fulham,FUL,Fulham,#FFFFFF,#1A1A1A
+11,Hull City,HUL,Hull,#F5A12D,#1A1A1A
+12,Ipswich Town,IPS,Ipswich,#3A64A3,#FFFFFF
+13,Leeds,LEE,Leeds,#FFCD00,#1D428A
+14,Liverpool,LIV,Liverpool,#C8102E,#FFFFFF
+15,Man City,MCI,Man City,#6CABDD,#1C2C5B
+16,Man Utd,MUN,Man United,#DA291C,#FFFFFF
+17,Newcastle,NEW,Newcastle,#241F20,#FFFFFF
+18,Nott'm Forest,NFO,Nott'm Forest,#B80000,#FFFFFF
+19,Spurs,TOT,Tottenham,#132257,#FFFFFF
+20,Sunderland,SUN,Sunderland,#D3172B,#FFFFFF

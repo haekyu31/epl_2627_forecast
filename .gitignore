@@ -1,0 +1,16 @@
+# 원본 데이터는 재배포하지 않음 → python -m src.download 로 받기 (SOURCES.md)
+data/raw/
+
+# 개인 작업 기록 · 도구 설정 · 캐시
+.superpowers/
+.claude/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# 작업 중 메모
+선수점수_비교_현재vs종합.txt
+
+# 발표 자료 · 수정 기록 (저장소에 올리지 않음)
+발표.html
+예측_수정사항_정리.txt

@@ -1,0 +1,9241 @@
+{
+ "meta": {
+  "collected": "2026-12-10",
+  "gameweek": 14,
+  "n_sims": 10000,
+  "source": "데이터: football-data.co.uk, Fantasy Premier League (2026-12-10 수집, 14라운드 기준)",
+  "played": 140,
+  "remaining": 240,
+  "strength_sd": 0.15
+ },
+ "table": [
+  {
+   "team": "Arsenal",
+   "short": "ARS",
+   "cur_rank": 1,
+   "cur_pts": 31,
+   "played": 14,
+   "gd": 10,
+   "exp_pts": 78.9,
+   "median_rank": 1,
+   "mean_rank": 1.72,
+   "p_title": 0.6124,
+   "p_top4": 0.9609,
+   "p_releg": 0.0,
+   "rank_probs": [
+    0.6124,
+    0.2121,
+    0.0921,
+    0.0443,
+    0.0184,
+    0.0111,
+    0.005,
+    0.0026,
+    0.0012,
+    0.0003,
+    0.0004,
+    0.0001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "attack": 1.166,
+   "defense": 0.588
+  },
+  {
+   "team": "Man City",
+   "short": "MCI",
+   "cur_rank": 2,
+   "cur_pts": 27,
+   "played": 14,
+   "gd": 10,
+   "exp_pts": 71.9,
+   "median_rank": 3,
+   "mean_rank": 3.13,
+   "p_title": 0.2005,
+   "p_top4": 0.7998,
+   "p_releg": 0.0,
+   "rank_probs": [
+    0.2005,
+    0.2853,
+    0.1911,
+    0.1229,
+    0.0725,
+    0.0505,
+    0.0316,
+    0.0222,
+    0.0115,
+    0.006,
+    0.0027,
+    0.0018,
+    0.001,
+    0.0004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "attack": 1.37,
+   "defense": 0.826
+  },
+  {
+   "team": "Brighton",
+   "short": "BHA",
+   "cur_rank": 4,
+   "cur_pts": 24,
+   "played": 14,
+   "gd": 16,
+   "exp_pts": 68.1,
+   "median_rank": 4,
+   "mean_rank": 4.01,
+   "p_title": 0.0935,
+   "p_top4": 0.659,
+   "p_releg": 0.0,
+   "rank_probs": [
+    0.0935,
+    0.1963,
+    0.2097,
+    0.1595,
+    0.1235,
+    0.0812,
+    0.0532,
+    0.0316,
+    0.0219,
+    0.0135,
+    0.007,
+    0.0032,
+    0.0041,
+    0.0009,
+    0.0005,
+    0.0003,
+    0.0001,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "attack": 1.219,
+   "defense": 0.779
+  },
+  {
+   "team": "Liverpool",
+   "short": "LIV",
+   "cur_rank": 3,
+   "cur_pts": 25,
+   "played": 14,
+   "gd": 6,
+   "exp_pts": 64.6,
+   "median_rank": 5,
+   "mean_rank": 5.31,
+   "p_title": 0.04,
+   "p_top4": 0.449,
+   "p_releg": 0.0001,
+   "rank_probs": [
+    0.04,
+    0.1015,
+    0.1438,
+    0.1637,
+    0.1443,
+    0.1149,
+    0.0889,
+    0.071,
+    0.0453,
+    0.0355,
+    0.0225,
+    0.0135,
+    0.0079,
+    0.0044,
+    0.0014,
+    0.0009,
+    0.0004,
+    0.0001,
+    0.0,
+    0.0
+   ],
+   "attack": 1.16,
+   "defense": 0.877
+  },
+  {
+   "team": "Brentford",
+   "short": "BRE",
+   "cur_rank": 6,
+   "cur_pts": 22,
+   "played": 14,
+   "gd": 13,
+   "exp_pts": 62.3,
+   "median_rank": 6,
+   "mean_rank": 5.97,
+   "p_title": 0.023,
+   "p_top4": 0.3568,
+   "p_releg": 0.0004,
+   "rank_probs": [
+    0.023,
+    0.0744,
+    0.1177,
+    0.1417,
+    0.1422,
+    0.1229,
+    0.1078,
+    0.0835,
+    0.0615,
+    0.0434,
+    0.0301,
+    0.0224,
+    0.0122,
+    0.0083,
+    0.004,
+    0.0029,
+    0.0016,
+    0.0004,
+    0.0,
+    0.0
+   ],
+   "attack": 1.183,
+   "defense": 0.923
+  },
+  {
+   "team": "Leeds",
+   "short": "LEE",
+   "cur_rank": 5,
+   "cur_pts": 23,
+   "played": 14,
+   "gd": 7,
+   "exp_pts": 60.3,
+   "median_rank": 6,
+   "mean_rank": 6.86,
+   "p_title": 0.0112,
+   "p_top4": 0.2449,
+   "p_releg": 0.0009,
+   "rank_probs": [
+    0.0112,
+    0.0446,
+    0.0836,
+    0.1055,
+    0.1256,
+    0.1304,
+    0.1208,
+    0.1023,
+    0.0812,
+    0.0612,
+    0.0455,
+    0.0317,
+    0.025,
+    0.0144,
+    0.0103,
+    0.0042,
+    0.0016,
+    0.0007,
+    0.0002,
+    0.0
+   ],
+   "attack": 0.967,
+   "defense": 0.781
+  },
+  {
+   "team": "Bournemouth",
+   "short": "BOU",
+   "cur_rank": 8,
+   "cur_pts": 22,
+   "played": 14,
+   "gd": 3,
+   "exp_pts": 60.1,
+   "median_rank": 7,
+   "mean_rank": 6.92,
+   "p_title": 0.0127,
+   "p_top4": 0.2334,
+   "p_releg": 0.0008,
+   "rank_probs": [
+    0.0127,
+    0.0424,
+    0.0727,
+    0.1056,
+    0.1266,
+    0.1267,
+    0.126,
+    0.1058,
+    0.0827,
+    0.067,
+    0.0456,
+    0.0347,
+    0.023,
+    0.0149,
+    0.0064,
+    0.0037,
+    0.0027,
+    0.0004,
+    0.0002,
+    0.0002
+   ],
+   "attack": 1.128,
+   "defense": 0.901
+  },
+  {
+   "team": "Chelsea",
+   "short": "CHE",
+   "cur_rank": 7,
+   "cur_pts": 22,
+   "played": 14,
+   "gd": 3,
+   "exp_pts": 56.6,
+   "median_rank": 8,
+   "mean_rank": 8.45,
+   "p_title": 0.0042,
+   "p_top4": 0.127,
+   "p_releg": 0.0045,
+   "rank_probs": [
+    0.0042,
+    0.0219,
+    0.041,
+    0.0599,
+    0.0849,
+    0.1021,
+    0.1064,
+    0.1106,
+    0.1066,
+    0.0919,
+    0.0772,
+    0.0616,
+    0.0455,
+    0.0327,
+    0.0226,
+    0.0158,
+    0.0106,
+    0.0033,
+    0.001,
+    0.0002
+   ],
+   "attack": 1.151,
+   "defense": 1.098
+  },
+  {
+   "team": "Tottenham",
+   "short": "TOT",
+   "cur_rank": 10,
+   "cur_pts": 20,
+   "played": 14,
+   "gd": 3,
+   "exp_pts": 52.8,
+   "median_rank": 10,
+   "mean_rank": 9.98,
+   "p_title": 0.001,
+   "p_top4": 0.0511,
+   "p_releg": 0.0122,
+   "rank_probs": [
+    0.001,
+    0.0078,
+    0.0163,
+    0.026,
+    0.0445,
+    0.0665,
+    0.0827,
+    0.1019,
+    0.1091,
+    0.108,
+    0.1022,
+    0.0913,
+    0.0809,
+    0.0649,
+    0.0412,
+    0.0283,
+    0.0152,
+    0.0085,
+    0.0031,
+    0.0006
+   ],
+   "attack": 0.87,
+   "defense": 0.802
+  },
+  {
+   "team": "Hull",
+   "short": "HUL",
+   "cur_rank": 9,
+   "cur_pts": 21,
+   "played": 14,
+   "gd": 5,
+   "exp_pts": 52.8,
+   "median_rank": 10,
+   "mean_rank": 9.98,
+   "p_title": 0.0009,
+   "p_top4": 0.0498,
+   "p_releg": 0.0107,
+   "rank_probs": [
+    0.0009,
+    0.0065,
+    0.0143,
+    0.0281,
+    0.0428,
+    0.0619,
+    0.0836,
+    0.1013,
+    0.1144,
+    0.1132,
+    0.1044,
+    0.0967,
+    0.0747,
+    0.0591,
+    0.0443,
+    0.0291,
+    0.014,
+    0.0072,
+    0.0031,
+    0.0004
+   ],
+   "attack": 0.855,
+   "defense": 0.865
+  },
+  {
+   "team": "Aston Villa",
+   "short": "AVL",
+   "cur_rank": 11,
+   "cur_pts": 19,
+   "played": 14,
+   "gd": -2,
+   "exp_pts": 50.6,
+   "median_rank": 11,
+   "mean_rank": 11.05,
+   "p_title": 0.0004,
+   "p_top4": 0.0327,
+   "p_releg": 0.0281,
+   "rank_probs": [
+    0.0004,
+    0.0036,
+    0.0096,
+    0.0191,
+    0.0287,
+    0.0449,
+    0.0628,
+    0.0733,
+    0.0917,
+    0.1009,
+    0.1114,
+    0.0978,
+    0.0987,
+    0.0816,
+    0.0684,
+    0.0472,
+    0.0318,
+    0.0185,
+    0.0077,
+    0.0019
+   ],
+   "attack": 1.044,
+   "defense": 1.094
+  },
+  {
+   "team": "Newcastle",
+   "short": "NEW",
+   "cur_rank": 12,
+   "cur_pts": 19,
+   "played": 14,
+   "gd": -2,
+   "exp_pts": 48.3,
+   "median_rank": 12,
+   "mean_rank": 12.08,
+   "p_title": 0.0,
+   "p_top4": 0.0128,
+   "p_releg": 0.045,
+   "rank_probs": [
+    0.0,
+    0.0018,
+    0.0032,
+    0.0078,
+    0.0171,
+    0.0308,
+    0.0403,
+    0.0551,
+    0.0743,
+    0.0886,
+    0.0989,
+    0.1112,
+    0.1125,
+    0.1028,
+    0.0899,
+    0.0692,
+    0.0515,
+    0.0295,
+    0.0124,
+    0.0031
+   ],
+   "attack": 0.918,
+   "defense": 1.056
+  },
+  {
+   "team": "Everton",
+   "short": "EVE",
+   "cur_rank": 13,
+   "cur_pts": 18,
+   "played": 14,
+   "gd": -3,
+   "exp_pts": 47.2,
+   "median_rank": 13,
+   "mean_rank": 12.57,
+   "p_title": 0.0001,
+   "p_top4": 0.0105,
+   "p_releg": 0.0663,
+   "rank_probs": [
+    0.0001,
+    0.0008,
+    0.0025,
+    0.0071,
+    0.0126,
+    0.0214,
+    0.0323,
+    0.0464,
+    0.068,
+    0.08,
+    0.0924,
+    0.1089,
+    0.1126,
+    0.1115,
+    0.1001,
+    0.0741,
+    0.0629,
+    0.0391,
+    0.0221,
+    0.0051
+   ],
+   "attack": 0.883,
+   "defense": 1.016
+  },
+  {
+   "team": "Nott'm Forest",
+   "short": "NFO",
+   "cur_rank": 15,
+   "cur_pts": 14,
+   "played": 14,
+   "gd": -5,
+   "exp_pts": 46.4,
+   "median_rank": 13,
+   "mean_rank": 12.86,
+   "p_title": 0.0001,
+   "p_top4": 0.0064,
+   "p_releg": 0.0807,
+   "rank_probs": [
+    0.0001,
+    0.0006,
+    0.0012,
+    0.0045,
+    0.009,
+    0.019,
+    0.0306,
+    0.0489,
+    0.0583,
+    0.0749,
+    0.0942,
+    0.1014,
+    0.1087,
+    0.1058,
+    0.1044,
+    0.0896,
+    0.0681,
+    0.0443,
+    0.0261,
+    0.0103
+   ],
+   "attack": 0.878,
+   "defense": 0.936
+  },
+  {
+   "team": "Fulham",
+   "short": "FUL",
+   "cur_rank": 16,
+   "cur_pts": 13,
+   "played": 14,
+   "gd": -3,
+   "exp_pts": 42.8,
+   "median_rank": 15,
+   "mean_rank": 14.33,
+   "p_title": 0.0,
+   "p_top4": 0.0034,
+   "p_releg": 0.1572,
+   "rank_probs": [
+    0.0,
+    0.0003,
+    0.0007,
+    0.0024,
+    0.0037,
+    0.0073,
+    0.0127,
+    0.0211,
+    0.0299,
+    0.05,
+    0.0623,
+    0.0785,
+    0.0894,
+    0.1161,
+    0.1275,
+    0.1313,
+    0.1096,
+    0.0791,
+    0.0531,
+    0.025
+   ],
+   "attack": 0.863,
+   "defense": 0.965
+  },
+  {
+   "team": "Man United",
+   "short": "MUN",
+   "cur_rank": 19,
+   "cur_pts": 11,
+   "played": 14,
+   "gd": -12,
+   "exp_pts": 40.0,
+   "median_rank": 16,
+   "mean_rank": 15.51,
+   "p_title": 0.0,
+   "p_top4": 0.0016,
+   "p_releg": 0.3105,
+   "rank_probs": [
+    0.0,
+    0.0001,
+    0.0002,
+    0.0013,
+    0.0025,
+    0.0047,
+    0.008,
+    0.0108,
+    0.0204,
+    0.0271,
+    0.0427,
+    0.0579,
+    0.0682,
+    0.0862,
+    0.1071,
+    0.1248,
+    0.1275,
+    0.1324,
+    0.1069,
+    0.0712
+   ],
+   "attack": 1.112,
+   "defense": 1.33
+  },
+  {
+   "team": "Sunderland",
+   "short": "SUN",
+   "cur_rank": 18,
+   "cur_pts": 12,
+   "played": 14,
+   "gd": -11,
+   "exp_pts": 38.5,
+   "median_rank": 17,
+   "mean_rank": 16.12,
+   "p_title": 0.0,
+   "p_top4": 0.0004,
+   "p_releg": 0.3661,
+   "rank_probs": [
+    0.0,
+    0.0,
+    0.0002,
+    0.0002,
+    0.0004,
+    0.002,
+    0.0046,
+    0.0067,
+    0.0113,
+    0.0191,
+    0.0288,
+    0.0412,
+    0.0578,
+    0.0775,
+    0.106,
+    0.1278,
+    0.1503,
+    0.1519,
+    0.1333,
+    0.0809
+   ],
+   "attack": 0.728,
+   "defense": 1.057
+  },
+  {
+   "team": "Coventry",
+   "short": "COV",
+   "cur_rank": 14,
+   "cur_pts": 15,
+   "played": 14,
+   "gd": -11,
+   "exp_pts": 37.0,
+   "median_rank": 17,
+   "mean_rank": 16.75,
+   "p_title": 0.0,
+   "p_top4": 0.0004,
+   "p_releg": 0.4662,
+   "rank_probs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0004,
+    0.0005,
+    0.0013,
+    0.002,
+    0.0031,
+    0.007,
+    0.0123,
+    0.0202,
+    0.0271,
+    0.0418,
+    0.0624,
+    0.0857,
+    0.1188,
+    0.1512,
+    0.1785,
+    0.1705,
+    0.1172
+   ],
+   "attack": 0.783,
+   "defense": 1.257
+  },
+  {
+   "team": "Ipswich",
+   "short": "IPS",
+   "cur_rank": 17,
+   "cur_pts": 12,
+   "played": 14,
+   "gd": -10,
+   "exp_pts": 33.7,
+   "median_rank": 18,
+   "mean_rank": 17.72,
+   "p_title": 0.0,
+   "p_top4": 0.0001,
+   "p_releg": 0.644,
+   "rank_probs": [
+    0.0,
+    0.0,
+    0.0001,
+    0.0,
+    0.0002,
+    0.0003,
+    0.0005,
+    0.0017,
+    0.0024,
+    0.0053,
+    0.0095,
+    0.0141,
+    0.025,
+    0.0383,
+    0.0528,
+    0.0834,
+    0.1224,
+    0.1764,
+    0.242,
+    0.2256
+   ],
+   "attack": 0.849,
+   "defense": 1.396
+  },
+  {
+   "team": "Crystal Palace",
+   "short": "CRY",
+   "cur_rank": 20,
+   "cur_pts": 8,
+   "played": 14,
+   "gd": -17,
+   "exp_pts": 29.9,
+   "median_rank": 19,
+   "mean_rank": 18.68,
+   "p_title": 0.0,
+   "p_top4": 0.0,
+   "p_releg": 0.8063,
+   "rank_probs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.0002,
+    0.0001,
+    0.0013,
+    0.0018,
+    0.002,
+    0.0049,
+    0.011,
+    0.0178,
+    0.0274,
+    0.0486,
+    0.0785,
+    0.1297,
+    0.2183,
+    0.4583
+   ],
+   "attack": 0.875,
+   "defense": 1.452
+  }
+ ],
+ "positions": {
+  "Arsenal": {
+   "GKP": {
+    "prod90": 0.9479,
+    "top_share": 0.9841,
+    "unavail_share": 0.0,
+    "age_w": 31.3,
+    "need": -0.55
+   },
+   "DEF": {
+    "prod90": 0.9507,
+    "top_share": 0.2552,
+    "unavail_share": 0.0,
+    "age_w": 27.3,
+    "need": -0.744
+   },
+   "MID": {
+    "prod90": 0.3826,
+    "top_share": 0.1778,
+    "unavail_share": 0.1104,
+    "age_w": 26.6,
+    "need": -0.613
+   },
+   "FWD": {
+    "prod90": 0.4687,
+    "top_share": 0.7496,
+    "unavail_share": 0.0,
+    "age_w": 27.8,
+    "need": 0.161
+   }
+  },
+  "Aston Villa": {
+   "GKP": {
+    "prod90": 1.5986,
+    "top_share": 0.9286,
+    "unavail_share": 0.0,
+    "age_w": 25.1,
+    "need": -0.005
+   },
+   "DEF": {
+    "prod90": 1.5826,
+    "top_share": 0.2284,
+    "unavail_share": 0.0308,
+    "age_w": 29.1,
+    "need": 0.172
+   },
+   "MID": {
+    "prod90": 0.2759,
+    "top_share": 0.1782,
+    "unavail_share": 0.0,
+    "age_w": 26.8,
+    "need": -0.216
+   },
+   "FWD": {
+    "prod90": 0.5093,
+    "top_share": 0.8682,
+    "unavail_share": 0.0,
+    "age_w": 25.2,
+    "need": -0.034
+   }
+  },
+  "Bournemouth": {
+   "GKP": {
+    "prod90": 1.205,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 27.2,
+    "need": -0.327
+   },
+   "DEF": {
+    "prod90": 1.2102,
+    "top_share": 0.2521,
+    "unavail_share": 0.0036,
+    "age_w": 27.0,
+    "need": -0.446
+   },
+   "MID": {
+    "prod90": 0.3585,
+    "top_share": 0.1884,
+    "unavail_share": 0.0027,
+    "age_w": 26.1,
+    "need": -0.716
+   },
+   "FWD": {
+    "prod90": 0.5685,
+    "top_share": 0.9182,
+    "unavail_share": 0.0,
+    "age_w": 26.8,
+    "need": -0.035
+   }
+  },
+  "Brentford": {
+   "GKP": {
+    "prod90": 1.6193,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 28.0,
+    "need": 0.269
+   },
+   "DEF": {
+    "prod90": 1.6203,
+    "top_share": 0.3023,
+    "unavail_share": 0.1423,
+    "age_w": 24.9,
+    "need": 0.5
+   },
+   "MID": {
+    "prod90": 0.3138,
+    "top_share": 0.1607,
+    "unavail_share": 0.0,
+    "age_w": 26.1,
+    "need": -0.659
+   },
+   "FWD": {
+    "prod90": 0.6275,
+    "top_share": 0.8212,
+    "unavail_share": 0.1788,
+    "age_w": 27.1,
+    "need": -0.015
+   }
+  },
+  "Brighton": {
+   "GKP": {
+    "prod90": 1.3957,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.3,
+    "need": -0.178
+   },
+   "DEF": {
+    "prod90": 1.415,
+    "top_share": 0.1918,
+    "unavail_share": 0.1341,
+    "age_w": 26.8,
+    "need": -0.325
+   },
+   "MID": {
+    "prod90": 0.3959,
+    "top_share": 0.2492,
+    "unavail_share": 0.2319,
+    "age_w": 25.9,
+    "need": -0.058
+   },
+   "FWD": {
+    "prod90": 0.4384,
+    "top_share": 0.6581,
+    "unavail_share": 0.0,
+    "age_w": 21.3,
+    "need": -0.331
+   }
+  },
+  "Chelsea": {
+   "GKP": {
+    "prod90": 1.5105,
+    "top_share": 0.7562,
+    "unavail_share": 0.0,
+    "age_w": 31.1,
+    "need": -0.219
+   },
+   "DEF": {
+    "prod90": 1.4945,
+    "top_share": 0.1995,
+    "unavail_share": 0.2543,
+    "age_w": 24.4,
+    "need": -0.172
+   },
+   "MID": {
+    "prod90": 0.2993,
+    "top_share": 0.199,
+    "unavail_share": 0.0,
+    "age_w": 25.6,
+    "need": -0.389
+   },
+   "FWD": {
+    "prod90": 0.6235,
+    "top_share": 0.5098,
+    "unavail_share": 0.5098,
+    "age_w": 27.8,
+    "need": 0.231
+   }
+  },
+  "Coventry": {
+   "GKP": {
+    "prod90": 1.6414,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 25.4,
+    "need": 0.199
+   },
+   "DEF": {
+    "prod90": 1.6916,
+    "top_share": 0.2143,
+    "unavail_share": 0.0675,
+    "age_w": 27.0,
+    "need": 0.067
+   },
+   "MID": {
+    "prod90": 0.2024,
+    "top_share": 0.1942,
+    "unavail_share": 0.1183,
+    "age_w": 27.3,
+    "need": 0.631
+   },
+   "FWD": {
+    "prod90": 0.3677,
+    "top_share": 0.4144,
+    "unavail_share": 0.2846,
+    "age_w": 26.4,
+    "need": 0.454
+   }
+  },
+  "Crystal Palace": {
+   "GKP": {
+    "prod90": 2.0721,
+    "top_share": 0.6429,
+    "unavail_share": 0.0,
+    "age_w": 31.2,
+    "need": 0.335
+   },
+   "DEF": {
+    "prod90": 2.0755,
+    "top_share": 0.2204,
+    "unavail_share": 0.2377,
+    "age_w": 25.3,
+    "need": 0.788
+   },
+   "MID": {
+    "prod90": 0.2276,
+    "top_share": 0.2339,
+    "unavail_share": 0.0028,
+    "age_w": 26.4,
+    "need": 0.386
+   },
+   "FWD": {
+    "prod90": 0.6186,
+    "top_share": 0.5325,
+    "unavail_share": 0.0,
+    "age_w": 27.6,
+    "need": -0.525
+   }
+  },
+  "Everton": {
+   "GKP": {
+    "prod90": 1.5464,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 32.8,
+    "need": 0.351
+   },
+   "DEF": {
+    "prod90": 1.5434,
+    "top_share": 0.2614,
+    "unavail_share": 0.0,
+    "age_w": 28.5,
+    "need": 0.208
+   },
+   "MID": {
+    "prod90": 0.2248,
+    "top_share": 0.1841,
+    "unavail_share": 0.0015,
+    "age_w": 24.9,
+    "need": -0.203
+   },
+   "FWD": {
+    "prod90": 0.7436,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.1,
+    "need": -0.678
+   }
+  },
+  "Fulham": {
+   "GKP": {
+    "prod90": 1.4771,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 34.8,
+    "need": 0.334
+   },
+   "DEF": {
+    "prod90": 1.4579,
+    "top_share": 0.2419,
+    "unavail_share": 0.3555,
+    "age_w": 28.3,
+    "need": 0.701
+   },
+   "MID": {
+    "prod90": 0.2915,
+    "top_share": 0.183,
+    "unavail_share": 0.3526,
+    "age_w": 25.1,
+    "need": 0.172
+   },
+   "FWD": {
+    "prod90": 0.5102,
+    "top_share": 0.6796,
+    "unavail_share": 0.0,
+    "age_w": 23.6,
+    "need": -0.347
+   }
+  },
+  "Hull": {
+   "GKP": {
+    "prod90": 1.46,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.1,
+    "need": -0.099
+   },
+   "DEF": {
+    "prod90": 1.4661,
+    "top_share": 0.2122,
+    "unavail_share": 0.0009,
+    "age_w": 28.7,
+    "need": -0.205
+   },
+   "MID": {
+    "prod90": 0.2202,
+    "top_share": 0.2201,
+    "unavail_share": 0.2435,
+    "age_w": 26.2,
+    "need": 0.798
+   },
+   "FWD": {
+    "prod90": 0.3441,
+    "top_share": 0.9387,
+    "unavail_share": 0.0,
+    "age_w": 29.9,
+    "need": 0.892
+   }
+  },
+  "Ipswich": {
+   "GKP": {
+    "prod90": 1.9686,
+    "top_share": 0.7143,
+    "unavail_share": 0.0,
+    "age_w": 29.9,
+    "need": 0.277
+   },
+   "DEF": {
+    "prod90": 1.9994,
+    "top_share": 0.2368,
+    "unavail_share": 0.0201,
+    "age_w": 26.9,
+    "need": 0.506
+   },
+   "MID": {
+    "prod90": 0.2011,
+    "top_share": 0.1972,
+    "unavail_share": 0.1478,
+    "age_w": 26.3,
+    "need": 0.556
+   },
+   "FWD": {
+    "prod90": 0.4837,
+    "top_share": 0.6699,
+    "unavail_share": 0.0,
+    "age_w": 24.5,
+    "need": -0.211
+   }
+  },
+  "Leeds": {
+   "GKP": {
+    "prod90": 1.0886,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.2,
+    "need": -0.6
+   },
+   "DEF": {
+    "prod90": 1.0468,
+    "top_share": 0.2074,
+    "unavail_share": 0.0,
+    "age_w": 27.3,
+    "need": -0.935
+   },
+   "MID": {
+    "prod90": 0.2,
+    "top_share": 0.2504,
+    "unavail_share": 0.1781,
+    "age_w": 27.5,
+    "need": 1.208
+   },
+   "FWD": {
+    "prod90": 0.5513,
+    "top_share": 0.8321,
+    "unavail_share": 0.0,
+    "age_w": 29.4,
+    "need": 0.126
+   }
+  },
+  "Liverpool": {
+   "GKP": {
+    "prod90": 1.2871,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 34.2,
+    "need": 0.053
+   },
+   "DEF": {
+    "prod90": 1.3039,
+    "top_share": 0.2529,
+    "unavail_share": 0.0,
+    "age_w": 27.1,
+    "need": -0.316
+   },
+   "MID": {
+    "prod90": 0.386,
+    "top_share": 0.1775,
+    "unavail_share": 0.3355,
+    "age_w": 24.5,
+    "need": -0.528
+   },
+   "FWD": {
+    "prod90": 0.6821,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 27.2,
+    "need": -0.261
+   }
+  },
+  "Man City": {
+   "GKP": {
+    "prod90": 1.295,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 27.8,
+    "need": -0.181
+   },
+   "DEF": {
+    "prod90": 1.2884,
+    "top_share": 0.2027,
+    "unavail_share": 0.0,
+    "age_w": 25.9,
+    "need": -0.796
+   },
+   "MID": {
+    "prod90": 0.3786,
+    "top_share": 0.185,
+    "unavail_share": 0.0283,
+    "age_w": 25.1,
+    "need": -0.966
+   },
+   "FWD": {
+    "prod90": 0.7804,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 26.4,
+    "need": -0.618
+   }
+  },
+  "Man United": {
+   "GKP": {
+    "prod90": 1.9857,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.4,
+    "need": 0.628
+   },
+   "DEF": {
+    "prod90": 2.0229,
+    "top_share": 0.2215,
+    "unavail_share": 0.289,
+    "age_w": 28.5,
+    "need": 1.182
+   },
+   "MID": {
+    "prod90": 0.399,
+    "top_share": 0.1636,
+    "unavail_share": 0.198,
+    "age_w": 26.9,
+    "need": -0.574
+   },
+   "FWD": {
+    "prod90": 0.5003,
+    "top_share": 0.7979,
+    "unavail_share": 0.2021,
+    "age_w": 25.1,
+    "need": 0.228
+   }
+  },
+  "Newcastle": {
+   "GKP": {
+    "prod90": 1.6036,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 24.4,
+    "need": 0.109
+   },
+   "DEF": {
+    "prod90": 1.641,
+    "top_share": 0.2632,
+    "unavail_share": 0.2042,
+    "age_w": 26.2,
+    "need": 0.531
+   },
+   "MID": {
+    "prod90": 0.2455,
+    "top_share": 0.2086,
+    "unavail_share": 0.0623,
+    "age_w": 25.8,
+    "need": 0.143
+   },
+   "FWD": {
+    "prod90": 0.2969,
+    "top_share": 0.4374,
+    "unavail_share": 0.0,
+    "age_w": 26.1,
+    "need": 0.227
+   }
+  },
+  "Nott'm Forest": {
+   "GKP": {
+    "prod90": 1.3286,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 34.8,
+    "need": 0.133
+   },
+   "DEF": {
+    "prod90": 1.3365,
+    "top_share": 0.1994,
+    "unavail_share": 0.0,
+    "age_w": 26.0,
+    "need": -0.751
+   },
+   "MID": {
+    "prod90": 0.351,
+    "top_share": 0.2542,
+    "unavail_share": 0.2322,
+    "age_w": 27.0,
+    "need": 0.41
+   },
+   "FWD": {
+    "prod90": 0.4196,
+    "top_share": 0.535,
+    "unavail_share": 0.0,
+    "age_w": 25.8,
+    "need": -0.063
+   }
+  },
+  "Sunderland": {
+   "GKP": {
+    "prod90": 1.6286,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 23.9,
+    "need": 0.123
+   },
+   "DEF": {
+    "prod90": 1.6106,
+    "top_share": 0.196,
+    "unavail_share": 0.2202,
+    "age_w": 29.8,
+    "need": 0.465
+   },
+   "MID": {
+    "prod90": 0.2257,
+    "top_share": 0.2248,
+    "unavail_share": 0.3584,
+    "age_w": 24.6,
+    "need": 0.762
+   },
+   "FWD": {
+    "prod90": 0.548,
+    "top_share": 0.5107,
+    "unavail_share": 0.5107,
+    "age_w": 25.5,
+    "need": 0.288
+   }
+  },
+  "Tottenham": {
+   "GKP": {
+    "prod90": 1.0621,
+    "top_share": 1.0,
+    "unavail_share": 0.0,
+    "age_w": 23.7,
+    "need": -0.652
+   },
+   "DEF": {
+    "prod90": 1.0333,
+    "top_share": 0.2772,
+    "unavail_share": 0.0,
+    "age_w": 27.8,
+    "need": -0.433
+   },
+   "MID": {
+    "prod90": 0.2478,
+    "top_share": 0.1783,
+    "unavail_share": 0.1318,
+    "age_w": 24.6,
+    "need": -0.144
+   },
+   "FWD": {
+    "prod90": 0.2954,
+    "top_share": 0.5329,
+    "unavail_share": 0.0,
+    "age_w": 28.5,
+    "need": 0.512
+   }
+  }
+ },
+ "league_avg": {
+  "DEF": {
+   "prod90": 1.4895,
+   "top_share": 0.2318,
+   "unavail_share": 0.098,
+   "age_w": 27.1276
+  },
+  "FWD": {
+   "prod90": 0.5189,
+   "top_share": 0.7203,
+   "unavail_share": 0.0843,
+   "age_w": 26.3114
+  },
+  "GKP": {
+   "prod90": 1.4861,
+   "top_share": 0.9513,
+   "unavail_share": 0.0,
+   "age_w": 28.1302
+  },
+  "MID": {
+   "prod90": 0.2913,
+   "top_share": 0.2004,
+   "unavail_share": 0.1368,
+   "age_w": 25.9633
+  }
+ },
+ "needs": {
+  "Arsenal": [
+   "FWD",
+   "MID"
+  ],
+  "Aston Villa": [
+   "DEF",
+   "FWD"
+  ],
+  "Bournemouth": [
+   "FWD",
+   "DEF"
+  ],
+  "Brentford": [
+   "DEF",
+   "FWD"
+  ],
+  "Brighton": [
+   "MID",
+   "DEF"
+  ],
+  "Chelsea": [
+   "FWD",
+   "DEF"
+  ],
+  "Coventry": [
+   "MID",
+   "FWD"
+  ],
+  "Crystal Palace": [
+   "DEF",
+   "MID"
+  ],
+  "Everton": [
+   "DEF",
+   "MID"
+  ],
+  "Fulham": [
+   "DEF",
+   "MID"
+  ],
+  "Hull": [
+   "FWD",
+   "MID"
+  ],
+  "Ipswich": [
+   "MID",
+   "DEF"
+  ],
+  "Leeds": [
+   "MID",
+   "FWD"
+  ],
+  "Liverpool": [
+   "FWD",
+   "DEF"
+  ],
+  "Man City": [
+   "FWD",
+   "DEF"
+  ],
+  "Man United": [
+   "DEF",
+   "FWD"
+  ],
+  "Newcastle": [
+   "DEF",
+   "FWD"
+  ],
+  "Nott'm Forest": [
+   "MID",
+   "FWD"
+  ],
+  "Sunderland": [
+   "MID",
+   "DEF"
+  ],
+  "Tottenham": [
+   "FWD",
+   "MID"
+  ]
+ },
+ "whatif": {
+  "Arsenal": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 1,
+   "mean_rank": 1.72,
+   "p_top4": 0.9609,
+   "p_releg": 0.0,
+   "exp_pts": 78.9
+  },
+  "Aston Villa": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": true,
+   "median_rank": 10,
+   "mean_rank": 10.21,
+   "p_top4": 0.05,
+   "p_releg": 0.0152,
+   "exp_pts": 52.5
+  },
+  "Bournemouth": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 7,
+   "mean_rank": 6.92,
+   "p_top4": 0.2334,
+   "p_releg": 0.0008,
+   "exp_pts": 60.1
+  },
+  "Brentford": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": false,
+   "median_rank": 6,
+   "mean_rank": 5.97,
+   "p_top4": 0.3568,
+   "p_releg": 0.0004,
+   "exp_pts": 62.3
+  },
+  "Brighton": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 4,
+   "mean_rank": 4.01,
+   "p_top4": 0.659,
+   "p_releg": 0.0,
+   "exp_pts": 68.1
+  },
+  "Chelsea": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 8,
+   "mean_rank": 8.45,
+   "p_top4": 0.127,
+   "p_releg": 0.0045,
+   "exp_pts": 56.6
+  },
+  "Coventry": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 16,
+   "mean_rank": 15.0,
+   "p_top4": 0.0025,
+   "p_releg": 0.2542,
+   "exp_pts": 41.7
+  },
+  "Crystal Palace": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": true,
+   "median_rank": 17,
+   "mean_rank": 16.51,
+   "p_top4": 0.0004,
+   "p_releg": 0.4449,
+   "exp_pts": 37.7
+  },
+  "Everton": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": true,
+   "median_rank": 13,
+   "mean_rank": 12.42,
+   "p_top4": 0.0114,
+   "p_releg": 0.0604,
+   "exp_pts": 47.5
+  },
+  "Fulham": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": false,
+   "median_rank": 15,
+   "mean_rank": 14.33,
+   "p_top4": 0.0034,
+   "p_releg": 0.1572,
+   "exp_pts": 42.8
+  },
+  "Hull": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 8,
+   "mean_rank": 8.57,
+   "p_top4": 0.1103,
+   "p_releg": 0.0043,
+   "exp_pts": 56.1
+  },
+  "Ipswich": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 17,
+   "mean_rank": 16.75,
+   "p_top4": 0.0007,
+   "p_releg": 0.4823,
+   "exp_pts": 36.8
+  },
+  "Leeds": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 6,
+   "mean_rank": 6.58,
+   "p_top4": 0.2766,
+   "p_releg": 0.0007,
+   "exp_pts": 61.0
+  },
+  "Liverpool": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 5,
+   "mean_rank": 5.31,
+   "p_top4": 0.449,
+   "p_releg": 0.0001,
+   "exp_pts": 64.6
+  },
+  "Man City": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": false,
+   "median_rank": 3,
+   "mean_rank": 3.13,
+   "p_top4": 0.7998,
+   "p_releg": 0.0,
+   "exp_pts": 71.9
+  },
+  "Man United": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": true,
+   "median_rank": 13,
+   "mean_rank": 13.07,
+   "p_top4": 0.0096,
+   "p_releg": 0.1026,
+   "exp_pts": 46.1
+  },
+  "Newcastle": {
+   "pos": "DEF",
+   "line": "defense",
+   "changed": true,
+   "median_rank": 12,
+   "mean_rank": 11.58,
+   "p_top4": 0.0191,
+   "p_releg": 0.0328,
+   "exp_pts": 49.5
+  },
+  "Nott'm Forest": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 12,
+   "mean_rank": 11.64,
+   "p_top4": 0.0182,
+   "p_releg": 0.0442,
+   "exp_pts": 49.2
+  },
+  "Sunderland": {
+   "pos": "MID",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 14,
+   "mean_rank": 13.55,
+   "p_top4": 0.0057,
+   "p_releg": 0.1288,
+   "exp_pts": 45.1
+  },
+  "Tottenham": {
+   "pos": "FWD",
+   "line": "attack",
+   "changed": true,
+   "median_rank": 9,
+   "mean_rank": 8.7,
+   "p_top4": 0.109,
+   "p_releg": 0.0057,
+   "exp_pts": 55.8
+  }
+ },
+ "recruits": {
+  "Arsenal": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 1.72,
+    "exp_pts": 78.9,
+    "p_top4": 0.9609,
+    "p_releg": 0.0
+   },
+   "replaced": {
+    "id": 26,
+    "name": "Havertz",
+    "xgi90": 0.39190573770491804
+   },
+   "list": [
+    {
+     "id": 106,
+     "name": "Thiago",
+     "team": "Brentford",
+     "pos": "FWD",
+     "metric": 0.66,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 1.6,
+     "exp_pts": 80.0,
+     "p_top4": 0.9701,
+     "p_releg": 0.0,
+     "d_pts": 1.1
+    },
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "team": "Fulham",
+     "pos": "FWD",
+     "metric": 0.48,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 1.68,
+     "exp_pts": 79.3,
+     "p_top4": 0.9641,
+     "p_releg": 0.0,
+     "d_pts": 0.4
+    },
+    {
+     "id": 553,
+     "name": "Isidor",
+     "team": "Sunderland",
+     "pos": "FWD",
+     "metric": 0.47,
+     "share": 0.47,
+     "move": "높음",
+     "mean_rank": 1.68,
+     "exp_pts": 79.3,
+     "p_top4": 0.9638,
+     "p_releg": 0.0,
+     "d_pts": 0.4
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 1.72,
+      "exp_pts": 78.9,
+      "p_top4": 0.9609,
+      "p_releg": 0.0
+     },
+     "replaced": {
+      "id": 7,
+      "name": "Lewis-Skelly",
+      "xgi90": 0.162
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 1.59,
+       "exp_pts": 80.2,
+       "p_top4": 0.9715,
+       "p_releg": 0.0,
+       "d_pts": 1.3
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 1.58,
+       "exp_pts": 80.2,
+       "p_top4": 0.9718,
+       "p_releg": 0.0,
+       "d_pts": 1.3
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 1.46,
+       "exp_pts": 81.5,
+       "p_top4": 0.9815,
+       "p_releg": 0.0,
+       "d_pts": 2.6
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Aston Villa": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 11.05,
+    "exp_pts": 50.6,
+    "p_top4": 0.0327,
+    "p_releg": 0.0281
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 586,
+     "name": "Mendy",
+     "team": "Hull",
+     "pos": "DEF",
+     "metric": 85.8,
+     "share": 0.71,
+     "move": "보통",
+     "mean_rank": 10.44,
+     "exp_pts": 52.0,
+     "p_top4": 0.0441,
+     "p_releg": 0.0173,
+     "d_pts": 1.4
+    },
+    {
+     "id": 650,
+     "name": "Affengruber",
+     "team": "Fulham",
+     "pos": "DEF",
+     "metric": 83.2,
+     "share": 0.79,
+     "move": "보통",
+     "mean_rank": 10.44,
+     "exp_pts": 52.0,
+     "p_top4": 0.0441,
+     "p_releg": 0.0173,
+     "d_pts": 1.4
+    },
+    {
+     "id": 229,
+     "name": "Tarkowski",
+     "team": "Everton",
+     "pos": "DEF",
+     "metric": 81.4,
+     "share": 0.76,
+     "move": "보통",
+     "mean_rank": 10.44,
+     "exp_pts": 52.0,
+     "p_top4": 0.0441,
+     "p_releg": 0.0173,
+     "d_pts": 1.4
+    }
+   ],
+   "mode": "approx",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 11.05,
+      "exp_pts": 50.6,
+      "p_top4": 0.0327,
+      "p_releg": 0.0281
+     },
+     "replaced": {
+      "id": 166,
+      "name": "N.Jackson",
+      "xgi90": 0.48303571428571435
+     },
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 10.6,
+       "exp_pts": 51.6,
+       "p_top4": 0.0431,
+       "p_releg": 0.0206,
+       "d_pts": 1.0
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Bournemouth": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 6.92,
+    "exp_pts": 60.1,
+    "p_top4": 0.2334,
+    "p_releg": 0.0008
+   },
+   "replaced": {
+    "id": 79,
+    "name": "Evanilson",
+    "xgi90": 0.5587786259541986
+   },
+   "list": [
+    {
+     "id": 106,
+     "name": "Thiago",
+     "team": "Brentford",
+     "pos": "FWD",
+     "metric": 0.66,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 6.73,
+     "exp_pts": 60.6,
+     "p_top4": 0.2529,
+     "p_releg": 0.0008,
+     "d_pts": 0.5
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 6.92,
+      "exp_pts": 60.1,
+      "p_top4": 0.2334,
+      "p_releg": 0.0008
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 393,
+       "name": "Khusanov",
+       "team": "Man City",
+       "pos": "DEF",
+       "metric": 89.5,
+       "share": 0.65,
+       "move": "보통",
+       "mean_rank": 6.92,
+       "exp_pts": 60.1,
+       "p_top4": 0.2334,
+       "p_releg": 0.0008,
+       "d_pts": 0
+      },
+      {
+       "id": 539,
+       "name": "O'Nien",
+       "team": "Sunderland",
+       "pos": "DEF",
+       "metric": 88.2,
+       "share": 0.59,
+       "move": "보통",
+       "mean_rank": 6.92,
+       "exp_pts": 60.1,
+       "p_top4": 0.2334,
+       "p_releg": 0.0008,
+       "d_pts": 0
+      },
+      {
+       "id": 579,
+       "name": "Araujo",
+       "team": "Liverpool",
+       "pos": "DEF",
+       "metric": 85.8,
+       "share": 0.74,
+       "move": "보통",
+       "mean_rank": 6.92,
+       "exp_pts": 60.1,
+       "p_top4": 0.2334,
+       "p_releg": 0.0008,
+       "d_pts": 0
+      }
+     ],
+     "mode": "approx",
+     "changed": false
+    }
+   }
+  },
+  "Brentford": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 5.97,
+    "exp_pts": 62.3,
+    "p_top4": 0.3568,
+    "p_releg": 0.0004
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 650,
+     "name": "Affengruber",
+     "team": "Fulham",
+     "pos": "DEF",
+     "metric": 83.7,
+     "share": 0.79,
+     "move": "보통",
+     "mean_rank": 5.97,
+     "exp_pts": 62.3,
+     "p_top4": 0.3568,
+     "p_releg": 0.0004,
+     "d_pts": 0
+    },
+    {
+     "id": 586,
+     "name": "Mendy",
+     "team": "Hull",
+     "pos": "DEF",
+     "metric": 83.0,
+     "share": 0.71,
+     "move": "보통",
+     "mean_rank": 5.97,
+     "exp_pts": 62.3,
+     "p_top4": 0.3568,
+     "p_releg": 0.0004,
+     "d_pts": 0
+    },
+    {
+     "id": 393,
+     "name": "Khusanov",
+     "team": "Man City",
+     "pos": "DEF",
+     "metric": 82.4,
+     "share": 0.65,
+     "move": "보통",
+     "mean_rank": 5.97,
+     "exp_pts": 62.3,
+     "p_top4": 0.3568,
+     "p_releg": 0.0004,
+     "d_pts": 0
+    }
+   ],
+   "mode": "approx",
+   "changed": false,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 5.97,
+      "exp_pts": 62.3,
+      "p_top4": 0.3568,
+      "p_releg": 0.0004
+     },
+     "replaced": {
+      "id": 106,
+      "name": "Thiago",
+      "xgi90": 0.6557986870897156
+     },
+     "list": [],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Brighton": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 4.01,
+    "exp_pts": 68.1,
+    "p_top4": 0.659,
+    "p_releg": 0.0
+   },
+   "replaced": {
+    "id": 639,
+    "name": "Andrés",
+    "xgi90": 0.12444444444444445
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 3.61,
+     "exp_pts": 69.7,
+     "p_top4": 0.7303,
+     "p_releg": 0.0,
+     "d_pts": 1.6
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 3.59,
+     "exp_pts": 69.7,
+     "p_top4": 0.7332,
+     "p_releg": 0.0,
+     "d_pts": 1.6
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 3.24,
+     "exp_pts": 71.2,
+     "p_top4": 0.7952,
+     "p_releg": 0.0,
+     "d_pts": 3.1
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 4.01,
+      "exp_pts": 68.1,
+      "p_top4": 0.659,
+      "p_releg": 0.0
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 586,
+       "name": "Mendy",
+       "team": "Hull",
+       "pos": "DEF",
+       "metric": 89.0,
+       "share": 0.71,
+       "move": "보통",
+       "mean_rank": 4.01,
+       "exp_pts": 68.1,
+       "p_top4": 0.659,
+       "p_releg": 0.0,
+       "d_pts": 0
+      },
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 82.8,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 4.01,
+       "exp_pts": 68.1,
+       "p_top4": 0.659,
+       "p_releg": 0.0,
+       "d_pts": 0
+      },
+      {
+       "id": 229,
+       "name": "Tarkowski",
+       "team": "Everton",
+       "pos": "DEF",
+       "metric": 80.3,
+       "share": 0.76,
+       "move": "보통",
+       "mean_rank": 4.01,
+       "exp_pts": 68.1,
+       "p_top4": 0.659,
+       "p_releg": 0.0,
+       "d_pts": 0
+      }
+     ],
+     "mode": "approx",
+     "changed": false
+    }
+   }
+  },
+  "Chelsea": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 8.45,
+    "exp_pts": 56.6,
+    "p_top4": 0.127,
+    "p_releg": 0.0045
+   },
+   "replaced": {
+    "id": 165,
+    "name": "João Pedro",
+    "xgi90": 0.5804222648752398
+   },
+   "list": [
+    {
+     "id": 106,
+     "name": "Thiago",
+     "team": "Brentford",
+     "pos": "FWD",
+     "metric": 0.66,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 8.27,
+     "exp_pts": 57.0,
+     "p_top4": 0.1386,
+     "p_releg": 0.0036,
+     "d_pts": 0.4
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 8.45,
+      "exp_pts": 56.6,
+      "p_top4": 0.127,
+      "p_releg": 0.0045
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 83.8,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 7.84,
+       "exp_pts": 58.0,
+       "p_top4": 0.1659,
+       "p_releg": 0.0023,
+       "d_pts": 1.4
+      },
+      {
+       "id": 393,
+       "name": "Khusanov",
+       "team": "Man City",
+       "pos": "DEF",
+       "metric": 83.6,
+       "share": 0.65,
+       "move": "보통",
+       "mean_rank": 7.84,
+       "exp_pts": 58.0,
+       "p_top4": 0.1659,
+       "p_releg": 0.0023,
+       "d_pts": 1.4
+      },
+      {
+       "id": 539,
+       "name": "O'Nien",
+       "team": "Sunderland",
+       "pos": "DEF",
+       "metric": 83.2,
+       "share": 0.59,
+       "move": "보통",
+       "mean_rank": 7.84,
+       "exp_pts": 58.0,
+       "p_top4": 0.1659,
+       "p_releg": 0.0023,
+       "d_pts": 1.4
+      }
+     ],
+     "mode": "approx",
+     "changed": true
+    }
+   }
+  },
+  "Coventry": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 16.75,
+    "exp_pts": 37.0,
+    "p_top4": 0.0004,
+    "p_releg": 0.4662
+   },
+   "replaced": {
+    "id": 575,
+    "name": "Yirenkyi",
+    "xgi90": 0.04868624420401854
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 15.93,
+     "exp_pts": 39.3,
+     "p_top4": 0.001,
+     "p_releg": 0.3511,
+     "d_pts": 2.3
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 15.9,
+     "exp_pts": 39.4,
+     "p_top4": 0.001,
+     "p_releg": 0.3483,
+     "d_pts": 2.4
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 15.19,
+     "exp_pts": 41.2,
+     "p_top4": 0.0016,
+     "p_releg": 0.2723,
+     "d_pts": 4.2
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 16.75,
+      "exp_pts": 37.0,
+      "p_top4": 0.0004,
+      "p_releg": 0.4662
+     },
+     "replaced": {
+      "id": 194,
+      "name": "Thomas-Asante",
+      "xgi90": 0.38589562764456986
+     },
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 16.22,
+       "exp_pts": 38.5,
+       "p_top4": 0.0005,
+       "p_releg": 0.3888,
+       "d_pts": 1.5
+      },
+      {
+       "id": 569,
+       "name": "Gonzalo",
+       "team": "Fulham",
+       "pos": "FWD",
+       "metric": 0.48,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 16.58,
+       "exp_pts": 37.5,
+       "p_top4": 0.0005,
+       "p_releg": 0.4384,
+       "d_pts": 0.5
+      },
+      {
+       "id": 553,
+       "name": "Isidor",
+       "team": "Sunderland",
+       "pos": "FWD",
+       "metric": 0.47,
+       "share": 0.47,
+       "move": "높음",
+       "mean_rank": 16.6,
+       "exp_pts": 37.4,
+       "p_top4": 0.0005,
+       "p_releg": 0.4412,
+       "d_pts": 0.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Crystal Palace": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 18.68,
+    "exp_pts": 29.9,
+    "p_top4": 0.0,
+    "p_releg": 0.8063
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 393,
+     "name": "Khusanov",
+     "team": "Man City",
+     "pos": "DEF",
+     "metric": 89.5,
+     "share": 0.65,
+     "move": "보통",
+     "mean_rank": 17.19,
+     "exp_pts": 35.7,
+     "p_top4": 0.0003,
+     "p_releg": 0.5453,
+     "d_pts": 5.8
+    },
+    {
+     "id": 539,
+     "name": "O'Nien",
+     "team": "Sunderland",
+     "pos": "DEF",
+     "metric": 88.2,
+     "share": 0.59,
+     "move": "보통",
+     "mean_rank": 17.19,
+     "exp_pts": 35.7,
+     "p_top4": 0.0003,
+     "p_releg": 0.5453,
+     "d_pts": 5.8
+    },
+    {
+     "id": 579,
+     "name": "Araujo",
+     "team": "Liverpool",
+     "pos": "DEF",
+     "metric": 85.8,
+     "share": 0.74,
+     "move": "보통",
+     "mean_rank": 17.19,
+     "exp_pts": 35.7,
+     "p_top4": 0.0003,
+     "p_releg": 0.5453,
+     "d_pts": 5.8
+    }
+   ],
+   "mode": "approx",
+   "changed": true,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 18.68,
+      "exp_pts": 29.9,
+      "p_top4": 0.0,
+      "p_releg": 0.8063
+     },
+     "replaced": {
+      "id": 644,
+      "name": "Timber",
+      "xgi90": 0.13394648829431438
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 18.29,
+       "exp_pts": 31.6,
+       "p_top4": 0.0001,
+       "p_releg": 0.7385,
+       "d_pts": 1.7
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 18.28,
+       "exp_pts": 31.6,
+       "p_top4": 0.0001,
+       "p_releg": 0.7347,
+       "d_pts": 1.7
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 17.86,
+       "exp_pts": 33.3,
+       "p_top4": 0.0001,
+       "p_releg": 0.663,
+       "d_pts": 3.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Everton": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 12.57,
+    "exp_pts": 47.2,
+    "p_top4": 0.0105,
+    "p_releg": 0.0663
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 10,
+     "name": "White",
+     "team": "Arsenal",
+     "pos": "DEF",
+     "metric": 100.0,
+     "share": 0.47,
+     "move": "높음",
+     "mean_rank": 12.46,
+     "exp_pts": 47.4,
+     "p_top4": 0.0114,
+     "p_releg": 0.0616,
+     "d_pts": 0.2
+    },
+    {
+     "id": 423,
+     "name": "Shaw",
+     "team": "Man United",
+     "pos": "DEF",
+     "metric": 96.9,
+     "share": 0.49,
+     "move": "높음",
+     "mean_rank": 12.46,
+     "exp_pts": 47.4,
+     "p_top4": 0.0114,
+     "p_releg": 0.0616,
+     "d_pts": 0.2
+    },
+    {
+     "id": 499,
+     "name": "Pedro Porro",
+     "team": "Tottenham",
+     "pos": "DEF",
+     "metric": 95.9,
+     "share": 0.45,
+     "move": "높음",
+     "mean_rank": 12.46,
+     "exp_pts": 47.4,
+     "p_top4": 0.0114,
+     "p_releg": 0.0616,
+     "d_pts": 0.2
+    }
+   ],
+   "mode": "approx",
+   "changed": true,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 12.57,
+      "exp_pts": 47.2,
+      "p_top4": 0.0105,
+      "p_releg": 0.0663
+     },
+     "replaced": {
+      "id": 246,
+      "name": "Röhl",
+      "xgi90": 0.05490430622009569
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 11.6,
+       "exp_pts": 49.4,
+       "p_top4": 0.0228,
+       "p_releg": 0.0396,
+       "d_pts": 2.2
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 11.57,
+       "exp_pts": 49.5,
+       "p_top4": 0.0232,
+       "p_releg": 0.0392,
+       "d_pts": 2.3
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 10.84,
+       "exp_pts": 51.2,
+       "p_top4": 0.038,
+       "p_releg": 0.0265,
+       "d_pts": 4.0
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Fulham": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 14.33,
+    "exp_pts": 42.8,
+    "p_top4": 0.0034,
+    "p_releg": 0.1572
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 586,
+     "name": "Mendy",
+     "team": "Hull",
+     "pos": "DEF",
+     "metric": 85.4,
+     "share": 0.71,
+     "move": "보통",
+     "mean_rank": 14.33,
+     "exp_pts": 42.8,
+     "p_top4": 0.0034,
+     "p_releg": 0.1572,
+     "d_pts": 0
+    },
+    {
+     "id": 229,
+     "name": "Tarkowski",
+     "team": "Everton",
+     "pos": "DEF",
+     "metric": 81.5,
+     "share": 0.76,
+     "move": "보통",
+     "mean_rank": 14.33,
+     "exp_pts": 42.8,
+     "p_top4": 0.0034,
+     "p_releg": 0.1572,
+     "d_pts": 0
+    },
+    {
+     "id": 579,
+     "name": "Araujo",
+     "team": "Liverpool",
+     "pos": "DEF",
+     "metric": 80.7,
+     "share": 0.74,
+     "move": "보통",
+     "mean_rank": 14.33,
+     "exp_pts": 42.8,
+     "p_top4": 0.0034,
+     "p_releg": 0.1572,
+     "d_pts": 0
+    }
+   ],
+   "mode": "approx",
+   "changed": false,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 14.33,
+      "exp_pts": 42.8,
+      "p_top4": 0.0034,
+      "p_releg": 0.1572
+     },
+     "replaced": {
+      "id": 265,
+      "name": "Berge",
+      "xgi90": 0.11250000000000002
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 13.59,
+       "exp_pts": 44.5,
+       "p_top4": 0.0058,
+       "p_releg": 0.1121,
+       "d_pts": 1.7
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 13.56,
+       "exp_pts": 44.6,
+       "p_top4": 0.0061,
+       "p_releg": 0.1105,
+       "d_pts": 1.8
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 12.89,
+       "exp_pts": 46.2,
+       "p_top4": 0.0103,
+       "p_releg": 0.0777,
+       "d_pts": 3.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Hull": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 9.98,
+    "exp_pts": 52.8,
+    "p_top4": 0.0498,
+    "p_releg": 0.0107
+   },
+   "replaced": {
+    "id": 295,
+    "name": "McBurnie",
+    "xgi90": 0.3657963446475196
+   },
+   "list": [
+    {
+     "id": 106,
+     "name": "Thiago",
+     "team": "Brentford",
+     "pos": "FWD",
+     "metric": 0.66,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 9.05,
+     "exp_pts": 55.0,
+     "p_top4": 0.0849,
+     "p_releg": 0.0054,
+     "d_pts": 2.2
+    },
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "team": "Fulham",
+     "pos": "FWD",
+     "metric": 0.48,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 9.62,
+     "exp_pts": 53.6,
+     "p_top4": 0.0609,
+     "p_releg": 0.0083,
+     "d_pts": 0.8
+    },
+    {
+     "id": 553,
+     "name": "Isidor",
+     "team": "Sunderland",
+     "pos": "FWD",
+     "metric": 0.47,
+     "share": 0.47,
+     "move": "높음",
+     "mean_rank": 9.65,
+     "exp_pts": 53.6,
+     "p_top4": 0.0602,
+     "p_releg": 0.0085,
+     "d_pts": 0.8
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 9.98,
+      "exp_pts": 52.8,
+      "p_top4": 0.0498,
+      "p_releg": 0.0107
+     },
+     "replaced": {
+      "id": 289,
+      "name": "Crooks",
+      "xgi90": 0.053883495145631066
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 8.69,
+       "exp_pts": 55.8,
+       "p_top4": 0.1041,
+       "p_releg": 0.0045,
+       "d_pts": 3.0
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 8.65,
+       "exp_pts": 55.9,
+       "p_top4": 0.1059,
+       "p_releg": 0.0045,
+       "d_pts": 3.1
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 7.75,
+       "exp_pts": 58.1,
+       "p_top4": 0.1652,
+       "p_releg": 0.0022,
+       "d_pts": 5.3
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Ipswich": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 17.72,
+    "exp_pts": 33.7,
+    "p_top4": 0.0001,
+    "p_releg": 0.644
+   },
+   "replaced": {
+    "id": 619,
+    "name": "Palacios",
+    "xgi90": 0.04769585253456221
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 16.99,
+     "exp_pts": 36.1,
+     "p_top4": 0.0006,
+     "p_releg": 0.52,
+     "d_pts": 2.4
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 16.97,
+     "exp_pts": 36.2,
+     "p_top4": 0.0006,
+     "p_releg": 0.5166,
+     "d_pts": 2.5
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 16.35,
+     "exp_pts": 38.0,
+     "p_top4": 0.0011,
+     "p_releg": 0.4264,
+     "d_pts": 4.3
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 17.72,
+      "exp_pts": 33.7,
+      "p_top4": 0.0001,
+      "p_releg": 0.644
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 83.6,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 16.03,
+       "exp_pts": 39.0,
+       "p_top4": 0.001,
+       "p_releg": 0.371,
+       "d_pts": 5.3
+      },
+      {
+       "id": 586,
+       "name": "Mendy",
+       "team": "Hull",
+       "pos": "DEF",
+       "metric": 83.2,
+       "share": 0.71,
+       "move": "보통",
+       "mean_rank": 16.03,
+       "exp_pts": 39.0,
+       "p_top4": 0.001,
+       "p_releg": 0.371,
+       "d_pts": 5.3
+      },
+      {
+       "id": 229,
+       "name": "Tarkowski",
+       "team": "Everton",
+       "pos": "DEF",
+       "metric": 82.2,
+       "share": 0.76,
+       "move": "보통",
+       "mean_rank": 16.03,
+       "exp_pts": 39.0,
+       "p_top4": 0.001,
+       "p_releg": 0.371,
+       "d_pts": 5.3
+      }
+     ],
+     "mode": "approx",
+     "changed": true
+    }
+   }
+  },
+  "Leeds": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 6.86,
+    "exp_pts": 60.3,
+    "p_top4": 0.2449,
+    "p_releg": 0.0009
+   },
+   "replaced": {
+    "id": 338,
+    "name": "Ampadu",
+    "xgi90": 0.10500000000000001
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 6.07,
+     "exp_pts": 62.4,
+     "p_top4": 0.3362,
+     "p_releg": 0.0003,
+     "d_pts": 2.1
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 6.05,
+     "exp_pts": 62.5,
+     "p_top4": 0.3399,
+     "p_releg": 0.0003,
+     "d_pts": 2.2
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 5.42,
+     "exp_pts": 64.4,
+     "p_top4": 0.4275,
+     "p_releg": 0.0,
+     "d_pts": 4.1
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 6.86,
+      "exp_pts": 60.3,
+      "p_top4": 0.2449,
+      "p_releg": 0.0009
+     },
+     "replaced": {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "xgi90": 0.577667493796526
+     },
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 6.67,
+       "exp_pts": 60.7,
+       "p_top4": 0.2661,
+       "p_releg": 0.0007,
+       "d_pts": 0.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Liverpool": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 5.31,
+    "exp_pts": 64.6,
+    "p_top4": 0.449,
+    "p_releg": 0.0001
+   },
+   "replaced": {
+    "id": 379,
+    "name": "Isak",
+    "xgi90": 0.6821229050279329
+   },
+   "list": [],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 5.31,
+      "exp_pts": 64.6,
+      "p_top4": 0.449,
+      "p_releg": 0.0001
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 393,
+       "name": "Khusanov",
+       "team": "Man City",
+       "pos": "DEF",
+       "metric": 88.1,
+       "share": 0.65,
+       "move": "보통",
+       "mean_rank": 5.31,
+       "exp_pts": 64.6,
+       "p_top4": 0.449,
+       "p_releg": 0.0001,
+       "d_pts": 0
+      },
+      {
+       "id": 539,
+       "name": "O'Nien",
+       "team": "Sunderland",
+       "pos": "DEF",
+       "metric": 87.1,
+       "share": 0.59,
+       "move": "보통",
+       "mean_rank": 5.31,
+       "exp_pts": 64.6,
+       "p_top4": 0.449,
+       "p_releg": 0.0001,
+       "d_pts": 0
+      },
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 84.5,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 5.31,
+       "exp_pts": 64.6,
+       "p_top4": 0.449,
+       "p_releg": 0.0001,
+       "d_pts": 0
+      }
+     ],
+     "mode": "approx",
+     "changed": false
+    }
+   }
+  },
+  "Man City": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 3.13,
+    "exp_pts": 71.9,
+    "p_top4": 0.7998,
+    "p_releg": 0.0
+   },
+   "replaced": {
+    "id": 411,
+    "name": "Haaland",
+    "xgi90": 0.7803843074459568
+   },
+   "list": [],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 3.13,
+      "exp_pts": 71.9,
+      "p_top4": 0.7998,
+      "p_releg": 0.0
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 586,
+       "name": "Mendy",
+       "team": "Hull",
+       "pos": "DEF",
+       "metric": 91.0,
+       "share": 0.71,
+       "move": "보통",
+       "mean_rank": 3.13,
+       "exp_pts": 71.9,
+       "p_top4": 0.7998,
+       "p_releg": 0.0,
+       "d_pts": 0
+      },
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 82.5,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 3.13,
+       "exp_pts": 71.9,
+       "p_top4": 0.7998,
+       "p_releg": 0.0,
+       "d_pts": 0
+      },
+      {
+       "id": 229,
+       "name": "Tarkowski",
+       "team": "Everton",
+       "pos": "DEF",
+       "metric": 79.6,
+       "share": 0.76,
+       "move": "보통",
+       "mean_rank": 3.13,
+       "exp_pts": 71.9,
+       "p_top4": 0.7998,
+       "p_releg": 0.0,
+       "d_pts": 0
+      }
+     ],
+     "mode": "approx",
+     "changed": false
+    }
+   }
+  },
+  "Man United": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 15.51,
+    "exp_pts": 40.0,
+    "p_top4": 0.0016,
+    "p_releg": 0.3105
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 650,
+     "name": "Affengruber",
+     "team": "Fulham",
+     "pos": "DEF",
+     "metric": 83.8,
+     "share": 0.79,
+     "move": "보통",
+     "mean_rank": 13.69,
+     "exp_pts": 44.7,
+     "p_top4": 0.0055,
+     "p_releg": 0.139,
+     "d_pts": 4.7
+    },
+    {
+     "id": 393,
+     "name": "Khusanov",
+     "team": "Man City",
+     "pos": "DEF",
+     "metric": 83.5,
+     "share": 0.65,
+     "move": "보통",
+     "mean_rank": 13.69,
+     "exp_pts": 44.7,
+     "p_top4": 0.0055,
+     "p_releg": 0.139,
+     "d_pts": 4.7
+    },
+    {
+     "id": 539,
+     "name": "O'Nien",
+     "team": "Sunderland",
+     "pos": "DEF",
+     "metric": 83.2,
+     "share": 0.59,
+     "move": "보통",
+     "mean_rank": 13.69,
+     "exp_pts": 44.7,
+     "p_top4": 0.0055,
+     "p_releg": 0.139,
+     "d_pts": 4.7
+    }
+   ],
+   "mode": "approx",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 15.51,
+      "exp_pts": 40.0,
+      "p_top4": 0.0016,
+      "p_releg": 0.3105
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 15.06,
+       "exp_pts": 41.2,
+       "p_top4": 0.0026,
+       "p_releg": 0.2648,
+       "d_pts": 1.2
+      },
+      {
+       "id": 569,
+       "name": "Gonzalo",
+       "team": "Fulham",
+       "pos": "FWD",
+       "metric": 0.48,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 15.36,
+       "exp_pts": 40.4,
+       "p_top4": 0.002,
+       "p_releg": 0.2948,
+       "d_pts": 0.4
+      },
+      {
+       "id": 553,
+       "name": "Isidor",
+       "team": "Sunderland",
+       "pos": "FWD",
+       "metric": 0.47,
+       "share": 0.47,
+       "move": "높음",
+       "mean_rank": 15.38,
+       "exp_pts": 40.4,
+       "p_top4": 0.0018,
+       "p_releg": 0.2961,
+       "d_pts": 0.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Newcastle": {
+   "pos": "DEF",
+   "line": "defense",
+   "base": {
+    "mean_rank": 12.08,
+    "exp_pts": 48.3,
+    "p_top4": 0.0128,
+    "p_releg": 0.045
+   },
+   "replaced": null,
+   "list": [
+    {
+     "id": 393,
+     "name": "Khusanov",
+     "team": "Man City",
+     "pos": "DEF",
+     "metric": 85.9,
+     "share": 0.65,
+     "move": "보통",
+     "mean_rank": 11.72,
+     "exp_pts": 49.1,
+     "p_top4": 0.0173,
+     "p_releg": 0.0366,
+     "d_pts": 0.8
+    },
+    {
+     "id": 539,
+     "name": "O'Nien",
+     "team": "Sunderland",
+     "pos": "DEF",
+     "metric": 85.2,
+     "share": 0.59,
+     "move": "보통",
+     "mean_rank": 11.72,
+     "exp_pts": 49.1,
+     "p_top4": 0.0173,
+     "p_releg": 0.0366,
+     "d_pts": 0.8
+    },
+    {
+     "id": 650,
+     "name": "Affengruber",
+     "team": "Fulham",
+     "pos": "DEF",
+     "metric": 84.2,
+     "share": 0.79,
+     "move": "보통",
+     "mean_rank": 11.72,
+     "exp_pts": 49.1,
+     "p_top4": 0.0173,
+     "p_releg": 0.0366,
+     "d_pts": 0.8
+    }
+   ],
+   "mode": "approx",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 12.08,
+      "exp_pts": 48.3,
+      "p_top4": 0.0128,
+      "p_releg": 0.045
+     },
+     "replaced": {
+      "id": 465,
+      "name": "Osula",
+      "xgi90": 0.16451612903225807
+     },
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 10.83,
+       "exp_pts": 51.2,
+       "p_top4": 0.0309,
+       "p_releg": 0.0206,
+       "d_pts": 2.9
+      },
+      {
+       "id": 569,
+       "name": "Gonzalo",
+       "team": "Fulham",
+       "pos": "FWD",
+       "metric": 0.48,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 11.27,
+       "exp_pts": 50.2,
+       "p_top4": 0.0226,
+       "p_releg": 0.0276,
+       "d_pts": 1.9
+      },
+      {
+       "id": 553,
+       "name": "Isidor",
+       "team": "Sunderland",
+       "pos": "FWD",
+       "metric": 0.47,
+       "share": 0.47,
+       "move": "높음",
+       "mean_rank": 11.3,
+       "exp_pts": 50.2,
+       "p_top4": 0.0223,
+       "p_releg": 0.0284,
+       "d_pts": 1.9
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Nott'm Forest": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 12.86,
+    "exp_pts": 46.4,
+    "p_top4": 0.0064,
+    "p_releg": 0.0807
+   },
+   "replaced": {
+    "id": 558,
+    "name": "Schlager",
+    "xgi90": 0.1294172932330827
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 12.18,
+     "exp_pts": 48.0,
+     "p_top4": 0.0117,
+     "p_releg": 0.0588,
+     "d_pts": 1.6
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 12.15,
+     "exp_pts": 48.1,
+     "p_top4": 0.0121,
+     "p_releg": 0.0579,
+     "d_pts": 1.7
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 11.47,
+     "exp_pts": 49.6,
+     "p_top4": 0.0214,
+     "p_releg": 0.0411,
+     "d_pts": 3.2
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "FWD": {
+     "pos": "FWD",
+     "line": "attack",
+     "base": {
+      "mean_rank": 12.86,
+      "exp_pts": 46.4,
+      "p_top4": 0.0064,
+      "p_releg": 0.0807
+     },
+     "replaced": {
+      "id": 491,
+      "name": "Igor Jesus",
+      "xgi90": 0.39011406844106467
+     },
+     "list": [
+      {
+       "id": 106,
+       "name": "Thiago",
+       "team": "Brentford",
+       "pos": "FWD",
+       "metric": 0.66,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 12.31,
+       "exp_pts": 47.7,
+       "p_top4": 0.0099,
+       "p_releg": 0.0628,
+       "d_pts": 1.3
+      },
+      {
+       "id": 569,
+       "name": "Gonzalo",
+       "team": "Fulham",
+       "pos": "FWD",
+       "metric": 0.48,
+       "share": 0.73,
+       "move": "보통",
+       "mean_rank": 12.68,
+       "exp_pts": 46.8,
+       "p_top4": 0.0071,
+       "p_releg": 0.0745,
+       "d_pts": 0.4
+      },
+      {
+       "id": 553,
+       "name": "Isidor",
+       "team": "Sunderland",
+       "pos": "FWD",
+       "metric": 0.47,
+       "share": 0.47,
+       "move": "높음",
+       "mean_rank": 12.7,
+       "exp_pts": 46.8,
+       "p_top4": 0.0069,
+       "p_releg": 0.0749,
+       "d_pts": 0.4
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  },
+  "Sunderland": {
+   "pos": "MID",
+   "line": "attack",
+   "base": {
+    "mean_rank": 16.12,
+    "exp_pts": 38.5,
+    "p_top4": 0.0004,
+    "p_releg": 0.3661
+   },
+   "replaced": {
+    "id": 545,
+    "name": "Sadiki",
+    "xgi90": 0.08435146443514645
+   },
+   "list": [
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 80.4,
+     "share": 0.75,
+     "move": "보통",
+     "mean_rank": 15.38,
+     "exp_pts": 40.5,
+     "p_top4": 0.0008,
+     "p_releg": 0.2784,
+     "d_pts": 2.0
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "team": "Liverpool",
+     "pos": "MID",
+     "metric": 75.3,
+     "share": 0.48,
+     "move": "높음",
+     "mean_rank": 15.36,
+     "exp_pts": 40.6,
+     "p_top4": 0.0008,
+     "p_releg": 0.2757,
+     "d_pts": 2.1
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "team": "Man City",
+     "pos": "MID",
+     "metric": 74.8,
+     "share": 0.38,
+     "move": "높음",
+     "mean_rank": 14.72,
+     "exp_pts": 42.3,
+     "p_top4": 0.0017,
+     "p_releg": 0.2108,
+     "d_pts": 3.8
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "DEF": {
+     "pos": "DEF",
+     "line": "defense",
+     "base": {
+      "mean_rank": 16.12,
+      "exp_pts": 38.5,
+      "p_top4": 0.0004,
+      "p_releg": 0.3661
+     },
+     "replaced": null,
+     "list": [
+      {
+       "id": 393,
+       "name": "Khusanov",
+       "team": "Man City",
+       "pos": "DEF",
+       "metric": 86.7,
+       "share": 0.65,
+       "move": "보통",
+       "mean_rank": 15.83,
+       "exp_pts": 39.3,
+       "p_top4": 0.0005,
+       "p_releg": 0.3265,
+       "d_pts": 0.8
+      },
+      {
+       "id": 650,
+       "name": "Affengruber",
+       "team": "Fulham",
+       "pos": "DEF",
+       "metric": 84.3,
+       "share": 0.79,
+       "move": "보통",
+       "mean_rank": 15.83,
+       "exp_pts": 39.3,
+       "p_top4": 0.0005,
+       "p_releg": 0.3265,
+       "d_pts": 0.8
+      },
+      {
+       "id": 579,
+       "name": "Araujo",
+       "team": "Liverpool",
+       "pos": "DEF",
+       "metric": 84.3,
+       "share": 0.74,
+       "move": "보통",
+       "mean_rank": 15.83,
+       "exp_pts": 39.3,
+       "p_top4": 0.0005,
+       "p_releg": 0.3265,
+       "d_pts": 0.8
+      }
+     ],
+     "mode": "approx",
+     "changed": true
+    }
+   }
+  },
+  "Tottenham": {
+   "pos": "FWD",
+   "line": "attack",
+   "base": {
+    "mean_rank": 9.98,
+    "exp_pts": 52.8,
+    "p_top4": 0.0511,
+    "p_releg": 0.0122
+   },
+   "replaced": {
+    "id": 401,
+    "name": "Marmoush",
+    "xgi90": 0.17286914765906364
+   },
+   "list": [
+    {
+     "id": 106,
+     "name": "Thiago",
+     "team": "Brentford",
+     "pos": "FWD",
+     "metric": 0.66,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 8.87,
+     "exp_pts": 55.4,
+     "p_top4": 0.0973,
+     "p_releg": 0.0059,
+     "d_pts": 2.6
+    },
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "team": "Fulham",
+     "pos": "FWD",
+     "metric": 0.48,
+     "share": 0.73,
+     "move": "보통",
+     "mean_rank": 9.26,
+     "exp_pts": 54.4,
+     "p_top4": 0.077,
+     "p_releg": 0.0074,
+     "d_pts": 1.6
+    },
+    {
+     "id": 553,
+     "name": "Isidor",
+     "team": "Sunderland",
+     "pos": "FWD",
+     "metric": 0.47,
+     "share": 0.47,
+     "move": "높음",
+     "mean_rank": 9.28,
+     "exp_pts": 54.4,
+     "p_top4": 0.076,
+     "p_releg": 0.0074,
+     "d_pts": 1.6
+    }
+   ],
+   "mode": "player",
+   "changed": true,
+   "others": {
+    "MID": {
+     "pos": "MID",
+     "line": "attack",
+     "base": {
+      "mean_rank": 9.98,
+      "exp_pts": 52.8,
+      "p_top4": 0.0511,
+      "p_releg": 0.0122
+     },
+     "replaced": {
+      "id": 516,
+      "name": "Bentancur",
+      "xgi90": 0.10750853242320818
+     },
+     "list": [
+      {
+       "id": 368,
+       "name": "Szoboszlai",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 80.4,
+       "share": 0.75,
+       "move": "보통",
+       "mean_rank": 9.16,
+       "exp_pts": 54.7,
+       "p_top4": 0.0833,
+       "p_releg": 0.0068,
+       "d_pts": 1.9
+      },
+      {
+       "id": 367,
+       "name": "Gakpo",
+       "team": "Liverpool",
+       "pos": "MID",
+       "metric": 75.3,
+       "share": 0.48,
+       "move": "높음",
+       "mean_rank": 9.13,
+       "exp_pts": 54.7,
+       "p_top4": 0.0845,
+       "p_releg": 0.0068,
+       "d_pts": 1.9
+      },
+      {
+       "id": 398,
+       "name": "Foden",
+       "team": "Man City",
+       "pos": "MID",
+       "metric": 74.8,
+       "share": 0.38,
+       "move": "높음",
+       "mean_rank": 8.44,
+       "exp_pts": 56.4,
+       "p_top4": 0.1206,
+       "p_releg": 0.0046,
+       "d_pts": 3.6
+      }
+     ],
+     "mode": "player",
+     "changed": true
+    }
+   }
+  }
+ },
+ "backtest": {
+  "spearman": 0.719,
+  "mae_rank": 2.6,
+  "naive_spearman": 0.752
+ },
+ "history": {
+  "seasons": [
+   {
+    "season": "2021-22",
+    "mean_abs": 1.7,
+    "n_5plus": 1,
+    "top4_kept": 3,
+    "bot3_kept": 2,
+    "leader": "Chelsea",
+    "champion": "Man City",
+    "leader_won": false,
+    "best_climber": {
+     "team": "Newcastle",
+     "change": 9
+    },
+    "worst_faller": {
+     "team": "West Ham",
+     "change": -3
+    }
+   },
+   {
+    "season": "2022-23",
+    "mean_abs": 2.4,
+    "n_5plus": 3,
+    "top4_kept": 3,
+    "bot3_kept": 1,
+    "leader": "Arsenal",
+    "champion": "Man City",
+    "leader_won": false,
+    "best_climber": {
+     "team": "Aston Villa",
+     "change": 7
+    },
+    "worst_faller": {
+     "team": "Leeds",
+     "change": -6
+    }
+   },
+   {
+    "season": "2023-24",
+    "mean_abs": 1.4,
+    "n_5plus": 1,
+    "top4_kept": 4,
+    "bot3_kept": 3,
+    "leader": "Arsenal",
+    "champion": "Man City",
+    "leader_won": false,
+    "best_climber": {
+     "team": "Bournemouth",
+     "change": 4
+    },
+    "worst_faller": {
+     "team": "Brentford",
+     "change": -5
+    }
+   },
+   {
+    "season": "2024-25",
+    "mean_abs": 2.2,
+    "n_5plus": 4,
+    "top4_kept": 4,
+    "bot3_kept": 2,
+    "leader": "Liverpool",
+    "champion": "Liverpool",
+    "leader_won": true,
+    "best_climber": {
+     "team": "Newcastle",
+     "change": 7
+    },
+    "worst_faller": {
+     "team": "Tottenham",
+     "change": -7
+    }
+   },
+   {
+    "season": "2025-26",
+    "mean_abs": 2.8,
+    "n_5plus": 5,
+    "top4_kept": 3,
+    "bot3_kept": 3,
+    "leader": "Arsenal",
+    "champion": "Arsenal",
+    "leader_won": true,
+    "best_climber": {
+     "team": "Bournemouth",
+     "change": 8
+    },
+    "worst_faller": {
+     "team": "Crystal Palace",
+     "change": -10
+    }
+   }
+  ],
+  "summary": {
+   "n_seasons": 5,
+   "mean_abs": 2.1,
+   "n_5plus": 2.8,
+   "top4_kept": 3.4,
+   "bot3_kept": 2.2,
+   "leader_won": 2
+  }
+ },
+ "weakest_def": {
+  "Arsenal": {
+   "name": "J.Timber",
+   "score": 48
+  },
+  "Aston Villa": {
+   "name": "Pau",
+   "score": 33
+  },
+  "Bournemouth": {
+   "name": "Smith",
+   "score": 55
+  },
+  "Brentford": {
+   "name": "Van den Berg",
+   "score": 42
+  },
+  "Brighton": {
+   "name": "F.Kadıoğlu",
+   "score": 33
+  },
+  "Chelsea": {
+   "name": "Chavarria",
+   "score": 30
+  },
+  "Coventry": {
+   "name": "Dasilva",
+   "score": 38
+  },
+  "Crystal Palace": {
+   "name": "Mitchell",
+   "score": 38
+  },
+  "Everton": {
+   "name": "O'Brien",
+   "score": 48
+  },
+  "Fulham": {
+   "name": "Castagne",
+   "score": 55
+  },
+  "Hull": {
+   "name": "Coyle",
+   "score": 35
+  },
+  "Ipswich": {
+   "name": "Greaves",
+   "score": 29
+  },
+  "Leeds": {
+   "name": "Gudmundsson",
+   "score": 52
+  },
+  "Liverpool": {
+   "name": "Kerkez",
+   "score": 62
+  },
+  "Man City": {
+   "name": "O'Reilly",
+   "score": 42
+  },
+  "Man United": {
+   "name": "Martinez",
+   "score": 30
+  },
+  "Newcastle": {
+   "name": "Dedić",
+   "score": 35
+  },
+  "Nott'm Forest": {
+   "name": "Muñoz",
+   "score": 56
+  },
+  "Sunderland": {
+   "name": "Danso",
+   "score": 42
+  },
+  "Tottenham": {
+   "name": "Pedro Porro",
+   "score": 44
+  }
+ },
+ "validation": [
+  {
+   "season": "2025-26",
+   "champion_pred": "Arsenal",
+   "champion_actual": "Arsenal",
+   "title_hit": true,
+   "p_title_pred": 0.852,
+   "p_title_actual": 0.852,
+   "top4_hit": 3,
+   "releg_hit": 3,
+   "exact": 10,
+   "off3": 8,
+   "mae": 2.5,
+   "mae_table": 2.8
+  },
+  {
+   "season": "2024-25",
+   "champion_pred": "Liverpool",
+   "champion_actual": "Liverpool",
+   "title_hit": true,
+   "p_title_pred": 0.703,
+   "p_title_actual": 0.703,
+   "top4_hit": 4,
+   "releg_hit": 2,
+   "exact": 6,
+   "off3": 7,
+   "mae": 2.1,
+   "mae_table": 2.2
+  },
+  {
+   "season": "2023-24",
+   "champion_pred": "Arsenal",
+   "champion_actual": "Man City",
+   "title_hit": false,
+   "p_title_pred": 0.36,
+   "p_title_actual": 0.311,
+   "top4_hit": 3,
+   "releg_hit": 3,
+   "exact": 5,
+   "off3": 5,
+   "mae": 1.8,
+   "mae_table": 1.4
+  }
+ ],
+ "january": {
+  "teams": [
+   {
+    "team": "Arsenal",
+    "signings": [],
+    "rank_deadline": 1,
+    "rank_final": 1,
+    "ppg_pre": 2.21,
+    "ppg_post": 2.29,
+    "d_ppg": 0.08
+   },
+   {
+    "team": "Man City",
+    "signings": [
+     {
+      "id": 397,
+      "name": "Semenyo",
+      "pos": "MID",
+      "joined": "2026-01-09"
+     },
+     {
+      "id": 388,
+      "name": "Guéhi",
+      "pos": "DEF",
+      "joined": "2026-01-19"
+     }
+    ],
+    "rank_deadline": 2,
+    "rank_final": 2,
+    "ppg_pre": 1.96,
+    "ppg_post": 2.21,
+    "d_ppg": 0.26
+   },
+   {
+    "team": "Man United",
+    "signings": [],
+    "rank_deadline": 4,
+    "rank_final": 3,
+    "ppg_pre": 1.71,
+    "ppg_post": 2.14,
+    "d_ppg": 0.43
+   },
+   {
+    "team": "Aston Villa",
+    "signings": [
+     {
+      "id": 52,
+      "name": "Alysson",
+      "pos": "MID",
+      "joined": "2026-01-01"
+     },
+     {
+      "id": 582,
+      "name": "Madjo",
+      "pos": "FWD",
+      "joined": "2026-01-12"
+     },
+     {
+      "id": 56,
+      "name": "Abraham",
+      "pos": "FWD",
+      "joined": "2026-01-27"
+     }
+    ],
+    "rank_deadline": 3,
+    "rank_final": 4,
+    "ppg_pre": 1.92,
+    "ppg_post": 1.36,
+    "d_ppg": -0.56
+   },
+   {
+    "team": "Liverpool",
+    "signings": [],
+    "rank_deadline": 6,
+    "rank_final": 5,
+    "ppg_pre": 1.62,
+    "ppg_post": 1.5,
+    "d_ppg": -0.12
+   },
+   {
+    "team": "Bournemouth",
+    "signings": [
+     {
+      "id": 58,
+      "name": "Forster",
+      "pos": "GKP",
+      "joined": "2026-01-02"
+     },
+     {
+      "id": 76,
+      "name": "Tóth.A",
+      "pos": "MID",
+      "joined": "2026-01-20"
+     },
+     {
+      "id": 67,
+      "name": "Rayan",
+      "pos": "MID",
+      "joined": "2026-01-27"
+     }
+    ],
+    "rank_deadline": 12,
+    "rank_final": 6,
+    "ppg_pre": 1.38,
+    "ppg_post": 1.71,
+    "d_ppg": 0.34
+   },
+   {
+    "team": "Sunderland",
+    "signings": [
+     {
+      "id": 550,
+      "name": "Jocelin.T",
+      "pos": "MID",
+      "joined": "2026-01-16"
+     },
+     {
+      "id": 531,
+      "name": "Ellborg",
+      "pos": "GKP",
+      "joined": "2026-02-01"
+     },
+     {
+      "id": 551,
+      "name": "N.Angulo",
+      "pos": "MID",
+      "joined": "2026-02-02"
+     }
+    ],
+    "rank_deadline": 8,
+    "rank_final": 7,
+    "ppg_pre": 1.5,
+    "ppg_post": 1.29,
+    "d_ppg": -0.21
+   },
+   {
+    "team": "Brighton",
+    "signings": [
+     {
+      "id": 124,
+      "name": "Groß",
+      "pos": "MID",
+      "joined": "2026-01-02"
+     }
+    ],
+    "rank_deadline": 13,
+    "rank_final": 8,
+    "ppg_pre": 1.29,
+    "ppg_post": 1.57,
+    "d_ppg": 0.28
+   },
+   {
+    "team": "Brentford",
+    "signings": [
+     {
+      "id": 107,
+      "name": "Furo",
+      "pos": "FWD",
+      "joined": "2026-01-11"
+     }
+    ],
+    "rank_deadline": 7,
+    "rank_final": 9,
+    "ppg_pre": 1.5,
+    "ppg_post": 1.21,
+    "d_ppg": -0.29
+   },
+   {
+    "team": "Chelsea",
+    "signings": [],
+    "rank_deadline": 5,
+    "rank_final": 10,
+    "ppg_pre": 1.67,
+    "ppg_post": 0.86,
+    "d_ppg": -0.81
+   },
+   {
+    "team": "Fulham",
+    "signings": [
+     {
+      "id": 264,
+      "name": "Bobb",
+      "pos": "MID",
+      "joined": "2026-01-30"
+     }
+    ],
+    "rank_deadline": 9,
+    "rank_final": 11,
+    "ppg_pre": 1.42,
+    "ppg_post": 1.29,
+    "d_ppg": -0.13
+   },
+   {
+    "team": "Newcastle",
+    "signings": [],
+    "rank_deadline": 11,
+    "rank_final": 12,
+    "ppg_pre": 1.38,
+    "ppg_post": 1.14,
+    "d_ppg": -0.23
+   },
+   {
+    "team": "Everton",
+    "signings": [],
+    "rank_deadline": 10,
+    "rank_final": 13,
+    "ppg_pre": 1.42,
+    "ppg_post": 1.07,
+    "d_ppg": -0.35
+   },
+   {
+    "team": "Leeds",
+    "signings": [],
+    "rank_deadline": 16,
+    "rank_final": 14,
+    "ppg_pre": 1.08,
+    "ppg_post": 1.5,
+    "d_ppg": 0.42
+   },
+   {
+    "team": "Crystal Palace",
+    "signings": [
+     {
+      "id": 222,
+      "name": "Strand Larsen",
+      "pos": "FWD",
+      "joined": "2026-02-02"
+     }
+    ],
+    "rank_deadline": 15,
+    "rank_final": 15,
+    "ppg_pre": 1.21,
+    "ppg_post": 1.14,
+    "d_ppg": -0.07
+   },
+   {
+    "team": "Nott'm Forest",
+    "signings": [
+     {
+      "id": 478,
+      "name": "Netz",
+      "pos": "DEF",
+      "joined": "2026-02-02"
+     }
+    ],
+    "rank_deadline": 17,
+    "rank_final": 16,
+    "ppg_pre": 1.08,
+    "ppg_post": 1.29,
+    "d_ppg": 0.2
+   },
+   {
+    "team": "Tottenham",
+    "signings": [
+     {
+      "id": 519,
+      "name": "Gallagher",
+      "pos": "MID",
+      "joined": "2026-01-14"
+     },
+     {
+      "id": 511,
+      "name": "Souza",
+      "pos": "DEF",
+      "joined": "2026-01-22"
+     }
+    ],
+    "rank_deadline": 14,
+    "rank_final": 17,
+    "ppg_pre": 1.21,
+    "ppg_post": 0.86,
+    "d_ppg": -0.35
+   },
+   {
+    "team": "West Ham",
+    "signings": [],
+    "rank_deadline": 18,
+    "rank_final": 18,
+    "ppg_pre": 0.83,
+    "ppg_post": 1.36,
+    "d_ppg": 0.52
+   },
+   {
+    "team": "Burnley",
+    "signings": [],
+    "rank_deadline": 19,
+    "rank_final": 19,
+    "ppg_pre": 0.62,
+    "ppg_post": 0.5,
+    "d_ppg": -0.12
+   },
+   {
+    "team": "Wolves",
+    "signings": [],
+    "rank_deadline": 20,
+    "rank_final": 20,
+    "ppg_pre": 0.33,
+    "ppg_post": 0.86,
+    "d_ppg": 0.52
+   }
+  ],
+  "summary": {
+   "n_signed": 10,
+   "n_unsigned": 10,
+   "d_ppg_signed": -0.05,
+   "d_ppg_unsigned": 0.03,
+   "n_pre": 240,
+   "n_post": 140,
+   "deadline": "2026-02-03"
+  }
+ },
+ "players": {
+  "Arsenal": {
+   "key": [
+    {
+     "id": 4,
+     "name": "Gabriel",
+     "pos": "DEF",
+     "minutes": 1260,
+     "goals": 2,
+     "assists": 0,
+     "xgi": 2.43,
+     "points": 80,
+     "gap": -0.43,
+     "score": 92,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 1,
+     "name": "Raya",
+     "pos": "GKP",
+     "minutes": 1239,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.01,
+     "points": 68,
+     "gap": -0.01,
+     "score": 70,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 31,
+     "name": "Konsa",
+     "pos": "DEF",
+     "minutes": 1001,
+     "goals": 1,
+     "assists": 0,
+     "xgi": 0.71,
+     "points": 62,
+     "gap": 0.29,
+     "score": 82,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 15,
+     "name": "Ødegaard",
+     "pos": "MID",
+     "minutes": 1121,
+     "goals": 3,
+     "assists": 1,
+     "xgi": 6.02,
+     "points": 60,
+     "gap": -2.02,
+     "kind": "att",
+     "score": 90,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 12,
+     "name": "Saka",
+     "pos": "MID",
+     "minutes": 596,
+     "goals": 3,
+     "assists": 0,
+     "xgi": 4.83,
+     "points": 37,
+     "gap": -1.83,
+     "kind": "att",
+     "score": 78,
+     "grade": "만족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    }
+   ]
+  },
+  "Aston Villa": {
+   "key": [
+    {
+     "id": 166,
+     "name": "N.Jackson",
+     "pos": "FWD",
+     "minutes": 1008,
+     "goals": 6,
+     "assists": 1,
+     "xgi": 5.41,
+     "points": 61,
+     "gap": 1.59,
+     "score": 70,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 53,
+     "name": "Manzambi",
+     "pos": "MID",
+     "minutes": 739,
+     "goals": 2,
+     "assists": 4,
+     "xgi": 3.74,
+     "points": 53,
+     "gap": 2.26,
+     "score": 76,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 45,
+     "name": "McGinn",
+     "pos": "MID",
+     "minutes": 1064,
+     "goals": 2,
+     "assists": 4,
+     "xgi": 5.07,
+     "points": 50,
+     "gap": 0.93,
+     "score": 82,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 34,
+     "name": "Pau",
+     "pos": "DEF",
+     "minutes": 830,
+     "kind": "def",
+     "score": 33,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Bournemouth": {
+   "key": [
+    {
+     "id": 68,
+     "name": "Tavernier",
+     "pos": "MID",
+     "minutes": 1123,
+     "goals": 6,
+     "assists": 1,
+     "xgi": 7.63,
+     "points": 79,
+     "gap": -0.63,
+     "score": 93,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 79,
+     "name": "Evanilson",
+     "pos": "FWD",
+     "minutes": 1179,
+     "goals": 6,
+     "assists": 5,
+     "xgi": 7.32,
+     "points": 78,
+     "gap": 3.68,
+     "score": 80,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 60,
+     "name": "Hill",
+     "pos": "DEF",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 1.51,
+     "points": 69,
+     "gap": -0.51,
+     "score": 95,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 67,
+     "name": "Rayan",
+     "pos": "MID",
+     "minutes": 1179,
+     "goals": 1,
+     "assists": 0,
+     "xgi": 4.66,
+     "points": 40,
+     "gap": -3.66,
+     "kind": "att",
+     "score": 77,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 75,
+     "name": "Christie",
+     "pos": "MID",
+     "minutes": 588,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 2.05,
+     "points": 28,
+     "gap": -1.05,
+     "kind": "att",
+     "score": 53,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Brentford": {
+   "key": [
+    {
+     "id": 87,
+     "name": "Ajer",
+     "pos": "DEF",
+     "minutes": 1260,
+     "goals": 2,
+     "assists": 0,
+     "xgi": 1.65,
+     "points": 66,
+     "gap": 0.35,
+     "score": 66,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 86,
+     "name": "Lewis-Potter",
+     "pos": "MID",
+     "minutes": 1080,
+     "goals": 4,
+     "assists": 1,
+     "xgi": 4.31,
+     "points": 62,
+     "gap": 0.69,
+     "score": 75,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 82,
+     "name": "Kelleher",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.05,
+     "points": 56,
+     "gap": -0.05,
+     "score": 100,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 96,
+     "name": "Damsgaard",
+     "pos": "MID",
+     "minutes": 685,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 2.56,
+     "points": 29,
+     "gap": -1.56,
+     "kind": "att",
+     "score": 59,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Brighton": {
+   "key": [
+    {
+     "id": 115,
+     "name": "De Cuyper",
+     "pos": "DEF",
+     "minutes": 1138,
+     "goals": 2,
+     "assists": 4,
+     "xgi": 6.0,
+     "points": 89,
+     "gap": 0.0,
+     "score": 46,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 504,
+     "name": "Vuskovic",
+     "pos": "DEF",
+     "minutes": 1200,
+     "goals": 1,
+     "assists": 2,
+     "xgi": 2.0,
+     "points": 85,
+     "gap": 1.0,
+     "score": 72,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 124,
+     "name": "Groß",
+     "pos": "MID",
+     "minutes": 1240,
+     "goals": 4,
+     "assists": 6,
+     "xgi": 7.27,
+     "points": 82,
+     "gap": 2.73,
+     "score": 96,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 113,
+     "name": "F.Kadıoğlu",
+     "pos": "DEF",
+     "minutes": 750,
+     "kind": "def",
+     "score": 33,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Chelsea": {
+   "key": [
+    {
+     "id": 40,
+     "name": "Rogers",
+     "pos": "MID",
+     "minutes": 1240,
+     "goals": 5,
+     "assists": 2,
+     "xgi": 5.94,
+     "points": 64,
+     "gap": 1.06,
+     "score": 88,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 156,
+     "name": "Neto",
+     "pos": "MID",
+     "minutes": 1026,
+     "goals": 3,
+     "assists": 4,
+     "xgi": 4.11,
+     "points": 62,
+     "gap": 2.89,
+     "score": 74,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 154,
+     "name": "Palmer",
+     "pos": "MID",
+     "minutes": 1230,
+     "goals": 3,
+     "assists": 5,
+     "xgi": 5.03,
+     "points": 58,
+     "gap": 2.97,
+     "score": 81,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 583,
+     "name": "Chavarria",
+     "pos": "DEF",
+     "minutes": 727,
+     "kind": "def",
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 28,
+     "name": "Martinez",
+     "pos": "GKP",
+     "minutes": 884,
+     "kind": "gk",
+     "prevented": -3.9,
+     "score": 28,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Coventry": {
+   "key": [
+    {
+     "id": 183,
+     "name": "Rudoni",
+     "pos": "MID",
+     "minutes": 1062,
+     "goals": 4,
+     "assists": 3,
+     "xgi": 5.52,
+     "points": 69,
+     "gap": 1.48,
+     "score": 87,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 173,
+     "name": "Thomas",
+     "pos": "DEF",
+     "minutes": 1036,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 1.44,
+     "points": 45,
+     "gap": -1.44,
+     "score": 70,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 194,
+     "name": "Thomas-Asante",
+     "pos": "FWD",
+     "minutes": 709,
+     "goals": 2,
+     "assists": 3,
+     "xgi": 3.04,
+     "points": 43,
+     "gap": 1.96,
+     "score": 38,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 176,
+     "name": "Dasilva",
+     "pos": "DEF",
+     "minutes": 1029,
+     "kind": "def",
+     "score": 38,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 110,
+     "name": "Rushworth",
+     "pos": "GKP",
+     "minutes": 1260,
+     "kind": "gk",
+     "prevented": -4.0,
+     "score": 43,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Crystal Palace": {
+   "key": [
+    {
+     "id": 211,
+     "name": "Yeremy",
+     "pos": "MID",
+     "minutes": 906,
+     "goals": 3,
+     "assists": 4,
+     "xgi": 4.15,
+     "points": 55,
+     "gap": 2.85,
+     "score": 75,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 214,
+     "name": "Kamada",
+     "pos": "MID",
+     "minutes": 1218,
+     "goals": 1,
+     "assists": 3,
+     "xgi": 2.31,
+     "points": 46,
+     "gap": 1.69,
+     "score": 58,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 210,
+     "name": "Wharton",
+     "pos": "MID",
+     "minutes": 1240,
+     "goals": 1,
+     "assists": 1,
+     "xgi": 2.11,
+     "points": 43,
+     "gap": -0.11,
+     "score": 55,
+     "grade": "보통",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 241,
+     "name": "McNeil",
+     "pos": "MID",
+     "minutes": 536,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 1.27,
+     "points": 16,
+     "gap": -1.27,
+     "kind": "att",
+     "score": 41,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 204,
+     "name": "Mitchell",
+     "pos": "DEF",
+     "minutes": 1098,
+     "kind": "def",
+     "score": 38,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 198,
+     "name": "Henderson",
+     "pos": "GKP",
+     "minutes": 810,
+     "kind": "gk",
+     "prevented": -4.3,
+     "score": 23,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Everton": {
+   "key": [
+    {
+     "id": 249,
+     "name": "Barry",
+     "pos": "FWD",
+     "minutes": 1180,
+     "goals": 7,
+     "assists": 2,
+     "xgi": 9.75,
+     "points": 72,
+     "gap": -0.75,
+     "score": 96,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 236,
+     "name": "Dewsbury-Hall",
+     "pos": "MID",
+     "minutes": 1231,
+     "goals": 4,
+     "assists": 2,
+     "xgi": 4.82,
+     "points": 69,
+     "gap": 1.18,
+     "score": 79,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 230,
+     "name": "Branthwaite",
+     "pos": "DEF",
+     "minutes": 1159,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 1.43,
+     "points": 58,
+     "gap": -0.43,
+     "score": 79,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 239,
+     "name": "Garner",
+     "pos": "MID",
+     "minutes": 1132,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 2.34,
+     "points": 38,
+     "gap": -2.34,
+     "kind": "att",
+     "score": 57,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 238,
+     "name": "Grealish",
+     "pos": "MID",
+     "minutes": 617,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 2.12,
+     "points": 18,
+     "gap": -2.12,
+     "kind": "att",
+     "score": 53,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Fulham": {
+   "key": [
+    {
+     "id": 268,
+     "name": "King",
+     "pos": "MID",
+     "minutes": 1063,
+     "goals": 2,
+     "assists": 2,
+     "xgi": 3.77,
+     "points": 50,
+     "gap": 0.23,
+     "score": 68,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 250,
+     "name": "Leno",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.0,
+     "points": 46,
+     "gap": 0.0,
+     "score": 80,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 261,
+     "name": "Iwobi",
+     "pos": "MID",
+     "minutes": 1058,
+     "goals": 1,
+     "assists": 1,
+     "xgi": 4.86,
+     "points": 46,
+     "gap": -2.86,
+     "score": 80,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "pos": "FWD",
+     "minutes": 910,
+     "goals": 1,
+     "assists": 0,
+     "xgi": 4.84,
+     "points": 27,
+     "gap": -3.84,
+     "kind": "att",
+     "score": 64,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 261,
+     "name": "Iwobi",
+     "pos": "MID",
+     "minutes": 1058,
+     "goals": 1,
+     "assists": 1,
+     "xgi": 4.86,
+     "points": 46,
+     "gap": -2.86,
+     "kind": "att",
+     "score": 80,
+     "grade": "만족",
+     "avail": null
+    }
+   ]
+  },
+  "Hull": {
+   "key": [
+    {
+     "id": 572,
+     "name": "Tzolakis",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.0,
+     "points": 74,
+     "gap": 0.0,
+     "score": 93,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 295,
+     "name": "McBurnie",
+     "pos": "FWD",
+     "minutes": 1149,
+     "goals": 6,
+     "assists": 4,
+     "xgi": 4.67,
+     "points": 69,
+     "gap": 5.33,
+     "score": 44,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 286,
+     "name": "Belloumi",
+     "pos": "MID",
+     "minutes": 959,
+     "goals": 4,
+     "assists": 4,
+     "xgi": 4.55,
+     "points": 67,
+     "gap": 3.45,
+     "score": 78,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 280,
+     "name": "Coyle",
+     "pos": "DEF",
+     "minutes": 905,
+     "kind": "def",
+     "score": 35,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Ipswich": {
+   "key": [
+    {
+     "id": 591,
+     "name": "Enciso",
+     "pos": "MID",
+     "minutes": 1158,
+     "goals": 2,
+     "assists": 3,
+     "xgi": 5.35,
+     "points": 49,
+     "gap": -0.35,
+     "score": 83,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 316,
+     "name": "Emersonn",
+     "pos": "FWD",
+     "minutes": 885,
+     "goals": 3,
+     "assists": 1,
+     "xgi": 3.73,
+     "points": 44,
+     "gap": 0.27,
+     "score": 38,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 304,
+     "name": "O'Shea",
+     "pos": "DEF",
+     "minutes": 1260,
+     "goals": 1,
+     "assists": 0,
+     "xgi": 0.92,
+     "points": 40,
+     "gap": 0.08,
+     "score": 59,
+     "grade": "보통",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 306,
+     "name": "Greaves",
+     "pos": "DEF",
+     "minutes": 544,
+     "kind": "def",
+     "score": 29,
+     "grade": "아쉬움",
+     "avail": null
+    }
+   ]
+  },
+  "Leeds": {
+   "key": [
+    {
+     "id": 334,
+     "name": "Muharemović",
+     "pos": "DEF",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 2,
+     "xgi": 1.16,
+     "points": 71,
+     "gap": 0.84,
+     "score": 96,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "pos": "FWD",
+     "minutes": 1209,
+     "goals": 7,
+     "assists": 2,
+     "xgi": 7.76,
+     "points": 70,
+     "gap": 1.24,
+     "score": 83,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 330,
+     "name": "Bogle",
+     "pos": "DEF",
+     "minutes": 1075,
+     "goals": 2,
+     "assists": 1,
+     "xgi": 3.52,
+     "points": 69,
+     "gap": -0.52,
+     "score": 57,
+     "grade": "보통",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 335,
+     "name": "Stach",
+     "pos": "MID",
+     "minutes": 771,
+     "goals": 1,
+     "assists": 0,
+     "xgi": 2.25,
+     "points": 37,
+     "gap": -1.25,
+     "kind": "att",
+     "score": 55,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Liverpool": {
+   "key": [
+    {
+     "id": 366,
+     "name": "Wirtz",
+     "pos": "MID",
+     "minutes": 1141,
+     "goals": 3,
+     "assists": 7,
+     "xgi": 5.6,
+     "points": 79,
+     "gap": 4.4,
+     "score": 88,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 379,
+     "name": "Isak",
+     "pos": "FWD",
+     "minutes": 1074,
+     "goals": 7,
+     "assists": 1,
+     "xgi": 8.14,
+     "points": 72,
+     "gap": -0.14,
+     "score": 89,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 362,
+     "name": "Jacquet",
+     "pos": "DEF",
+     "minutes": 1222,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 1.25,
+     "points": 59,
+     "gap": -1.25,
+     "score": 83,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": []
+  },
+  "Man City": {
+   "key": [
+    {
+     "id": 411,
+     "name": "Haaland",
+     "pos": "FWD",
+     "minutes": 1249,
+     "goals": 12,
+     "assists": 0,
+     "xgi": 10.83,
+     "points": 95,
+     "gap": 1.17,
+     "score": 99,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 391,
+     "name": "Gvardiol",
+     "pos": "DEF",
+     "minutes": 916,
+     "goals": 1,
+     "assists": 5,
+     "xgi": 2.08,
+     "points": 58,
+     "gap": 3.92,
+     "score": 59,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 399,
+     "name": "Cherki",
+     "pos": "MID",
+     "minutes": 595,
+     "goals": 5,
+     "assists": 2,
+     "xgi": 3.92,
+     "points": 56,
+     "gap": 3.08,
+     "score": 76,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 398,
+     "name": "Foden",
+     "pos": "MID",
+     "minutes": 488,
+     "goals": 1,
+     "assists": 2,
+     "xgi": 4.34,
+     "points": 25,
+     "gap": -1.34,
+     "kind": "att",
+     "score": 75,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 155,
+     "name": "Enzo",
+     "pos": "MID",
+     "minutes": 837,
+     "goals": 3,
+     "assists": 0,
+     "xgi": 4.08,
+     "points": 44,
+     "gap": -1.08,
+     "kind": "att",
+     "score": 76,
+     "grade": "만족",
+     "avail": null
+    }
+   ]
+  },
+  "Man United": {
+   "key": [
+    {
+     "id": 426,
+     "name": "B.Fernandes",
+     "pos": "MID",
+     "minutes": 1170,
+     "goals": 5,
+     "assists": 4,
+     "xgi": 8.31,
+     "points": 68,
+     "gap": 0.69,
+     "score": 96,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 428,
+     "name": "Cunha",
+     "pos": "MID",
+     "minutes": 872,
+     "goals": 3,
+     "assists": 4,
+     "xgi": 3.97,
+     "points": 62,
+     "gap": 3.03,
+     "score": 73,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 427,
+     "name": "Mbeumo",
+     "pos": "MID",
+     "minutes": 1078,
+     "goals": 4,
+     "assists": 2,
+     "xgi": 7.71,
+     "points": 54,
+     "gap": -1.71,
+     "score": 94,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 431,
+     "name": "Amad",
+     "pos": "MID",
+     "minutes": 471,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 2.02,
+     "points": 12,
+     "gap": -2.02,
+     "kind": "att",
+     "score": 58,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 427,
+     "name": "Mbeumo",
+     "pos": "MID",
+     "minutes": 1078,
+     "goals": 4,
+     "assists": 2,
+     "xgi": 7.71,
+     "points": 54,
+     "gap": -1.71,
+     "kind": "att",
+     "score": 94,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 419,
+     "name": "Martinez",
+     "pos": "DEF",
+     "minutes": 791,
+     "kind": "def",
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 412,
+     "name": "Lammens",
+     "pos": "GKP",
+     "minutes": 1260,
+     "kind": "gk",
+     "prevented": -2.2,
+     "score": 47,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Newcastle": {
+   "key": [
+    {
+     "id": 453,
+     "name": "Barnes",
+     "pos": "MID",
+     "minutes": 1246,
+     "goals": 6,
+     "assists": 3,
+     "xgi": 6.24,
+     "points": 77,
+     "gap": 2.76,
+     "score": 92,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 449,
+     "name": "Hall",
+     "pos": "DEF",
+     "minutes": 1259,
+     "goals": 1,
+     "assists": 1,
+     "xgi": 2.06,
+     "points": 62,
+     "gap": -0.06,
+     "score": 65,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 567,
+     "name": "Horníček",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.03,
+     "points": 46,
+     "gap": -0.03,
+     "score": 73,
+     "grade": "만족",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 464,
+     "name": "Wissa",
+     "pos": "FWD",
+     "minutes": 761,
+     "goals": 1,
+     "assists": 1,
+     "xgi": 3.67,
+     "points": 24,
+     "gap": -1.67,
+     "kind": "att",
+     "score": 52,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 593,
+     "name": "Dedić",
+     "pos": "DEF",
+     "minutes": 794,
+     "kind": "def",
+     "score": 35,
+     "grade": "아쉬움",
+     "avail": {
+      "kind": "s",
+      "label": "징계 · 1경기"
+     }
+    }
+   ]
+  },
+  "Nott'm Forest": {
+   "key": [
+    {
+     "id": 480,
+     "name": "Gibbs-White",
+     "pos": "MID",
+     "minutes": 1170,
+     "goals": 3,
+     "assists": 4,
+     "xgi": 7.98,
+     "points": 65,
+     "gap": -0.98,
+     "score": 95,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 472,
+     "name": "Murillo",
+     "pos": "DEF",
+     "minutes": 1259,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 2.12,
+     "points": 53,
+     "gap": -1.12,
+     "score": 86,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 558,
+     "name": "Schlager",
+     "pos": "MID",
+     "minutes": 1064,
+     "goals": 0,
+     "assists": 2,
+     "xgi": 1.53,
+     "points": 46,
+     "gap": 0.47,
+     "score": 46,
+     "grade": "보통",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 486,
+     "name": "McAtee",
+     "pos": "MID",
+     "minutes": 995,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 3.22,
+     "points": 35,
+     "gap": -3.22,
+     "kind": "att",
+     "score": 63,
+     "grade": "보통",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 483,
+     "name": "Ndoye",
+     "pos": "MID",
+     "minutes": 735,
+     "goals": 2,
+     "assists": 0,
+     "xgi": 4.06,
+     "points": 32,
+     "gap": -2.06,
+     "kind": "att",
+     "score": 78,
+     "grade": "만족",
+     "avail": null
+    }
+   ]
+  },
+  "Tottenham": {
+   "key": [
+    {
+     "id": 112,
+     "name": "Van Hecke",
+     "pos": "DEF",
+     "minutes": 1215,
+     "goals": 2,
+     "assists": 0,
+     "xgi": 2.71,
+     "points": 72,
+     "gap": -0.71,
+     "score": 84,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 496,
+     "name": "Kinsky",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.0,
+     "points": 59,
+     "gap": 0.0,
+     "score": 67,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 502,
+     "name": "Robertson",
+     "pos": "DEF",
+     "minutes": 872,
+     "goals": 0,
+     "assists": 4,
+     "xgi": 2.57,
+     "points": 56,
+     "gap": 1.43,
+     "score": 50,
+     "grade": "보통",
+     "avail": null
+    }
+   ],
+   "under": [
+    {
+     "id": 455,
+     "name": "Tonali",
+     "pos": "MID",
+     "minutes": 1147,
+     "goals": 0,
+     "assists": 1,
+     "xgi": 2.93,
+     "points": 42,
+     "gap": -1.93,
+     "kind": "att",
+     "score": 64,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  },
+  "Sunderland": {
+   "key": [
+    {
+     "id": 529,
+     "name": "Roefs",
+     "pos": "GKP",
+     "minutes": 1260,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 0.05,
+     "points": 56,
+     "gap": -0.05,
+     "score": 63,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 533,
+     "name": "Mukiele",
+     "pos": "DEF",
+     "minutes": 1040,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 1.53,
+     "points": 50,
+     "gap": -1.53,
+     "score": 74,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 542,
+     "name": "E.Le Fée",
+     "pos": "MID",
+     "minutes": 1021,
+     "goals": 3,
+     "assists": 1,
+     "xgi": 5.94,
+     "points": 50,
+     "gap": -1.94,
+     "score": 89,
+     "grade": "만족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    }
+   ],
+   "under": [
+    {
+     "id": 542,
+     "name": "E.Le Fée",
+     "pos": "MID",
+     "minutes": 1021,
+     "goals": 3,
+     "assists": 1,
+     "xgi": 5.94,
+     "points": 50,
+     "gap": -1.94,
+     "kind": "att",
+     "score": 89,
+     "grade": "만족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 545,
+     "name": "Sadiki",
+     "pos": "MID",
+     "minutes": 1195,
+     "goals": 0,
+     "assists": 0,
+     "xgi": 1.12,
+     "points": 38,
+     "gap": -1.12,
+     "kind": "att",
+     "score": 45,
+     "grade": "보통",
+     "avail": null
+    }
+   ]
+  }
+ },
+ "calibration": [
+  {
+   "sd": 0.0,
+   "model_mean_abs": 1.787,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.05,
+   "model_mean_abs": 1.819,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.1,
+   "model_mean_abs": 1.913,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.15,
+   "model_mean_abs": 2.047,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.2,
+   "model_mean_abs": 2.206,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.25,
+   "model_mean_abs": 2.379,
+   "actual_mean_abs": 2.1
+  },
+  {
+   "sd": 0.3,
+   "model_mean_abs": 2.558,
+   "actual_mean_abs": 2.1
+  }
+ ],
+ "new_signings": {
+  "Arsenal": {
+   "count": 5,
+   "minutes_share": 0.1824,
+   "list": [
+    {
+     "id": 31,
+     "name": "Konsa",
+     "pos": "DEF",
+     "minutes": 1001,
+     "score": 82,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 452,
+     "name": "Bruno G.",
+     "pos": "MID",
+     "minutes": 685,
+     "score": 50,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 557,
+     "name": "Tzolis",
+     "pos": "MID",
+     "minutes": 601,
+     "score": 46,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 9,
+     "name": "Hincapie",
+     "pos": "DEF",
+     "minutes": 231,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 3,
+     "name": "Meslier",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Aston Villa": {
+   "count": 10,
+   "minutes_share": 0.3643,
+   "list": [
+    {
+     "id": 597,
+     "name": "Suzuki",
+     "pos": "GKP",
+     "minutes": 1170,
+     "score": 48,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 166,
+     "name": "N.Jackson",
+     "pos": "FWD",
+     "minutes": 1008,
+     "score": 70,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 53,
+     "name": "Manzambi",
+     "pos": "MID",
+     "minutes": 739,
+     "score": 76,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 54,
+     "name": "Gomes",
+     "pos": "MID",
+     "minutes": 611,
+     "score": 34,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 630,
+     "name": "Harwood-Bellis",
+     "pos": "DEF",
+     "minutes": 382,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 611,
+     "name": "Wan-Bissaka",
+     "pos": "DEF",
+     "minutes": 363,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 618,
+     "name": "Goretzka",
+     "pos": "MID",
+     "minutes": 298,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 631,
+     "name": "Mbaye",
+     "pos": "MID",
+     "minutes": 246,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 596,
+     "name": "Ruggeri",
+     "pos": "DEF",
+     "minutes": 158,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 160,
+     "name": "Garnacho",
+     "pos": "MID",
+     "minutes": 34,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Bournemouth": {
+   "count": 4,
+   "minutes_share": 0.098,
+   "list": [
+    {
+     "id": 566,
+     "name": "Silva",
+     "pos": "DEF",
+     "minutes": 1260,
+     "score": 93,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 81,
+     "name": "Rodríguez",
+     "pos": "FWD",
+     "minutes": 74,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 573,
+     "name": "Sanchez",
+     "pos": "DEF",
+     "minutes": 18,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 615,
+     "name": "Di Gregorio",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Brentford": {
+   "count": 5,
+   "minutes_share": 0.1722,
+   "list": [
+    {
+     "id": 565,
+     "name": "M.Sangaré",
+     "pos": "MID",
+     "minutes": 841,
+     "score": 43,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 105,
+     "name": "Anthony",
+     "pos": "MID",
+     "minutes": 783,
+     "score": 69,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 93,
+     "name": "Schuster",
+     "pos": "DEF",
+     "minutes": 298,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 620,
+     "name": "Diouf",
+     "pos": "DEF",
+     "minutes": 238,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 108,
+     "name": "Wilson",
+     "pos": "FWD",
+     "minutes": 199,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    }
+   ]
+  },
+  "Brighton": {
+   "count": 9,
+   "minutes_share": 0.2347,
+   "list": [
+    {
+     "id": 504,
+     "name": "Vuskovic",
+     "pos": "DEF",
+     "minutes": 1200,
+     "score": 72,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 639,
+     "name": "Andrés",
+     "pos": "MID",
+     "minutes": 810,
+     "score": 37,
+     "grade": "아쉬움",
+     "avail": {
+      "kind": "s",
+      "label": "징계 · 1경기"
+     }
+    },
+    {
+     "id": 119,
+     "name": "Costinha",
+     "pos": "DEF",
+     "minutes": 622,
+     "score": 58,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 328,
+     "name": "Struijk",
+     "pos": "DEF",
+     "minutes": 380,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 120,
+     "name": "Svoboda",
+     "pos": "DEF",
+     "minutes": 95,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 614,
+     "name": "Hadjam",
+     "pos": "DEF",
+     "minutes": 79,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 594,
+     "name": "David",
+     "pos": "FWD",
+     "minutes": 23,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 135,
+     "name": "Yohanna",
+     "pos": "MID",
+     "minutes": 12,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 652,
+     "name": "Azeez",
+     "pos": "MID",
+     "minutes": 11,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Chelsea": {
+   "count": 11,
+   "minutes_share": 0.3776,
+   "list": [
+    {
+     "id": 40,
+     "name": "Rogers",
+     "pos": "MID",
+     "minutes": 1240,
+     "score": 88,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 28,
+     "name": "Martinez",
+     "pos": "GKP",
+     "minutes": 884,
+     "score": 28,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 583,
+     "name": "Chavarria",
+     "pos": "DEF",
+     "minutes": 727,
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 101,
+     "name": "Henderson",
+     "pos": "MID",
+     "minutes": 659,
+     "score": 37,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 200,
+     "name": "Lacroix",
+     "pos": "DEF",
+     "minutes": 634,
+     "score": 62,
+     "grade": "보통",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 136,
+     "name": "Welbeck",
+     "pos": "FWD",
+     "minutes": 271,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 152,
+     "name": "Palestra",
+     "pos": "DEF",
+     "minutes": 255,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 170,
+     "name": "Emegha",
+     "pos": "FWD",
+     "minutes": 230,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 164,
+     "name": "Quenda",
+     "pos": "MID",
+     "minutes": 133,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 568,
+     "name": "Barco",
+     "pos": "MID",
+     "minutes": 131,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 662,
+     "name": "Nicoll-Jazuli",
+     "pos": "MID",
+     "minutes": 3,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Coventry": {
+   "count": 12,
+   "minutes_share": 0.4439,
+   "list": [
+    {
+     "id": 110,
+     "name": "Rushworth",
+     "pos": "GKP",
+     "minutes": 1260,
+     "score": 43,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 91,
+     "name": "Pinnock",
+     "pos": "DEF",
+     "minutes": 1092,
+     "score": 69,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 656,
+     "name": "Mfuni",
+     "pos": "DEF",
+     "minutes": 667,
+     "score": 56,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 575,
+     "name": "Yirenkyi",
+     "pos": "MID",
+     "minutes": 647,
+     "score": 22,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 492,
+     "name": "Awoniyi",
+     "pos": "FWD",
+     "minutes": 487,
+     "score": 56,
+     "grade": "보통",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 104,
+     "name": "Onyeka",
+     "pos": "MID",
+     "minutes": 473,
+     "score": 20,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 599,
+     "name": "Cherif",
+     "pos": "FWD",
+     "minutes": 372,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 182,
+     "name": "Amenda",
+     "pos": "DEF",
+     "minutes": 360,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 655,
+     "name": "Gboho",
+     "pos": "MID",
+     "minutes": 360,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 190,
+     "name": "Tchaouna",
+     "pos": "MID",
+     "minutes": 215,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 584,
+     "name": "Hamer",
+     "pos": "MID",
+     "minutes": 180,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 623,
+     "name": "Bentley",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Crystal Palace": {
+   "count": 11,
+   "minutes_share": 0.2823,
+   "list": [
+    {
+     "id": 588,
+     "name": "Khalaili",
+     "pos": "DEF",
+     "minutes": 876,
+     "score": 46,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 153,
+     "name": "Disasi",
+     "pos": "DEF",
+     "minutes": 679,
+     "score": 50,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 644,
+     "name": "Timber",
+     "pos": "MID",
+     "minutes": 598,
+     "score": 32,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 241,
+     "name": "McNeil",
+     "pos": "MID",
+     "minutes": 536,
+     "score": 41,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 207,
+     "name": "Mingueza",
+     "pos": "DEF",
+     "minutes": 321,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 577,
+     "name": "Tomiyasu",
+     "pos": "DEF",
+     "minutes": 189,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 633,
+     "name": "Ahanor",
+     "pos": "DEF",
+     "minutes": 160,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 647,
+     "name": "Osorio",
+     "pos": "MID",
+     "minutes": 158,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 42,
+     "name": "Guessand",
+     "pos": "MID",
+     "minutes": 146,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 643,
+     "name": "Chilwell",
+     "pos": "DEF",
+     "minutes": 145,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 595,
+     "name": "Gozo",
+     "pos": "MID",
+     "minutes": 36,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Everton": {
+   "count": 7,
+   "minutes_share": 0.2511,
+   "list": [
+    {
+     "id": 246,
+     "name": "Röhl",
+     "pos": "MID",
+     "minutes": 836,
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 242,
+     "name": "George",
+     "pos": "MID",
+     "minutes": 705,
+     "score": 49,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 238,
+     "name": "Grealish",
+     "pos": "MID",
+     "minutes": 617,
+     "score": 53,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 209,
+     "name": "Johnson",
+     "pos": "MID",
+     "minutes": 436,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 247,
+     "name": "Hackney",
+     "pos": "MID",
+     "minutes": 427,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 649,
+     "name": "Maitland-Niles",
+     "pos": "DEF",
+     "minutes": 374,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 21,
+     "name": "Nørgaard",
+     "pos": "MID",
+     "minutes": 10,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    }
+   ]
+  },
+  "Fulham": {
+   "count": 6,
+   "minutes_share": 0.2598,
+   "list": [
+    {
+     "id": 580,
+     "name": "Charles",
+     "pos": "MID",
+     "minutes": 1081,
+     "score": 54,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 650,
+     "name": "Affengruber",
+     "pos": "DEF",
+     "minutes": 990,
+     "score": 77,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "pos": "FWD",
+     "minutes": 910,
+     "score": 64,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 570,
+     "name": "Palacios",
+     "pos": "MID",
+     "minutes": 382,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 635,
+     "name": "Larsson",
+     "pos": "MID",
+     "minutes": 203,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 636,
+     "name": "Ángel",
+     "pos": "MID",
+     "minutes": 19,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Hull": {
+   "count": 18,
+   "minutes_share": 0.4179,
+   "list": [
+    {
+     "id": 572,
+     "name": "Tzolakis",
+     "pos": "GKP",
+     "minutes": 1260,
+     "score": 93,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 586,
+     "name": "Mendy",
+     "pos": "DEF",
+     "minutes": 879,
+     "score": 78,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 576,
+     "name": "Stroud",
+     "pos": "MID",
+     "minutes": 700,
+     "score": 27,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 642,
+     "name": "Thomas",
+     "pos": "MID",
+     "minutes": 552,
+     "score": 48,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 585,
+     "name": "Herrington",
+     "pos": "DEF",
+     "minutes": 443,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 589,
+     "name": "Gourna-Douath",
+     "pos": "MID",
+     "minutes": 432,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 240,
+     "name": "Iroegbunam",
+     "pos": "MID",
+     "minutes": 405,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 638,
+     "name": "Norton-Cuffy",
+     "pos": "DEF",
+     "minutes": 348,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 617,
+     "name": "Cho",
+     "pos": "MID",
+     "minutes": 314,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 340,
+     "name": "Gelhardt",
+     "pos": "MID",
+     "minutes": 128,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 563,
+     "name": "Morita",
+     "pos": "MID",
+     "minutes": 106,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 574,
+     "name": "Hjertø-Dahl",
+     "pos": "MID",
+     "minutes": 56,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 637,
+     "name": "Vaz",
+     "pos": "FWD",
+     "minutes": 50,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 632,
+     "name": "Ansah",
+     "pos": "FWD",
+     "minutes": 25,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 645,
+     "name": "Mouzakitis",
+     "pos": "MID",
+     "minutes": 18,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 556,
+     "name": "Targett",
+     "pos": "DEF",
+     "minutes": 5,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 274,
+     "name": "Butland",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 294,
+     "name": "Zambrano",
+     "pos": "MID",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Ipswich": {
+   "count": 13,
+   "minutes_share": 0.6265,
+   "list": [
+    {
+     "id": 259,
+     "name": "Diop",
+     "pos": "DEF",
+     "minutes": 1260,
+     "score": 56,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 591,
+     "name": "Enciso",
+     "pos": "MID",
+     "minutes": 1158,
+     "score": 83,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 592,
+     "name": "Ouattara",
+     "pos": "DEF",
+     "minutes": 897,
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 316,
+     "name": "Emersonn",
+     "pos": "FWD",
+     "minutes": 885,
+     "score": 38,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 619,
+     "name": "Palacios",
+     "pos": "MID",
+     "minutes": 868,
+     "score": 29,
+     "grade": "아쉬움",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 267,
+     "name": "Lukić",
+     "pos": "MID",
+     "minutes": 829,
+     "score": 30,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 315,
+     "name": "Fatawu",
+     "pos": "MID",
+     "minutes": 814,
+     "score": 55,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 562,
+     "name": "Maeda",
+     "pos": "MID",
+     "minutes": 591,
+     "score": 42,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 571,
+     "name": "Florentino",
+     "pos": "MID",
+     "minutes": 550,
+     "score": 28,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 564,
+     "name": "Scherpen",
+     "pos": "GKP",
+     "minutes": 360,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 640,
+     "name": "Flemming",
+     "pos": "FWD",
+     "minutes": 293,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 320,
+     "name": "Akpom",
+     "pos": "FWD",
+     "minutes": 124,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 303,
+     "name": "Kipré",
+     "pos": "DEF",
+     "minutes": 2,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Leeds": {
+   "count": 7,
+   "minutes_share": 0.2985,
+   "list": [
+    {
+     "id": 334,
+     "name": "Muharemović",
+     "pos": "DEF",
+     "minutes": 1260,
+     "score": 96,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 385,
+     "name": "Trafford",
+     "pos": "GKP",
+     "minutes": 1260,
+     "score": 87,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 598,
+     "name": "Elvedi",
+     "pos": "DEF",
+     "minutes": 1028,
+     "score": 86,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 260,
+     "name": "Wilson",
+     "pos": "MID",
+     "minutes": 405,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 641,
+     "name": "Bard",
+     "pos": "DEF",
+     "minutes": 161,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 648,
+     "name": "Bahoya",
+     "pos": "MID",
+     "minutes": 11,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 629,
+     "name": "Zetterer",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Liverpool": {
+   "count": 5,
+   "minutes_share": 0.2757,
+   "list": [
+    {
+     "id": 362,
+     "name": "Jacquet",
+     "pos": "DEF",
+     "minutes": 1222,
+     "score": 83,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 579,
+     "name": "Araujo",
+     "pos": "DEF",
+     "minutes": 929,
+     "score": 78,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 627,
+     "name": "Barcola",
+     "pos": "MID",
+     "minutes": 809,
+     "score": 81,
+     "grade": "만족",
+     "avail": {
+      "kind": "s",
+      "label": "징계 · 1경기"
+     }
+    },
+    {
+     "id": 377,
+     "name": "Munoz",
+     "pos": "MID",
+     "minutes": 656,
+     "score": 56,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 381,
+     "name": "Koumas",
+     "pos": "MID",
+     "minutes": 174,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Man City": {
+   "count": 6,
+   "minutes_share": 0.2522,
+   "list": [
+    {
+     "id": 481,
+     "name": "Anderson",
+     "pos": "MID",
+     "minutes": 1130,
+     "score": 57,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 237,
+     "name": "Ndiaye",
+     "pos": "MID",
+     "minutes": 1034,
+     "score": 72,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 155,
+     "name": "Enzo",
+     "pos": "MID",
+     "minutes": 837,
+     "score": 76,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 616,
+     "name": "Bouaddi",
+     "pos": "MID",
+     "minutes": 475,
+     "score": 22,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 628,
+     "name": "Allan",
+     "pos": "MID",
+     "minutes": 41,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 587,
+     "name": "Rulli",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Man United": {
+   "count": 4,
+   "minutes_share": 0.1189,
+   "list": [
+    {
+     "id": 43,
+     "name": "Tielemans",
+     "pos": "MID",
+     "minutes": 963,
+     "score": 56,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 162,
+     "name": "Andrey Santos",
+     "pos": "MID",
+     "minutes": 435,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 131,
+     "name": "Baleba",
+     "pos": "MID",
+     "minutes": 232,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 325,
+     "name": "Darlow",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Newcastle": {
+   "count": 7,
+   "minutes_share": 0.2543,
+   "list": [
+    {
+     "id": 567,
+     "name": "Horníček",
+     "pos": "GKP",
+     "minutes": 1260,
+     "score": 73,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 593,
+     "name": "Dedić",
+     "pos": "DEF",
+     "minutes": 794,
+     "score": 35,
+     "grade": "아쉬움",
+     "avail": {
+      "kind": "s",
+      "label": "징계 · 1경기"
+     }
+    },
+    {
+     "id": 405,
+     "name": "N.Gonzalez",
+     "pos": "MID",
+     "minutes": 592,
+     "score": 26,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 462,
+     "name": "Steur",
+     "pos": "MID",
+     "minutes": 372,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 634,
+     "name": "Fernandez-Pardo",
+     "pos": "FWD",
+     "minutes": 328,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 461,
+     "name": "Touré",
+     "pos": "MID",
+     "minutes": 118,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 559,
+     "name": "Bamba",
+     "pos": "MID",
+     "minutes": 34,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Nott'm Forest": {
+   "count": 5,
+   "minutes_share": 0.2511,
+   "list": [
+    {
+     "id": 558,
+     "name": "Schlager",
+     "pos": "MID",
+     "minutes": 1064,
+     "score": 46,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 201,
+     "name": "Muñoz",
+     "pos": "DEF",
+     "minutes": 987,
+     "score": 56,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 167,
+     "name": "Delap",
+     "pos": "FWD",
+     "minutes": 910,
+     "score": 49,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 581,
+     "name": "Diomande",
+     "pos": "DEF",
+     "minutes": 523,
+     "score": 64,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 590,
+     "name": "Benda",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Sunderland": {
+   "count": 6,
+   "minutes_share": 0.1408,
+   "list": [
+    {
+     "id": 541,
+     "name": "Meunier",
+     "pos": "DEF",
+     "minutes": 635,
+     "score": 44,
+     "grade": "보통",
+     "avail": {
+      "kind": "s",
+      "label": "징계 · 1경기"
+     }
+    },
+    {
+     "id": 501,
+     "name": "Danso",
+     "pos": "DEF",
+     "minutes": 556,
+     "score": 42,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 613,
+     "name": "Ahoka",
+     "pos": "MID",
+     "minutes": 471,
+     "score": 25,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 646,
+     "name": "Fofana",
+     "pos": "MID",
+     "minutes": 145,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 612,
+     "name": "Methalie",
+     "pos": "DEF",
+     "minutes": 108,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 651,
+     "name": "J.Angulo",
+     "pos": "FWD",
+     "minutes": 9,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  },
+  "Tottenham": {
+   "count": 10,
+   "minutes_share": 0.4048,
+   "list": [
+    {
+     "id": 112,
+     "name": "Van Hecke",
+     "pos": "DEF",
+     "minutes": 1215,
+     "score": 84,
+     "grade": "만족",
+     "avail": null
+    },
+    {
+     "id": 455,
+     "name": "Tonali",
+     "pos": "MID",
+     "minutes": 1147,
+     "score": 64,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 502,
+     "name": "Robertson",
+     "pos": "DEF",
+     "minutes": 872,
+     "score": 50,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 401,
+     "name": "Marmoush",
+     "pos": "FWD",
+     "minutes": 833,
+     "score": 32,
+     "grade": "아쉬움",
+     "avail": null
+    },
+    {
+     "id": 525,
+     "name": "Fernandes",
+     "pos": "MID",
+     "minutes": 694,
+     "score": 42,
+     "grade": "보통",
+     "avail": null
+    },
+    {
+     "id": 403,
+     "name": "Sávio",
+     "pos": "MID",
+     "minutes": 355,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 498,
+     "name": "Senesi",
+     "pos": "DEF",
+     "minutes": 313,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 147,
+     "name": "Tosin",
+     "pos": "DEF",
+     "minutes": 75,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    },
+    {
+     "id": 578,
+     "name": "Mudryk",
+     "pos": "MID",
+     "minutes": 16,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": {
+      "kind": "i",
+      "label": "부상"
+     }
+    },
+    {
+     "id": 497,
+     "name": "Dubravka",
+     "pos": "GKP",
+     "minutes": 0,
+     "score": null,
+     "grade": "출전 부족",
+     "avail": null
+    }
+   ]
+  }
+ },
+ "luck": {
+  "Arsenal": {
+   "gf": 21,
+   "ga": 11,
+   "xgf": 23.4,
+   "xga": 13.3
+  },
+  "Aston Villa": {
+   "gf": 21,
+   "ga": 23,
+   "xgf": 20.6,
+   "xga": 22.5
+  },
+  "Bournemouth": {
+   "gf": 20,
+   "ga": 17,
+   "xgf": 25.6,
+   "xga": 17.0
+  },
+  "Brentford": {
+   "gf": 26,
+   "ga": 13,
+   "xgf": 23.4,
+   "xga": 22.7
+  },
+  "Brighton": {
+   "gf": 26,
+   "ga": 10,
+   "xgf": 26.0,
+   "xga": 19.6
+  },
+  "Chelsea": {
+   "gf": 27,
+   "ga": 24,
+   "xgf": 19.9,
+   "xga": 21.0
+  },
+  "Coventry": {
+   "gf": 16,
+   "ga": 27,
+   "xgf": 15.5,
+   "xga": 23.0
+  },
+  "Crystal Palace": {
+   "gf": 18,
+   "ga": 35,
+   "xgf": 18.4,
+   "xga": 29.0
+  },
+  "Everton": {
+   "gf": 16,
+   "ga": 19,
+   "xgf": 19.3,
+   "xga": 22.1
+  },
+  "Fulham": {
+   "gf": 15,
+   "ga": 18,
+   "xgf": 19.2,
+   "xga": 20.1
+  },
+  "Hull": {
+   "gf": 19,
+   "ga": 14,
+   "xgf": 15.4,
+   "xga": 20.4
+  },
+  "Ipswich": {
+   "gf": 18,
+   "ga": 28,
+   "xgf": 16.1,
+   "xga": 27.5
+  },
+  "Leeds": {
+   "gf": 19,
+   "ga": 12,
+   "xgf": 20.3,
+   "xga": 15.1
+  },
+  "Liverpool": {
+   "gf": 21,
+   "ga": 15,
+   "xgf": 25.1,
+   "xga": 18.0
+  },
+  "Man City": {
+   "gf": 27,
+   "ga": 17,
+   "xgf": 26.8,
+   "xga": 17.9
+  },
+  "Man United": {
+   "gf": 18,
+   "ga": 30,
+   "xgf": 24.0,
+   "xga": 27.7
+  },
+  "Newcastle": {
+   "gf": 18,
+   "ga": 20,
+   "xgf": 17.7,
+   "xga": 22.0
+  },
+  "Nott'm Forest": {
+   "gf": 13,
+   "ga": 18,
+   "xgf": 21.8,
+   "xga": 18.6
+  },
+  "Sunderland": {
+   "gf": 10,
+   "ga": 21,
+   "xgf": 18.3,
+   "xga": 22.8
+  },
+  "Tottenham": {
+   "gf": 16,
+   "ga": 13,
+   "xgf": 18.4,
+   "xga": 15.0
+  }
+ },
+ "boxing_day": {
+  "rounds": [
+   16,
+   20
+  ],
+  "matches": [
+   {
+    "event": 16,
+    "kickoff": "12/19 (토) 21:30",
+    "home": "Brentford",
+    "away": "Newcastle",
+    "p_home": 0.5913,
+    "p_draw": 0.213,
+    "p_away": 0.1957,
+    "xg_home": 2.0,
+    "xg_away": 1.1,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 00:00",
+    "home": "Bournemouth",
+    "away": "Coventry",
+    "p_home": 0.6715,
+    "p_draw": 0.1911,
+    "p_away": 0.1374,
+    "xg_home": 2.3,
+    "xg_away": 0.9,
+    "score": [
+     2,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 00:00",
+    "home": "Leeds",
+    "away": "Fulham",
+    "p_home": 0.5238,
+    "p_draw": 0.2544,
+    "p_away": 0.2218,
+    "xg_home": 1.5,
+    "xg_away": 0.9,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 00:00",
+    "home": "Man City",
+    "away": "Hull",
+    "p_home": 0.6074,
+    "p_draw": 0.2129,
+    "p_away": 0.1797,
+    "xg_home": 1.9,
+    "xg_away": 0.9,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 02:30",
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "p_home": 0.4972,
+    "p_draw": 0.2482,
+    "p_away": 0.2546,
+    "xg_home": 1.5,
+    "xg_away": 1.0,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 23:00",
+    "home": "Brighton",
+    "away": "Ipswich",
+    "p_home": 0.7667,
+    "p_draw": 0.1393,
+    "p_away": 0.094,
+    "xg_home": 2.8,
+    "xg_away": 0.8,
+    "score": [
+     2,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 23:00",
+    "home": "Nott'm Forest",
+    "away": "Everton",
+    "p_home": 0.454,
+    "p_draw": 0.2634,
+    "p_away": 0.2826,
+    "xg_home": 1.4,
+    "xg_away": 1.1,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/20 (일) 23:00",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "p_home": 0.4909,
+    "p_draw": 0.2354,
+    "p_away": 0.2737,
+    "xg_home": 1.7,
+    "xg_away": 1.2,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/21 (월) 01:30",
+    "home": "Arsenal",
+    "away": "Man United",
+    "p_home": 0.7188,
+    "p_draw": 0.1654,
+    "p_away": 0.1158,
+    "xg_home": 2.5,
+    "xg_away": 0.8,
+    "score": [
+     2,
+     0
+    ]
+   },
+   {
+    "event": 16,
+    "kickoff": "12/22 (화) 05:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "p_home": 0.5108,
+    "p_draw": 0.2092,
+    "p_away": 0.28,
+    "xg_home": 2.1,
+    "xg_away": 1.5,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/26 (토) 21:30",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "p_home": 0.3688,
+    "p_draw": 0.253,
+    "p_away": 0.3782,
+    "xg_home": 1.3,
+    "xg_away": 1.4,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 00:00",
+    "home": "Everton",
+    "away": "Sunderland",
+    "p_home": 0.5008,
+    "p_draw": 0.2503,
+    "p_away": 0.2489,
+    "xg_home": 1.5,
+    "xg_away": 1.0,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 00:00",
+    "home": "Fulham",
+    "away": "Brighton",
+    "p_home": 0.2783,
+    "p_draw": 0.2512,
+    "p_away": 0.4705,
+    "xg_home": 1.1,
+    "xg_away": 1.5,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 00:00",
+    "home": "Ipswich",
+    "away": "Brentford",
+    "p_home": 0.2336,
+    "p_draw": 0.1982,
+    "p_away": 0.5682,
+    "xg_home": 1.3,
+    "xg_away": 2.1,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 00:00",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "p_home": 0.3952,
+    "p_draw": 0.2661,
+    "p_away": 0.3387,
+    "xg_home": 1.3,
+    "xg_away": 1.2,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 02:30",
+    "home": "Hull",
+    "away": "Liverpool",
+    "p_home": 0.354,
+    "p_draw": 0.2673,
+    "p_away": 0.3787,
+    "xg_home": 1.2,
+    "xg_away": 1.3,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 05:00",
+    "home": "Newcastle",
+    "away": "Man City",
+    "p_home": 0.2643,
+    "p_draw": 0.2254,
+    "p_away": 0.5103,
+    "xg_home": 1.2,
+    "xg_away": 1.8,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/27 (일) 23:00",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "p_home": 0.3013,
+    "p_draw": 0.2167,
+    "p_away": 0.482,
+    "xg_home": 1.4,
+    "xg_away": 1.9,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/28 (월) 01:30",
+    "home": "Man United",
+    "away": "Nott'm Forest",
+    "p_home": 0.4299,
+    "p_draw": 0.2264,
+    "p_away": 0.3437,
+    "xg_home": 1.7,
+    "xg_away": 1.5,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 17,
+    "kickoff": "12/28 (월) 04:00",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "p_home": 0.1393,
+    "p_draw": 0.194,
+    "p_away": 0.6667,
+    "xg_home": 0.8,
+    "xg_away": 2.2,
+    "score": [
+     0,
+     2
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/30 (수) 04:30",
+    "home": "Hull",
+    "away": "Leeds",
+    "p_home": 0.356,
+    "p_draw": 0.2933,
+    "p_away": 0.3507,
+    "xg_home": 1.1,
+    "xg_away": 1.1,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/30 (수) 04:30",
+    "home": "Tottenham",
+    "away": "Brighton",
+    "p_home": 0.3183,
+    "p_draw": 0.2848,
+    "p_away": 0.3969,
+    "xg_home": 1.1,
+    "xg_away": 1.2,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/30 (수) 05:15",
+    "home": "Everton",
+    "away": "Man City",
+    "p_home": 0.2573,
+    "p_draw": 0.2357,
+    "p_away": 0.507,
+    "xg_home": 1.2,
+    "xg_away": 1.8,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 04:30",
+    "home": "Coventry",
+    "away": "Brentford",
+    "p_home": 0.2425,
+    "p_draw": 0.2119,
+    "p_away": 0.5456,
+    "xg_home": 1.2,
+    "xg_away": 1.9,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 04:30",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "p_home": 0.2451,
+    "p_draw": 0.2059,
+    "p_away": 0.549,
+    "xg_home": 1.3,
+    "xg_away": 2.1,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 04:30",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "p_home": 0.2145,
+    "p_draw": 0.2628,
+    "p_away": 0.5227,
+    "xg_home": 0.8,
+    "xg_away": 1.5,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 04:30",
+    "home": "Man United",
+    "away": "Sunderland",
+    "p_home": 0.516,
+    "p_draw": 0.2207,
+    "p_away": 0.2633,
+    "xg_home": 1.9,
+    "xg_away": 1.3,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 04:30",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "p_home": 0.4148,
+    "p_draw": 0.2598,
+    "p_away": 0.3254,
+    "xg_home": 1.4,
+    "xg_away": 1.2,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 05:15",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "p_home": 0.355,
+    "p_draw": 0.228,
+    "p_away": 0.417,
+    "xg_home": 1.5,
+    "xg_away": 1.6,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 18,
+    "kickoff": "12/31 (목) 05:15",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "p_home": 0.291,
+    "p_draw": 0.2098,
+    "p_away": 0.4992,
+    "xg_home": 1.5,
+    "xg_away": 2.1,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/2 (토) 05:00",
+    "home": "Leeds",
+    "away": "Everton",
+    "p_home": 0.5379,
+    "p_draw": 0.2505,
+    "p_away": 0.2116,
+    "xg_home": 1.6,
+    "xg_away": 0.9,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/2 (토) 21:30",
+    "home": "Brighton",
+    "away": "Man United",
+    "p_home": 0.6903,
+    "p_draw": 0.1652,
+    "p_away": 0.1445,
+    "xg_home": 2.7,
+    "xg_away": 1.1,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 00:00",
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "p_home": 0.7868,
+    "p_draw": 0.1389,
+    "p_away": 0.0743,
+    "xg_home": 2.6,
+    "xg_away": 0.6,
+    "score": [
+     2,
+     0
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 00:00",
+    "home": "Brentford",
+    "away": "Crystal Palace",
+    "p_home": 0.7266,
+    "p_draw": 0.1549,
+    "p_away": 0.1185,
+    "xg_home": 2.8,
+    "xg_away": 1.0,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 00:00",
+    "home": "Liverpool",
+    "away": "Coventry",
+    "p_home": 0.6975,
+    "p_draw": 0.1659,
+    "p_away": 0.1366,
+    "xg_home": 2.4,
+    "xg_away": 0.9,
+    "score": [
+     2,
+     0
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 00:00",
+    "home": "Nott'm Forest",
+    "away": "Fulham",
+    "p_home": 0.4407,
+    "p_draw": 0.2683,
+    "p_away": 0.291,
+    "xg_home": 1.4,
+    "xg_away": 1.0,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 00:00",
+    "home": "Sunderland",
+    "away": "Hull",
+    "p_home": 0.325,
+    "p_draw": 0.2831,
+    "p_away": 0.3919,
+    "xg_home": 1.0,
+    "xg_away": 1.2,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 02:30",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "p_home": 0.559,
+    "p_draw": 0.2156,
+    "p_away": 0.2254,
+    "xg_home": 2.0,
+    "xg_away": 1.2,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/3 (일) 23:00",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "p_home": 0.5327,
+    "p_draw": 0.2171,
+    "p_away": 0.2502,
+    "xg_home": 2.0,
+    "xg_away": 1.3,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 19,
+    "kickoff": "1/4 (월) 01:30",
+    "home": "Man City",
+    "away": "Tottenham",
+    "p_home": 0.5672,
+    "p_draw": 0.2341,
+    "p_away": 0.1987,
+    "xg_home": 1.8,
+    "xg_away": 0.9,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/6 (수) 04:30",
+    "home": "Arsenal",
+    "away": "Brentford",
+    "p_home": 0.5718,
+    "p_draw": 0.2356,
+    "p_away": 0.1926,
+    "xg_home": 1.8,
+    "xg_away": 0.9,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/6 (수) 04:30",
+    "home": "Brighton",
+    "away": "Bournemouth",
+    "p_home": 0.5233,
+    "p_draw": 0.2335,
+    "p_away": 0.2432,
+    "xg_home": 1.8,
+    "xg_away": 1.1,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/6 (수) 04:30",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "p_home": 0.423,
+    "p_draw": 0.2385,
+    "p_away": 0.3385,
+    "xg_home": 1.6,
+    "xg_away": 1.4,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/6 (수) 04:30",
+    "home": "Nott'm Forest",
+    "away": "Hull",
+    "p_home": 0.4127,
+    "p_draw": 0.2787,
+    "p_away": 0.3086,
+    "xg_home": 1.3,
+    "xg_away": 1.0,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/6 (수) 05:15",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "p_home": 0.2647,
+    "p_draw": 0.2488,
+    "p_away": 0.4865,
+    "xg_home": 1.1,
+    "xg_away": 1.6,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/7 (목) 04:30",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
+    "p_home": 0.2825,
+    "p_draw": 0.2108,
+    "p_away": 0.5067,
+    "xg_home": 1.6,
+    "xg_away": 2.2,
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/7 (목) 04:30",
+    "home": "Fulham",
+    "away": "Tottenham",
+    "p_home": 0.3659,
+    "p_draw": 0.2917,
+    "p_away": 0.3424,
+    "xg_home": 1.1,
+    "xg_away": 1.1,
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/7 (목) 04:30",
+    "home": "Ipswich",
+    "away": "Coventry",
+    "p_home": 0.4493,
+    "p_draw": 0.2328,
+    "p_away": 0.3179,
+    "xg_home": 1.7,
+    "xg_away": 1.4,
+    "score": [
+     2,
+     1
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/7 (목) 05:15",
+    "home": "Leeds",
+    "away": "Man City",
+    "p_home": 0.3536,
+    "p_draw": 0.259,
+    "p_away": 0.3874,
+    "xg_home": 1.3,
+    "xg_away": 1.4,
+    "score": [
+     0,
+     1
+    ]
+   },
+   {
+    "event": 20,
+    "kickoff": "1/8 (금) 05:00",
+    "home": "Man United",
+    "away": "Newcastle",
+    "p_home": 0.4568,
+    "p_draw": 0.2173,
+    "p_away": 0.3259,
+    "xg_home": 1.9,
+    "xg_away": 1.6,
+    "score": [
+     2,
+     1
+    ]
+   }
+  ],
+  "exp_pts": {
+   "Brentford": 8.9,
+   "Newcastle": 5.5,
+   "Bournemouth": 8.2,
+   "Coventry": 4.4,
+   "Leeds": 7.7,
+   "Fulham": 5.4,
+   "Man City": 8.9,
+   "Hull": 6.1,
+   "Liverpool": 8.6,
+   "Tottenham": 5.9,
+   "Brighton": 9.6,
+   "Ipswich": 4.3,
+   "Nott'm Forest": 7.2,
+   "Everton": 6.3,
+   "Sunderland": 6.0,
+   "Crystal Palace": 4.2,
+   "Arsenal": 10.8,
+   "Man United": 6.0,
+   "Chelsea": 8.7,
+   "Aston Villa": 5.8
+  }
+ },
+ "boxing_odds": {
+  "Arsenal": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.0351,
+     "p_title": 0.23076923076923078,
+     "p_top4": 0.8148148148148148,
+     "p_releg": 0.0
+    },
+    {
+     "label": "6~8점",
+     "share": 0.1647,
+     "p_title": 0.37765634486945965,
+     "p_top4": 0.8925318761384335,
+     "p_releg": 0.0
+    },
+    {
+     "label": "9~11점",
+     "share": 0.3653,
+     "p_title": 0.5724062414453873,
+     "p_top4": 0.9676977826444019,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.4349,
+     "p_title": 0.7656932628190388,
+     "p_top4": 0.9928719245803633,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Aston Villa": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4615,
+     "p_title": 0.0,
+     "p_top4": 0.0058504875406283855,
+     "p_releg": 0.053737811484290354
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3355,
+     "p_title": 0.0,
+     "p_top4": 0.022056631892697468,
+     "p_releg": 0.009239940387481372
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1588,
+     "p_title": 0.0006297229219143577,
+     "p_top4": 0.08501259445843828,
+     "p_releg": 0.0012594458438287153
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0442,
+     "p_title": 0.006787330316742082,
+     "p_top4": 0.20588235294117646,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Bournemouth": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.1725,
+     "p_title": 0.0011594202898550724,
+     "p_top4": 0.05507246376811594,
+     "p_releg": 0.00463768115942029
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3476,
+     "p_title": 0.0020138089758342925,
+     "p_top4": 0.1432681242807825,
+     "p_releg": 0.0
+    },
+    {
+     "label": "9~11점",
+     "share": 0.3308,
+     "p_title": 0.014207980652962516,
+     "p_top4": 0.3053204353083434,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.1491,
+     "p_title": 0.047619047619047616,
+     "p_top4": 0.4902749832327297,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Brentford": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.1198,
+     "p_title": 0.0008347245409015025,
+     "p_top4": 0.08848080133555926,
+     "p_releg": 0.0025041736227045075
+    },
+    {
+     "label": "6~8점",
+     "share": 0.2989,
+     "p_title": 0.0036801605888256944,
+     "p_top4": 0.22348611575777852,
+     "p_releg": 0.00033456005352960856
+    },
+    {
+     "label": "9~11점",
+     "share": 0.3632,
+     "p_title": 0.019273127753303965,
+     "p_top4": 0.39069383259911894,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.2181,
+     "p_title": 0.06785878037597433,
+     "p_top4": 0.6304447501146263,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Brighton": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.0847,
+     "p_title": 0.0070838252656434475,
+     "p_top4": 0.29161747343565525,
+     "p_releg": 0.0
+    },
+    {
+     "label": "6~8점",
+     "share": 0.2602,
+     "p_title": 0.02959262106072252,
+     "p_top4": 0.5161414296694851,
+     "p_releg": 0.0
+    },
+    {
+     "label": "9~11점",
+     "share": 0.3748,
+     "p_title": 0.08297758804695837,
+     "p_top4": 0.6939701173959445,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.2803,
+     "p_title": 0.1930074919728862,
+     "p_top4": 0.8558687120941848,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Chelsea": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.1654,
+     "p_title": 0.0,
+     "p_top4": 0.010278113663845224,
+     "p_releg": 0.022370012091898428
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3056,
+     "p_title": 0.000981675392670157,
+     "p_top4": 0.05660994764397906,
+     "p_releg": 0.002617801047120419
+    },
+    {
+     "label": "9~11점",
+     "share": 0.32,
+     "p_title": 0.0040625,
+     "p_top4": 0.1365625,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.209,
+     "p_title": 0.012440191387559809,
+     "p_top4": 0.3076555023923445,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Coventry": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.6746,
+     "p_title": 0.0,
+     "p_top4": 0.00014823599169878446,
+     "p_releg": 0.57560035576638
+    },
+    {
+     "label": "6~8점",
+     "share": 0.2442,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.28132678132678135
+    },
+    {
+     "label": "9~11점",
+     "share": 0.07,
+     "p_title": 0.0,
+     "p_top4": 0.002857142857142857,
+     "p_releg": 0.12142857142857143
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0112,
+     "p_title": 0.0,
+     "p_top4": 0.008928571428571428,
+     "p_releg": 0.0625
+    }
+   ]
+  },
+  "Crystal Palace": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.6888,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.8855981416957027
+    },
+    {
+     "label": "6~8점",
+     "share": 0.2327,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.6888697894284487
+    },
+    {
+     "label": "9~11점",
+     "share": 0.0683,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.4978038067349927
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0102,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.19607843137254902
+    }
+   ]
+  },
+  "Everton": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4015,
+     "p_title": 0.0,
+     "p_top4": 0.00099626400996264,
+     "p_releg": 0.13175591531755915
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3672,
+     "p_title": 0.0,
+     "p_top4": 0.0051742919389978215,
+     "p_releg": 0.032679738562091505
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1881,
+     "p_title": 0.000531632110579479,
+     "p_top4": 0.026049973418394472,
+     "p_releg": 0.006911217437533227
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0432,
+     "p_title": 0.0,
+     "p_top4": 0.0763888888888889,
+     "p_releg": 0.0023148148148148147
+    }
+   ]
+  },
+  "Fulham": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.5231,
+     "p_title": 0.0,
+     "p_top4": 0.0007646721468170522,
+     "p_releg": 0.2425922385777098
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3207,
+     "p_title": 0.0,
+     "p_top4": 0.0018709073900841909,
+     "p_releg": 0.08107265357031494
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1299,
+     "p_title": 0.0,
+     "p_top4": 0.010007698229407237,
+     "p_releg": 0.030792917628945343
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0263,
+     "p_title": 0.0,
+     "p_top4": 0.04182509505703422,
+     "p_releg": 0.011406844106463879
+    }
+   ]
+  },
+  "Hull": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4336,
+     "p_title": 0.0,
+     "p_top4": 0.008994464944649446,
+     "p_releg": 0.02283210332103321
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3566,
+     "p_title": 0.00028042624789680314,
+     "p_top4": 0.035053280987100394,
+     "p_releg": 0.002243409983174425
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1668,
+     "p_title": 0.002997601918465228,
+     "p_top4": 0.13009592326139088,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.043,
+     "p_title": 0.0069767441860465115,
+     "p_top4": 0.27209302325581397,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Ipswich": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.656,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.7579268292682927
+    },
+    {
+     "label": "6~8점",
+     "share": 0.2625,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.47695238095238096
+    },
+    {
+     "label": "9~11점",
+     "share": 0.0728,
+     "p_title": 0.0,
+     "p_top4": 0.0013736263736263737,
+     "p_releg": 0.2815934065934066
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0087,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.12643678160919541
+    }
+   ]
+  },
+  "Leeds": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.236,
+     "p_title": 0.000847457627118644,
+     "p_top4": 0.06610169491525424,
+     "p_releg": 0.003389830508474576
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3604,
+     "p_title": 0.004994450610432853,
+     "p_top4": 0.17702552719200887,
+     "p_releg": 0.0002774694783573807
+    },
+    {
+     "label": "9~11점",
+     "share": 0.2867,
+     "p_title": 0.013951866062085804,
+     "p_top4": 0.3515870247645623,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.1169,
+     "p_title": 0.04448246364414029,
+     "p_top4": 0.553464499572284,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Liverpool": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.1519,
+     "p_title": 0.005266622778143515,
+     "p_top4": 0.17248189598420013,
+     "p_releg": 0.0006583278472679394
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3245,
+     "p_title": 0.012326656394453005,
+     "p_top4": 0.3337442218798151,
+     "p_releg": 0.0
+    },
+    {
+     "label": "9~11점",
+     "share": 0.3325,
+     "p_title": 0.04481203007518797,
+     "p_top4": 0.5386466165413534,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.1911,
+     "p_title": 0.10622710622710622,
+     "p_top4": 0.7085295656724229,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Man City": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.1303,
+     "p_title": 0.03607060629316961,
+     "p_top4": 0.511128165771297,
+     "p_releg": 0.0
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3035,
+     "p_title": 0.1130148270181219,
+     "p_top4": 0.7331136738056013,
+     "p_releg": 0.0
+    },
+    {
+     "label": "9~11점",
+     "share": 0.348,
+     "p_title": 0.22126436781609196,
+     "p_top4": 0.8675287356321839,
+     "p_releg": 0.0
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.2182,
+     "p_title": 0.38725939505041246,
+     "p_top4": 0.9569202566452796,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Man United": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4288,
+     "p_title": 0.0,
+     "p_top4": 0.0006996268656716418,
+     "p_releg": 0.4857742537313433
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3642,
+     "p_title": 0.0,
+     "p_top4": 0.0005491488193300384,
+     "p_releg": 0.23393739703459637
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1705,
+     "p_title": 0.0,
+     "p_top4": 0.0035190615835777126,
+     "p_releg": 0.09149560117302052
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0365,
+     "p_title": 0.0,
+     "p_top4": 0.0136986301369863,
+     "p_releg": 0.038356164383561646
+    }
+   ]
+  },
+  "Newcastle": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.5142,
+     "p_title": 0.0,
+     "p_top4": 0.0011668611435239206,
+     "p_releg": 0.07681835861532478
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3184,
+     "p_title": 0.0,
+     "p_top4": 0.009422110552763818,
+     "p_releg": 0.016017587939698492
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1357,
+     "p_title": 0.0,
+     "p_top4": 0.04126750184229919,
+     "p_releg": 0.0029476787030213707
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0317,
+     "p_title": 0.0,
+     "p_top4": 0.11356466876971609,
+     "p_releg": 0.0
+    }
+   ]
+  },
+  "Nott'm Forest": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.2912,
+     "p_title": 0.0,
+     "p_top4": 0.00034340659340659343,
+     "p_releg": 0.18543956043956045
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3612,
+     "p_title": 0.0,
+     "p_top4": 0.003045404208194906,
+     "p_releg": 0.061461794019933555
+    },
+    {
+     "label": "9~11점",
+     "share": 0.2516,
+     "p_title": 0.000397456279809221,
+     "p_top4": 0.007154213036565978,
+     "p_releg": 0.017090620031796504
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.096,
+     "p_title": 0.0,
+     "p_top4": 0.035416666666666666,
+     "p_releg": 0.0020833333333333333
+    }
+   ]
+  },
+  "Sunderland": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4519,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.5377295861916354
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3499,
+     "p_title": 0.0,
+     "p_top4": 0.0,
+     "p_releg": 0.28236639039725636
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1602,
+     "p_title": 0.0,
+     "p_top4": 0.0006242197253433209,
+     "p_releg": 0.13920099875156056
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.038,
+     "p_title": 0.0,
+     "p_top4": 0.007894736842105263,
+     "p_releg": 0.05263157894736842
+    }
+   ]
+  },
+  "Tottenham": {
+   "buckets": [
+    {
+     "label": "5점 이하",
+     "share": 0.4718,
+     "p_title": 0.000423908435777872,
+     "p_top4": 0.011021619330224672,
+     "p_releg": 0.02373887240356083
+    },
+    {
+     "label": "6~8점",
+     "share": 0.3453,
+     "p_title": 0.0002896032435563278,
+     "p_top4": 0.046336518969012454,
+     "p_releg": 0.0026064291920069507
+    },
+    {
+     "label": "9~11점",
+     "share": 0.1473,
+     "p_title": 0.0033944331296673455,
+     "p_top4": 0.12763068567549218,
+     "p_releg": 0.0006788866259334691
+    },
+    {
+     "label": "12점 이상",
+     "share": 0.0356,
+     "p_title": 0.0056179775280898875,
+     "p_top4": 0.31179775280898875,
+     "p_releg": 0.0
+    }
+   ]
+  }
+ },
+ "boxing_history": {
+  "seasons": [
+   {
+    "season": "2021-22",
+    "champion": "Man City",
+    "champ_ppg": 3.0,
+    "champ_window_rank": 1
+   },
+   {
+    "season": "2022-23",
+    "champion": "Man City",
+    "champ_ppg": 2.33,
+    "champ_window_rank": 3
+   },
+   {
+    "season": "2023-24",
+    "champion": "Man City",
+    "champ_ppg": 3.0,
+    "champ_window_rank": 1
+   },
+   {
+    "season": "2024-25",
+    "champion": "Liverpool",
+    "champ_ppg": 2.5,
+    "champ_window_rank": 3
+   },
+   {
+    "season": "2025-26",
+    "champion": "Arsenal",
+    "champ_ppg": 3.0,
+    "champ_window_rank": 1
+   }
+  ],
+  "summary": {
+   "champ_ppg_min": 2.33,
+   "champ_top3": 5
+  }
+ },
+ "after_boxing": {
+  "seasons": [
+   {
+    "season": "2021-22",
+    "leader": "Man City",
+    "leader_pts": 53,
+    "champion": "Man City",
+    "kept": true,
+    "champ_rank_after": 1,
+    "gap_after": 0
+   },
+   {
+    "season": "2022-23",
+    "leader": "Arsenal",
+    "leader_pts": 44,
+    "champion": "Man City",
+    "kept": false,
+    "champ_rank_after": 2,
+    "gap_after": 5
+   },
+   {
+    "season": "2023-24",
+    "leader": "Liverpool",
+    "leader_pts": 45,
+    "champion": "Man City",
+    "kept": false,
+    "champ_rank_after": 3,
+    "gap_after": 5
+   },
+   {
+    "season": "2024-25",
+    "leader": "Liverpool",
+    "leader_pts": 46,
+    "champion": "Liverpool",
+    "kept": true,
+    "champ_rank_after": 1,
+    "gap_after": 0
+   },
+   {
+    "season": "2025-26",
+    "leader": "Arsenal",
+    "leader_pts": 48,
+    "champion": "Arsenal",
+    "kept": true,
+    "champ_rank_after": 1,
+    "gap_after": 0
+   }
+  ],
+  "summary": {
+   "n": 5,
+   "kept": 3
+  }
+ },
+ "teams": {
+  "Arsenal": {
+   "short": "ARS",
+   "color": "#DB0007",
+   "text_color": "#FFFFFF"
+  },
+  "Aston Villa": {
+   "short": "AVL",
+   "color": "#670E36",
+   "text_color": "#FFFFFF"
+  },
+  "Bournemouth": {
+   "short": "BOU",
+   "color": "#B50E12",
+   "text_color": "#FFFFFF"
+  },
+  "Brentford": {
+   "short": "BRE",
+   "color": "#C8102E",
+   "text_color": "#FFFFFF"
+  },
+  "Brighton": {
+   "short": "BHA",
+   "color": "#0057B8",
+   "text_color": "#FFFFFF"
+  },
+  "Chelsea": {
+   "short": "CHE",
+   "color": "#034694",
+   "text_color": "#FFFFFF"
+  },
+  "Coventry": {
+   "short": "COV",
+   "color": "#59CBE8",
+   "text_color": "#1A1A1A"
+  },
+  "Crystal Palace": {
+   "short": "CRY",
+   "color": "#1B458F",
+   "text_color": "#FFFFFF"
+  },
+  "Everton": {
+   "short": "EVE",
+   "color": "#003399",
+   "text_color": "#FFFFFF"
+  },
+  "Fulham": {
+   "short": "FUL",
+   "color": "#FFFFFF",
+   "text_color": "#1A1A1A"
+  },
+  "Hull": {
+   "short": "HUL",
+   "color": "#F5A12D",
+   "text_color": "#1A1A1A"
+  },
+  "Ipswich": {
+   "short": "IPS",
+   "color": "#3A64A3",
+   "text_color": "#FFFFFF"
+  },
+  "Leeds": {
+   "short": "LEE",
+   "color": "#FFCD00",
+   "text_color": "#1D428A"
+  },
+  "Liverpool": {
+   "short": "LIV",
+   "color": "#C8102E",
+   "text_color": "#FFFFFF"
+  },
+  "Man City": {
+   "short": "MCI",
+   "color": "#6CABDD",
+   "text_color": "#1C2C5B"
+  },
+  "Man United": {
+   "short": "MUN",
+   "color": "#DA291C",
+   "text_color": "#FFFFFF"
+  },
+  "Newcastle": {
+   "short": "NEW",
+   "color": "#241F20",
+   "text_color": "#FFFFFF"
+  },
+  "Nott'm Forest": {
+   "short": "NFO",
+   "color": "#B80000",
+   "text_color": "#FFFFFF"
+  },
+  "Tottenham": {
+   "short": "TOT",
+   "color": "#132257",
+   "text_color": "#FFFFFF"
+  },
+  "Sunderland": {
+   "short": "SUN",
+   "color": "#D3172B",
+   "text_color": "#FFFFFF"
+  }
+ },
+ "default_team": "Arsenal"
+}

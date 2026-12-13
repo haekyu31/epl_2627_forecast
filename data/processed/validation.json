@@ -1,0 +1,44 @@
+[
+ {
+  "season": "2025-26",
+  "champion_pred": "Arsenal",
+  "champion_actual": "Arsenal",
+  "title_hit": true,
+  "p_title_pred": 0.852,
+  "p_title_actual": 0.852,
+  "top4_hit": 3,
+  "releg_hit": 3,
+  "exact": 10,
+  "off3": 8,
+  "mae": 2.5,
+  "mae_table": 2.8
+ },
+ {
+  "season": "2024-25",
+  "champion_pred": "Liverpool",
+  "champion_actual": "Liverpool",
+  "title_hit": true,
+  "p_title_pred": 0.703,
+  "p_title_actual": 0.703,
+  "top4_hit": 4,
+  "releg_hit": 2,
+  "exact": 6,
+  "off3": 7,
+  "mae": 2.1,
+  "mae_table": 2.2
+ },
+ {
+  "season": "2023-24",
+  "champion_pred": "Arsenal",
+  "champion_actual": "Man City",
+  "title_hit": false,
+  "p_title_pred": 0.36,
+  "p_title_actual": 0.311,
+  "top4_hit": 3,
+  "releg_hit": 3,
+  "exact": 5,
+  "off3": 5,
+  "mae": 1.8,
+  "mae_table": 1.4
+ }
+]

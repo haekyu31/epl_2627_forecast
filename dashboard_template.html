@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-27 EPL 시즌 끝 순위 & 1월 영입 포인트</title>
+<meta name="claude:search" content="잉글랜드 프리미어리그 2026-27 시즌의 최종 순위를 1만 번 시뮬레이션으로 예측하고 1월 이적시장 영입 포인트를 보여 주는 비즈니스 대시보드입니다. 팀을 고르면 예상 순위, 박싱데이 구간 경기 예측, 선수 만족도 점수와 포지션별 영입 필요도·EPL 선수 중 영입 후보를 세 페이지로 나눠 봅니다. 축구 순위 예측, 스포츠 분석 대시보드, 이적시장 분석.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  /* VOICE: 신문 그래픽 데스크처럼 결론 먼저, 숫자는 정확하게
+     IDEA: 구단 분석실의 주간 브리핑 보드 — 한 장에 한 질문
+     PICTURE: 페이지마다 핵심 차트 또는 표 하나가 화면의 절반
+     COLOUR and TYPE: PRD 색(보라 #37003C, 위험 빨강 #DC2626, 회색), Pretendard
+     LAYOUT: 위쪽 메뉴 + 한 화면에 들어가는 그리드, 스크롤 없음 */
+  :root {
+    color-scheme: light;
+    --main: #37003C; --main-soft: #EDE5EE; --risk: #DC2626; --risk-soft: #FDECEC; --ok: #15803D;
+    --gray: #9CA3AF; --gray-soft: #F3F4F6; --line: #E5E7EB;
+    --ink: #111827; --ink-2: #4B5563; --ink-3: #6B7280;
+    /* 창 크기에 따라 자연스럽게 늘고 줄어드는 글자 크기 (최소~최대 사이) */
+    --fs-l: clamp(18px, 1.15vw, 24px); --fs-m: clamp(13px, 0.76vw, 15px); --fs-s: clamp(11.5px, 0.66vw, 13px); --hd: 60px;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html, body { height: 100%; }
+  body { margin: 0; color: var(--ink); font-family: Pretendard, -apple-system, "Malgun Gothic", sans-serif; font-size: var(--fs-m); overflow: hidden; background: #fff; }
+  a { color: var(--main); }
+  .top { position: sticky; top: 0; z-index: 50; height: var(--hd); display: flex; align-items: center; gap: 18px; padding: 0 24px; background: var(--main); color: #fff; }
+  .brand { font-weight: 800; font-size: 16px; white-space: nowrap; color: #fff; text-decoration: none; }
+  .brand:hover { opacity: .85; }
+  .brand small { display: block; font-weight: 400; font-size: 11px; opacity: .75; }
+  nav { display: flex; gap: 4px; flex: 1; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: 14px; opacity: .8; white-space: nowrap; }
+  nav a:hover { opacity: 1; background: rgba(255,255,255,.12); }
+  nav a.on { opacity: 1; background: #fff; color: var(--main); font-weight: 700; }
+  nav a.cta { opacity: 1; font-weight: 700; box-shadow: inset 0 0 0 2px #fff; margin-left: 6px; }
+  nav a.cta.on { box-shadow: none; }
+  .cta-line { display: inline-block; margin-top: 6px; color: #fff; font-weight: 700; }
+  .filter { display: flex; align-items: center; gap: 8px; font-size: var(--fs-s); }
+  select { font: inherit; font-size: 15px; padding: 7px 10px; border: 0; border-radius: 8px; background: #fff; color: var(--ink); min-width: 170px; min-height: 36px; }
+  .page { display: none; padding: clamp(10px, 0.9vw, 18px) clamp(12px, 1.25vw, 26px); gap: clamp(8px, 0.75vw, 14px); height: calc(100vh - var(--hd)); overflow: hidden; }
+  .page.on { display: grid; }
+  .col { height: 100%; }
+  #overview { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+  #boxing-day { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+  /* 창이 작아 한 화면에 다 안 들어가면 카드를 누르지 않고 페이지를 스크롤 */
+  #january { overflow-y: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); grid-template-rows: minmax(0, 1fr) auto; }
+  .col3 { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); gap: 10px; min-height: 0; }
+  .offer { grid-template-rows: auto auto minmax(0, 1fr); }
+  #january .card.hl { overflow: visible; flex-shrink: 0; }
+  #january .col3:first-child { grid-template-rows: auto auto auto minmax(150px, 1fr); }
+  /* 영입이 많은 팀: 표 높이만큼 페이지가 늘지 않도록 높이 기준 0 + 남는 칸 채우기, 넘치면 칸 안에서 스크롤 */
+  #january #signings.scrollbox { flex: 1 1 0; height: 0; min-height: 90px; }
+  .sechead { font-size: 17px; font-weight: 800; color: var(--main); }
+  .sechead span { font-size: var(--fs-s); font-weight: 500; color: var(--ink-3); margin-left: 6px; }
+  .card.hl { border: 2px solid var(--main); }
+  .rechead { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+  .tabs { display: flex; gap: 6px; }
+  .tab { font: inherit; font-size: 14px; font-weight: 600; padding: 6px 14px; min-height: 36px; border-radius: 999px; border: 1px solid var(--main); background: #fff; color: var(--main); cursor: pointer; }
+  .tab small { font-weight: 400; opacity: .75; }
+  .tab.on { background: var(--main); color: #fff; }
+  .tab:focus-visible { outline: 2px solid var(--risk); outline-offset: 2px; }
+  .scrollbox { overflow-y: auto; min-height: 0; flex: 1; }
+  .fillbox { flex: 1; min-height: 0; } .fillbox table { height: 100%; }
+  #boxing-day > .col:first-child { grid-template-rows: minmax(0, 1.25fr) minmax(0, 1fr); height: 100%; }
+  #boxing-day > .col:nth-child(2) { grid-template-rows: auto minmax(0, 1fr); height: 100%; }
+  #boxing-day td { font-size: clamp(12px, 0.8vw, 15px); } #boxing-day .bd td { font-size: clamp(12.5px, 0.85vw, 16px); padding: 4px 6px; white-space: nowrap; }
+  #boxing-day .kpi .value { font-size: clamp(20px, 1.5vw, 28px); }
+  #january td { font-size: clamp(12px, 0.75vw, 14px); padding: 6px; }
+  #january ul.plain { font-size: clamp(12.5px, 0.78vw, 14.5px); line-height: 1.9; }
+  #january .card h2 { font-size: 16px; }
+  .scrollbox thead th, #standWrap thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+  #standWrap td { padding: 4px 6px; font-size: clamp(12px, 0.75vw, 14px); }
+  .opp { color: inherit; text-decoration: none; border-bottom: 1px dashed var(--gray); cursor: pointer; }
+  .opp:hover { color: var(--main); border-bottom-color: var(--main); }
+  .swap { margin: 6px 0 0; padding: 5px 10px; border-radius: 8px; background: #F7F2F8; font-size: var(--fs-s); color: var(--ink-2); }
+  .swap b { color: var(--main); }
+  .ovright { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 14px; min-height: 0; }
+  #valCard table td, #valCard table th { padding: 2px 6px; } #valCard .vsum { margin-top: 4px; font-size: var(--fs-s); color: var(--ink-2); }
+  /* 검증 카드는 보조 정보라 작게, 최종 순위 히스토그램이 더 크게 보이도록 */
+  .card.slim { padding-top: 10px; padding-bottom: 10px; } .card.slim h2 { font-size: var(--fs-m); margin-bottom: 4px; } .card.slim table { font-size: var(--fs-s); }
+  .row2 { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 14px; min-height: 0; }
+  .col { display: grid; gap: 14px; align-content: start; min-height: 0; }
+  .kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .kpi { background: var(--gray-soft); border-radius: 12px; padding: 11px 14px; text-decoration: none; color: inherit; display: block; }
+  .kpi.main { background: var(--main-soft); }
+  a.kpi:hover { outline: 2px solid var(--main); }
+  .kpi .label { font-size: var(--fs-s); color: var(--ink-2); }
+  .kpi .value { font-size: var(--fs-l); font-weight: 700; margin: 4px 0 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .delta { font-size: var(--fs-s); color: var(--ink-3); }
+  .up { color: var(--ok); } .down { color: var(--risk); }
+  .insight { display: block; background: var(--main); color: #fff; border-radius: 12px; padding: 11px 16px; line-height: 1.5; text-decoration: none; cursor: pointer; transition: filter .15s; }
+  .insight:hover { filter: brightness(1.25); } .insight .cta-line { text-decoration: underline; font-weight: 700; }
+  .tag.good { background: #DCFCE7; color: #15803D; } .tag.warn { background: var(--risk-soft); color: var(--risk); }
+  .card { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+  .card h2 { font-size: 15px; margin: 0 0 3px; }
+  .cap { font-size: var(--fs-s); color: var(--ink-3); margin: 0 0 10px; line-height: 1.5; }
+  .grow { flex: 1; min-height: 0; position: relative; }
+  table { width: 100%; border-collapse: collapse; font-size: var(--fs-s); }
+  th { text-align: right; color: var(--ink-3); font-weight: 500; padding: 5px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  td { text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--gray-soft); font-variant-numeric: tabular-nums; }
+  th.l, td.l { text-align: left; }
+  #standings tr { cursor: pointer; } #standings tr:hover { background: var(--gray-soft); }
+  tr.sel { background: var(--main-soft); font-weight: 700; }
+  tr.zone-top4 td { border-bottom: 2px solid var(--main); } tr.zone-safe td { border-bottom: 2px solid var(--risk); }
+  .bar { display: inline-block; height: 8px; border-radius: 0 4px 4px 0; background: var(--main); vertical-align: middle; margin-right: 6px; }
+  .bar.risk { background: var(--risk); }
+  .mv { font-size: 11px; margin-left: 4px; }
+  .badge { display: inline-block; min-width: 34px; padding: 1px 5px; border-radius: 5px; font-size: 11px; font-weight: 700; text-align: center; margin-right: 6px; vertical-align: 1px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+  .pill { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .pill.lo { background: var(--risk-soft); color: var(--risk); } .pill.mid { background: var(--gray-soft); color: var(--ink-2); } .pill.hi { background: #E7F6EC; color: var(--ok); }
+  .g-만족 { background: #E7F6EC; color: var(--ok); } .g-보통 { background: var(--gray-soft); color: var(--ink-2); }
+  .g-아쉬움 { background: var(--risk-soft); color: var(--risk); } .g-출전 { background: #fff; color: var(--ink-3); box-shadow: inset 0 0 0 1px var(--line); }
+  .bad { color: var(--risk); font-weight: 700; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: var(--risk-soft); color: var(--risk); margin-left: 4px; font-weight: 600; }
+  .wdl { display: inline-flex; width: clamp(70px, 8vw, 180px); height: 12px; border-radius: 6px; overflow: hidden; vertical-align: middle; margin-right: 8px; background: var(--gray-soft); }
+  .wdl span { display: block; height: 100%; }
+  .bd td { padding: 11px 8px; font-size: 14px; } .bd th { font-size: var(--fs-s); }
+  .tiles { display: grid; gap: 12px; }
+  ul.plain { margin: 4px 0 0; padding-left: 18px; color: var(--ink-2); font-size: var(--fs-s); line-height: 1.75; }
+  /* 꼬리글 표준 양식: 왼쪽 라벨 + 오른쪽 내용, 첫 줄 '출처', 마지막 줄 '참고' */
+  .notes { grid-column: 1 / -1; display: grid; gap: 3px; border-top: 1px solid var(--line); padding-top: 8px; font-size: 12px; color: var(--ink-3); line-height: 1.55; }
+  .nil { color: var(--ink-3); }
+  #bdOdds tr.likely td { background: #F7F2F8; }
+  .pill.inj { background: var(--risk-soft); color: var(--risk); }
+  .inj-ic { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; margin-left: 4px; border-radius: 50%; background: var(--risk); color: #fff; font-size: 13px; font-weight: 800; line-height: 1; vertical-align: 1px; }
+  .notes .nrow { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px; }
+  .notes .nlab { font-weight: 700; color: var(--main); white-space: nowrap; }
+  .notes b { color: var(--ink); font-weight: 600; }
+  /* 3번 탭 각주는 내용이 길어 작은 칸 안에서 스크롤 (카드가 한 화면에 들어가도록) */
+  .more { font-size: var(--fs-s); margin-top: auto; padding-top: 8px; }
+  @media (max-width: 1000px), (max-height: 640px) {
+    body { overflow: auto; } .page { height: auto; overflow: visible; }
+    #boxing-day, #january, .row2 { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+    #boxing-day > .col, #january .col3 { height: auto; grid-template-rows: none; }
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grow { min-height: 260px; }
+    #standWrap { max-height: 420px; } .fillbox table { height: auto; }
+    nav a { padding: 6px 8px; font-size: 13px; } .brand small { display: none; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#overview">EPL 2026-27 순위 전망<small id="subtitle"></small></a>
+  <nav id="nav">
+    <a href="#overview">시즌 전망</a>
+    <a href="#boxing-day">박싱데이</a>
+    <a href="#january" class="cta">선수 평가 · 1월 이적시장 제안</a>
+  </nav>
+  <label class="filter">팀 <select id="team" aria-label="팀 선택"></select></label>
+</header>
+
+<main>
+  <section class="page" id="overview">
+    <div class="kpis" id="kpis"></div>
+    <a class="insight" id="insight" href="#january"></a>
+    <div class="row2">
+      <div class="card">
+        <h2 id="tableTitle">예상 최종 순위표</h2>
+        <div id="standWrap" style="overflow-y:auto;flex:1;min-height:0">
+          <table><thead><tr><th>예상</th><th class="l">팀</th><th>현재</th><th>승점→예상</th><th>우승</th><th>4위권</th><th>강등</th></tr></thead>
+            <tbody id="standings"></tbody></table>
+        </div>
+      </div>
+      <div class="ovright">
+        <div class="card hl" id="rankCard">
+          <h2 id="rankTitle"></h2>
+          <p class="cap">최종 순위별 확률 · 보라 = 4위권, 빨강 = 강등권(18~20위)</p>
+          <div class="grow"><canvas id="rankChart" aria-label="최종 순위 확률 막대 차트"></canvas></div>
+        </div>
+        <div class="card slim" id="valCard">
+          <h2>이 예측, 지난 시즌엔 얼마나 맞았나</h2>
+          <div id="valBody"></div>
+        </div>
+      </div>
+    </div>
+    <footer class="notes" id="footer">
+      <div class="nrow"><span class="nlab">출처</span><span><span class="src-line"></span></span></div>
+      <div class="nrow"><span class="nlab">사용 모델</span><span><b>포아송 득점 모델 + 몬테카를로 시뮬레이션</b> — 팀마다 공격력·수비력을 추정해 경기별 예상 득점을 만들고, 실제 골 수는 포아송 분포로 뽑아 남은 시즌을 <span class="n-sims"></span>번 가상으로 치른 뒤 순위를 셈</span></div>
+      <div class="nrow"><span class="nlab">기준</span><span>팀 전력 = 이번 시즌 득점·실점(xG 50% + 실제 50%) + 지난 시즌 25% · 불확실성: 시뮬레이션마다 팀 전력에 ±<span class="n-sd"></span>% 안팎 변동(지난 5시즌 순위 변동폭에 맞춤) · 4위권 = 챔피언스리그, 18~20위 = 강등권 · 강등 확률 10% 이상이면 강등 싸움으로 표시 · 지난 시즌 검증 = 각 시즌 14라운드 시점에서 같은 방식(전 시즌 25% 반영)으로 예측해 실제 최종 순위와 비교</span></div>
+      <div class="nrow"><span class="nlab">참고</span><span>데이터 검증: FPL 기록을 football-data 경기 결과와 대조해 140경기 스코어·385골 일치 · 포지션은 FPL 기준 4개(세부 구분 없음) · 선수 이름은 FPL 영어 표기 · 팀 배지는 구단 로고가 아닌 대표색 + 약칭</span></div>
+    </footer>
+  </section>
+
+  <section class="page" id="boxing-day">
+    <div class="col">
+      <div class="card" id="boxingDay">
+        <h2 id="bdTitle">박싱데이 구간 (16~20R) 일정과 예측</h2>
+        <div class="fillbox"><table class="bd"><thead><tr><th class="l">날짜</th><th class="l">라운드</th><th class="l">장소</th><th class="l">상대</th><th class="l">승 · 무 · 패</th><th>예상 스코어</th></tr></thead>
+          <tbody id="bdRows"></tbody></table></div>
+      </div>
+      <div class="card">
+        <h2 id="bdOddsTitle">이 5경기 승점에 따라 시즌 끝이 어떻게 달라지나</h2>
+        <div class="fillbox"><table><thead><tr id="bdOddsHead"></tr></thead><tbody id="bdOdds"></tbody></table></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="tiles" id="bdTiles"></div>
+      <div class="card">
+        <h2 id="bdHistTitle">박싱데이 직후 1위, 그대로 우승했나?</h2>
+        <div class="fillbox"><table><thead><tr><th class="l">시즌</th><th class="l">박싱데이 직후 1위</th><th class="l">최종 우승</th><th class="l">결과</th><th>우승팀 구간 경기당 승점</th></tr></thead><tbody id="bdHist"></tbody></table></div>
+      </div>
+    </div>
+    <footer class="notes" id="bdNotes">
+      <div class="nrow"><span class="nlab">출처</span><span><span class="src-line"></span></span></div>
+      <div class="nrow"><span class="nlab">사용 모델</span><span>순위 예측과 같은 모델(팀 공격·수비력 + 전력 불확실성)로 1만 번 시뮬레이션 · 예상 스코어 = 가장 유력한 결과(승·무·패) 안에서 가장 흔한 스코어 · 구간 승점별 확률 = 같은 시뮬레이션을 이 5경기에서 딴 승점으로 나눠 다시 셈("가능성" = 그 승점대가 나온 비율)</span></div>
+      <div class="nrow"><span class="nlab">기준</span><span>박싱데이 구간 = 16~20라운드(12/20~1/5) · 시간은 한국 시간 · 우승팀 기준선 = 지난 5시즌 우승팀의 이 구간 경기당 승점(구간 순위는 같은 기간 20팀 중) · 박싱데이 직후 1위 = 1/5까지 치른 경기 기준 순위표 1위 · 역전 우승 = 그 시점 1위가 아니던 팀이 최종 우승한 경우(직후 순위·1위와 승점 차 표시)</span></div>
+      <div class="nrow"><span class="nlab">참고</span><span>지난 5시즌 우승팀은 박싱데이 구간에서 모두 경기당 2.33점 이상(구간 3위 안)을 따 무너지지 않았음</span></div>
+    </footer>
+  </section>
+
+
+  <section class="page" id="january">
+    <div class="col3">
+      <div class="sechead">선수 평가 <span>지금 스쿼드, 누가 해내고 누가 부족한가</span></div>
+      <div class="card"><h2 id="keyTitle">핵심 선수</h2><div id="keyList"></div></div>
+      <div class="card"><h2>활약이 아쉬운 선수</h2><div id="underList"></div></div>
+      <div class="card"><h2 id="sigTitle">여름 영입 선수 평가</h2><div id="signings" class="scrollbox"></div></div>
+    </div>
+    <div class="col3 offer">
+      <div class="sechead">1월 이적시장 제안 <span>이 자리를 채우면 순위가 바뀐다</span></div>
+      <div class="card hl">
+        <div class="rechead"><h2 id="recTitle">1월에 반드시 데려와야 할 선수 (EPL 선수 중)</h2><div id="recTabs" class="tabs" role="group" aria-label="영입 포지션 선택"></div></div>
+        
+        <div id="recruits"></div>
+        <p id="swapLine" class="swap"></p>
+      </div>
+      <div class="card">
+        <h2 id="posTitle"></h2>
+        <div class="grow" style="min-height:90px"><canvas id="posChart" aria-label="포지션별 영입 필요도 가로 막대 차트"></canvas></div>
+        <table style="margin-top:8px"><thead><tr><th class="l">포지션</th><th>생산성</th><th>주전 의존도</th><th>결장 비중</th><th>평균 나이</th></tr></thead>
+          <tbody id="metrics"></tbody></table>
+      </div>
+    </div>
+    <footer class="notes" id="janNotes">
+      <div class="nrow"><span class="nlab">출처</span><span><span class="src-line"></span></span></div>
+      <div class="nrow"><span class="nlab">선수 평가</span><span>핵심 선수 = FPL 포인트(공식 판타지 게임 점수, 출전·골·도움·무실점·보너스 합산) 상위 3명 · 아쉬운 선수(450분 이상) = 미드필더·공격수 골+도움이 기대치보다 1개 이상 적음, 수비수 만족도 40점 미만, 골키퍼 기대보다 2골 이상 더 실점 · 만족도 점수 = 같은 포지션 백분위 + 출전 비중(70점 이상 만족, 40점 미만 아쉬움) · 여름 영입 = 6월 이후 입단(임대·출전 0분 유스 제외)</span></div>
+      <div class="nrow"><span class="nlab">영입 제안</span><span><span id="recCap"></span> · 1월 이후 경기에만 반영 · 붙박이 주전(출전 비중 80% 이상)·골키퍼·교체 위주(90분당 선발 0.5 미만) 제외 · 미드필드 후보 점수 = 같은 포지션 백분위로 90분당 xG+xA 70% + 보정 수비 기여 30%(예상 승점은 xG+xA로만 계산) · 팀 맞춤 수비 점수 = 수비 기여형(보정 수비 기여 — 팀 수비 부담 보정)과 실점 억제형(뛸 때 팀 기대실점, 낮을수록 좋음)을 팀 약점에 맞춰 섞은 백분위 점수 · 영입 필요도 = 20팀과 비교한 생산성 40%·결장 비중 25%·주전 의존도 20%·나이 15% 가중 점수(0 = 평균, +면 급함)</span></div>
+      <div class="nrow"><span class="nlab">참고</span><span><span class="inj-ic">+</span> = 부상, 징계 · N경기 = 남은 결장 경기 수(2026-12-10 기준) · 표는 20팀 중 순위(1위 = 가장 좋음, 15위 이하 빨간색)<span id="whatifLine"></span></span></div>
+    </footer>
+  </section>
+
+</main>
+
+<script>
+{
+const DATA = /*__DATA__*/null;
+
+const KO = {"Arsenal":"아스널","Aston Villa":"애스턴 빌라","Bournemouth":"본머스","Brentford":"브렌트퍼드","Brighton":"브라이턴",
+  "Chelsea":"첼시","Coventry":"코번트리","Crystal Palace":"크리스털 팰리스","Everton":"에버턴","Fulham":"풀럼","Hull":"헐 시티",
+  "Ipswich":"입스위치","Leeds":"리즈","Liverpool":"리버풀","Man City":"맨체스터 시티","Man United":"맨체스터 유나이티드",
+  "Newcastle":"뉴캐슬","West Ham":"웨스트햄","Wolves":"울버햄프턴","Burnley":"번리","Leicester":"레스터","Southampton":"사우샘프턴","Sheffield United":"셰필드 유나이티드","Luton":"루턴","Norwich":"노리치","Watford":"왓퍼드","Nott'm Forest":"노팅엄 포리스트","Sunderland":"선덜랜드","Tottenham":"토트넘"};
+const POS_KO = {GKP:"골키퍼", DEF:"수비", MID:"미드필드", FWD:"공격"};
+const POS3 = ["DEF","MID","FWD"];
+const PAGES = ["overview", "boxing-day", "january"];
+const ALIAS = {"players": "january"};  // 예전 링크 호환
+const C = {main:"#37003C", risk:"#DC2626", gray:"#9CA3AF", ink2:"#4B5563", line:"#E5E7EB"};
+function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+const ko = t => esc(KO[t] || t);
+const eunNeun = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c <= 11171 && c % 28 ? "은" : "는"; };
+const pct = p => `${Math.round(p * 100)}%`;
+// 시즌 전망 표·카드: 반올림해 0%면 '–'(가능성 없음)로 표시
+function pctOrDash(p) { return Math.round(p * 100) === 0 ? `<span class="nil">–</span>` : pct(p); }
+const barW = p => Math.round(p * 100) === 0 ? 0 : Math.max(2, Math.round(p * 40));
+const $ = id => document.getElementById(id);
+const byTeam = Object.fromEntries(DATA.table.map(r => [r.team, r]));
+const expRank = Object.fromEntries(DATA.table.map((r, i) => [r.team, i + 1]));
+const whatifRank = (team, w) => 1 + DATA.table.filter(r => r.team !== team && r.mean_rank < w.mean_rank).length;
+const RELEG_FIGHT = 0.10;  // 강등 확률 10% 이상이면 강등 싸움
+const isRelegationFight = r => r.p_releg >= RELEG_FIGHT;
+const METRIC_KO = {MID: "후보 점수(공격 70·수비 30)", FWD: "90분당 xG+xA", DEF: "팀 맞춤 수비 점수", GKP: "90분당 선방"};
+let rankChart, posChart;
+
+if (window.Chart) { Chart.defaults.font.family = "Pretendard, 'Malgun Gothic', sans-serif"; Chart.defaults.color = C.ink2; }
+
+function route() {
+  const h = ALIAS[location.hash.slice(1)] || location.hash.slice(1);
+  const id = PAGES.includes(h) ? h : "overview";
+  PAGES.forEach(p => $(p).classList.toggle("on", p === id));
+  document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === `#${id}`));
+  if (id === "overview") fitStandings();
+}
+
+function badge(team) {
+  const t = (DATA.teams || {})[team];
+  if (!t) return "";
+  return `<span class="badge" style="background:${esc(t.color)};color:${esc(t.text_color)}">${esc(t.short)}</span>`;
+}
+// 부상은 아이콘 하나, 징계는 남은 결장 경기 수 (FPL 상태, 12/10 기준)
+// 골키퍼가 0골 0도움이면 골·도움 문구를 빼고, 아니면 그대로 표시
+function gaText(p) {
+  if (p.pos === "GKP" && p.goals + p.assists === 0) return "";
+  return ` · ${p.goals}골 ${p.assists}도움`;
+}
+// 아쉬운 이유: 포지션마다 기준이 다름
+function underLine(p) {
+  if (p.kind === "gk") return `기대보다 <span class="down">${(-p.prevented).toFixed(1)}골 더 실점</span>`;
+  if (p.kind === "def") return `<span class="down">수비 지표 하위권</span>`;
+  return `골+도움 ${p.goals + p.assists} / 기대 ${p.xgi.toFixed(1)} <span class="down">(${p.gap.toFixed(1)})</span>`;
+}
+function availBadge(p) {
+  if (!p.avail) return "";
+  if (p.avail.kind === "i") return ` <span class="inj-ic" title="부상" aria-label="부상">+</span>`;
+  return ` <span class="pill inj">${esc(p.avail.label)}</span>`;
+}
+const gradePill = p => p.score == null
+  ? `<span class="pill g-출전">출전 부족</span>`
+  : `<span class="pill g-${esc(p.grade)}">${p.score}점 · ${esc(p.grade)}</span>`;
+const kpiHtml = k => `<${k.href ? `a href="${k.href}"` : "div"} class="kpi ${k.cls || ""}"><div class="label">${k.label}</div><div class="value">${k.value}</div>${k.delta ? `<div class="delta">${k.delta}</div>` : ""}</${k.href ? "a" : "div"}>`;
+
+function moveBadge(from, to) {
+  const d = from - to;
+  if (d > 0) return `<span class="mv up">▲${d}</span>`;
+  if (d < 0) return `<span class="mv down">▼${-d}</span>`;
+  return `<span class="mv">–</span>`;
+}
+
+function renderKpis(team) {
+  const r = byTeam[team], need = DATA.needs[team][0], er = expRank[team], fight = isRelegationFight(r);
+  const rec = DATA.recruits[team], top = rec.list[0];
+  const bd = DATA.boxing_day.exp_pts[team];
+  const recKpi = top && (rec.mode === "player" || rec.changed)
+    ? {label: "추천 영입 1순위", value: esc(top.name), delta: `예상 승점 +${top.d_pts.toFixed(1)} · 1월 영입 제안 →`, href: "#january"}
+    : {label: "추천 영입 1순위", value: top ? esc(top.name) : "—", delta: "1월 영입 제안 →", href: "#january"};
+  $("kpis").innerHTML = [
+    {cls: "main", label: "예상 최종 순위", value: `${er}위`, delta: `현재 ${r.cur_rank}위 ${moveBadge(r.cur_rank, er)}`},
+    fight ? {label: "강등 확률", value: pctOrDash(r.p_releg), delta: `4위권 ${pctOrDash(r.p_top4)}`}
+          : {label: "4위권(챔스) 확률", value: pctOrDash(r.p_top4), delta: `우승 ${pctOrDash(r.p_title)}`},
+    {label: "박싱데이 구간 예상 승점", value: `${(bd ?? 0).toFixed(1)}점`, href: "#boxing-day"},
+    {label: "영입 1순위 포지션", value: POS_KO[need], href: "#january"},
+    recKpi,
+  ].map(kpiHtml).join("");
+}
+
+function renderInsight(team) {
+  const r = byTeam[team], er = expRank[team], need = DATA.needs[team][0], fight = isRelegationFight(r);
+  const head = fight
+    ? `<b>${ko(team)}</b>${eunNeun(KO[team] || team)} 현재 ${r.cur_rank}위, 시즌 끝 예상 ${er}위로 <b>강등 확률 ${pct(r.p_releg)}</b>입니다.`
+    : `<b>${ko(team)}</b>${eunNeun(KO[team] || team)} 현재 ${r.cur_rank}위, 시즌 끝 예상 ${er}위로 <b>4위권 확률 ${pct(r.p_top4)}</b>${r.p_title >= 0.05 ? `, 우승 확률 ${pct(r.p_title)}` : ""}입니다.`;
+  const rec = DATA.recruits[team], top = rec.list[0];
+  let body = ` 영입이 가장 필요한 곳은 <b>${POS_KO[need]}</b>입니다.`;
+  if (top && (rec.mode === "player" || rec.changed))
+    body += ` EPL 선수 중에서는 <b>${esc(top.name)}</b> 영입 시 예상 승점이 ${top.d_pts.toFixed(1)}점 늘어납니다.`;
+  $("insight").innerHTML = head + body + `<br><span class="cta-line">선수 평가와 1월 이적시장 제안 보기 →</span>`;
+}
+
+function renderStandings(team) {
+  // 팀을 바꿔도 순위표 스크롤 위치는 그대로 (내려서 누른 팀이 계속 보이도록)
+  const keep = $("standWrap").scrollTop || 0;
+  $("tableTitle").textContent = `예상 최종 순위표 — ${KO[DATA.table[0].team] || DATA.table[0].team} 우승 확률 ${pct(DATA.table[0].p_title)}`;
+  $("standings").innerHTML = DATA.table.map((r, i) => {
+    const rank = i + 1, zone = rank === 4 ? "zone-top4" : rank === 17 ? "zone-safe" : "";
+    return `<tr data-team="${esc(r.team)}" class="${r.team === team ? "sel" : ""} ${zone}">
+      <td>${rank}</td><td class="l">${badge(r.team)}${ko(r.team)}</td><td>${r.cur_rank}위 ${moveBadge(r.cur_rank, rank)}</td>
+      <td>${r.cur_pts}→${r.exp_pts.toFixed(0)}</td><td>${pctOrDash(r.p_title)}</td>
+      <td><span class="bar" style="width:${barW(r.p_top4)}px"></span>${pctOrDash(r.p_top4)}</td>
+      <td><span class="bar risk" style="width:${barW(r.p_releg)}px"></span>${pctOrDash(r.p_releg)}</td></tr>`;
+  }).join("");
+  document.querySelectorAll("#standings tr").forEach(tr => tr.addEventListener("click", () => selectTeam(tr.dataset.team)));
+  fitStandings();
+  $("standWrap").scrollTop = keep;
+}
+const VISIBLE_ROWS = 10;
+// 10위까지만 보이고 나머지는 스크롤. 숨겨진 페이지에서는 높이가 0이라 페이지가 보일 때 다시 잰다
+function fitStandings() {
+  const wrap = $("standWrap"), rows = wrap.querySelectorAll ? wrap.querySelectorAll("tbody tr") : [];
+  if (!rows.length || !wrap.clientHeight) return;
+  // 카드 높이를 10줄이 꽉 채우도록 줄 높이를 맞춘다 (11위부터는 스크롤)
+  const h = Math.max(26, Math.floor((wrap.clientHeight - wrap.querySelector("thead").offsetHeight) / VISIBLE_ROWS));
+  rows.forEach(tr => { tr.style.height = `${h}px`; });
+}
+
+function renderRankChart(team) {
+  const probs = byTeam[team].rank_probs.map(p => +(p * 100).toFixed(1));
+  const best = probs.indexOf(Math.max(...probs)) + 1;
+  $("rankTitle").textContent = `${KO[team] || team}, ${best}위로 끝날 확률이 가장 높음 (${Math.max(...probs).toFixed(0)}%)`;
+  if (!window.Chart) return;
+  const data = {labels: probs.map((_, i) => `${i + 1}`), datasets: [{data: probs, backgroundColor: probs.map((_, i) => i < 4 ? C.main : i >= 17 ? C.risk : C.gray), borderRadius: 4, maxBarThickness: 20}]};
+  if (rankChart) { rankChart.data = data; rankChart.update(); return; }
+  rankChart = new Chart($("rankChart"), {type: "bar", data, options: {maintainAspectRatio: false, animation: false,
+    plugins: {legend: {display: false}, tooltip: {callbacks: {title: i => `${i[0].label}위`, label: i => `확률 ${i.raw}%`}}},
+    scales: {x: {grid: {display: false}, title: {display: true, text: "최종 순위"}}, y: {beginAtZero: true, grid: {color: C.line}, ticks: {callback: v => `${v}%`}}}}});
+}
+
+function renderBoxingDay(team) {
+  const bd = DATA.boxing_day;
+  const rows = bd.matches.filter(m => m.home === team || m.away === team);
+  $("bdTitle").textContent = `박싱데이 구간 (${bd.rounds[0]}~${bd.rounds[1]}R) — ${KO[team] || team} 일정과 예측`;
+  let w3 = 0, d3 = 0, l3 = 0;
+  $("bdRows").innerHTML = rows.map(m => {
+    const home = m.home === team, opp = home ? m.away : m.home;
+    const w = home ? m.p_home : m.p_away, l = home ? m.p_away : m.p_home, d = m.p_draw;
+    w3 += w; d3 += d; l3 += l;
+    const sc = home ? m.score : [m.score[1], m.score[0]];
+    return `<tr><td class="l">${esc(m.kickoff)}</td><td class="l">${m.event}R</td><td class="l">${home ? "홈" : "원정"}</td><td class="l"><a class="opp" href="#boxing-day" data-team="${esc(opp)}" title="${ko(opp)}의 박싱데이 보기">${badge(opp)}${ko(opp)}</a></td>
+      <td class="l"><span class="wdl"><span style="width:${w * 100}%;background:${C.main}"></span><span style="width:${d * 100}%;background:${C.gray}"></span><span style="width:${l * 100}%;background:${C.risk}"></span></span>승 ${pct(w)} · 무 ${pct(d)} · 패 ${pct(l)}</td>
+      <td><b>${sc[0]}-${sc[1]}</b></td></tr>`;
+  }).join("") || '<tr><td class="l" colspan="6">이 구간에 남은 경기가 없습니다</td></tr>';
+  document.querySelectorAll("#bdRows .opp").forEach(a => a.addEventListener("click", e => { e.preventDefault(); selectTeam(a.dataset.team); }));
+  const all = Object.entries(bd.exp_pts).sort((a, b) => b[1] - a[1]);
+  const pos = all.findIndex(([t]) => t === team) + 1;
+  const bar = DATA.boxing_history.summary.champ_ppg_min, ppg = rows.length ? (bd.exp_pts[team] ?? 0) / rows.length : 0;
+  $("bdTiles").innerHTML = [
+    {cls: "main", label: "구간 예상 승점", value: `${(bd.exp_pts[team] ?? 0).toFixed(1)}점`, delta: `${rows.length}경기 · 승 ${w3.toFixed(1)} 무 ${d3.toFixed(1)} 패 ${l3.toFixed(1)} · 20팀 중 ${pos}번째`},
+    {label: "우승팀 기준선과 비교 (경기당 승점)", value: `${ppg.toFixed(2)} / ${bar.toFixed(2)}`,
+     delta: ppg >= bar ? "지난 5시즌 우승팀의 최저치 이상 — 우승 페이스" : `우승 페이스보다 경기당 ${(bar - ppg).toFixed(2)}점 부족`},
+  ].map(kpiHtml).join("");
+  renderBoxingOdds(team);
+}
+
+function renderBoxingOdds(team) {
+  const r = byTeam[team], o = DATA.boxing_odds[team].buckets;
+  // 팀 상황에 맞는 지표 하나: 우승 경쟁(우승 5% 이상) → 우승, 강등 싸움(10% 이상) → 강등, 그 밖 → 4위권
+  const [key, name] = r.p_title >= 0.05 ? ["p_title", "우승"] : isRelegationFight(r) ? ["p_releg", "강등"] : ["p_top4", "4위권"];
+  $("bdOddsTitle").textContent = `${KO[team] || team}, 이 5경기 승점에 따라 ${name} 확률이 이렇게 달라집니다`;
+  $("bdOddsHead").innerHTML = `<th class="l">구간 승점</th><th>가능성</th><th>${name} 확률</th><th class="l"></th>`;
+  // 가장 가능성 높은 구간 승점은 약하게 강조
+  const likely = o.reduce((a, b) => (b.share > a.share ? b : a), o[0]).label;
+  $("bdOdds").innerHTML = o.slice().reverse().map(b => b.share < 0.005
+    ? `<tr><td class="l">${esc(b.label)}</td><td>${pct(b.share)}</td><td colspan="2" class="l" style="color:var(--ink-3)">거의 나오지 않음</td></tr>`
+    : `<tr${b.label === likely ? ' class="likely"' : ""}><td class="l">${esc(b.label)}${b.label === likely ? ' <span class="pill mid">가장 유력</span>' : ""}</td><td>${pct(b.share)}</td><td><b>${pct(b[key])}</b></td>
+      <td class="l"><span class="bar${key === "p_releg" ? " risk" : ""}" style="width:${Math.round(b[key] * 300)}px"></span></td></tr>`).join("") +
+    `<tr style="color:var(--ink-3)"><td class="l">전체(순위표)</td><td></td><td>${pct(r[key])}</td><td></td></tr>`;
+}
+
+function renderPositions(team) {
+  const p = DATA.positions[team], top = DATA.needs[team][0];
+  $("posTitle").textContent = `${KO[team] || team}, 1월에 가장 먼저 채워야 할 자리는 ${POS_KO[top]}`;
+  // 20팀 중 순위 (1위 = 가장 좋음). 생산성은 공격 포지션은 높을수록, 수비는 기대실점이라 낮을수록 좋음
+  const rankOf = (k, field, higherBetter) => {
+    const vals = Object.values(DATA.positions).map(x => x[k][field]);
+    const v = p[k][field];
+    return 1 + vals.filter(x => higherBetter ? x > v : x < v).length;
+  };
+  const cell = n => `<td class="${n >= 15 ? "bad" : ""}">${n}위</td>`;
+  $("metrics").innerHTML = POS3.map(k => `<tr><td class="l">${POS_KO[k]}${k === top ? '<span class="tag">1순위</span>' : k === DATA.needs[team][1] ? '<span class="tag" style="background:var(--gray-soft);color:var(--ink-2)">2순위</span>' : ""}</td>
+    ${cell(rankOf(k, "prod90", k !== "DEF"))}${cell(rankOf(k, "top_share", false))}${cell(rankOf(k, "unavail_share", false))}${cell(rankOf(k, "age_w", false))}</tr>`).join("");
+  if (!window.Chart) return;
+  const data = {labels: POS3.map(k => POS_KO[k]), datasets: [{data: POS3.map(k => +p[k].need.toFixed(2)), backgroundColor: POS3.map(k => k === top ? C.risk : C.main), borderRadius: 4, maxBarThickness: 22}]};
+  if (posChart) { posChart.data = data; posChart.update(); return; }
+  posChart = new Chart($("posChart"), {type: "bar", data, options: {indexAxis: "y", maintainAspectRatio: false, animation: false,
+    plugins: {legend: {display: false}, tooltip: {callbacks: {label: i => `필요도 ${i.raw} (0 = 리그 평균)`}}},
+    scales: {x: {grid: {color: c => c.tick.value === 0 ? "#111827" : C.line}, suggestedMin: -1, suggestedMax: 1, title: {display: true, text: "← 여유   영입 필요도   영입 시급 →"}}, y: {grid: {display: false}, ticks: {autoSkip: false}}}}});
+}
+
+function renderRecruits(team, pos) {
+  const top = DATA.recruits[team], el = $("recruits");
+  const opts = [top.pos, ...Object.keys(top.others || {})];
+  if (!opts.includes(pos)) pos = top.pos;
+  const r = pos === top.pos ? top : top.others[pos], rank = opts.indexOf(pos) + 1;
+  // 영입이 필요한 포지션 탭: 누르면 그 포지션의 추천 후보
+  $("recTabs").innerHTML = opts.map((k, i) => `<button type="button" class="tab${k === pos ? " on" : ""}" data-pos="${k}">${POS_KO[k]} <small>${i + 1}순위</small></button>`).join("");
+  document.querySelectorAll("#recTabs .tab").forEach(b => b.addEventListener("click", () => renderRecruits(team, b.dataset.pos)));
+  const before = expRank[team];  // 기준 시뮬레이션 = 순위표 (공통 난수)
+  $("recCap").textContent = `${POS_KO[r.pos]} 영입 ${rank}순위 · 후보는 ${METRIC_KO[r.pos]} 순`;
+  // 대체·보완: 영입 선수가 지금 누구의 자리를 채우는지
+  const first = r.list[0];
+  if (r.mode === "player") {
+    const rep = r.replaced ? `<b>${esc(r.replaced.name)}</b>(${r.replaced.xgi90.toFixed(2)})` : "리그 하위 25% 수준 선수";
+    $("swapLine").innerHTML = `<b>대체·보완</b> 경기 시간 80%를 맡아 ${POS_KO[r.pos]}에서 공격 기여가 가장 낮은 ${rep}를 대신` +
+      (first && first.d_pts > 0 ? ` → ${esc(first.name)} 영입 시 <b>+${first.d_pts.toFixed(1)}점</b>` : "");
+  } else {
+    const wk = (DATA.weakest_def || {})[team];
+    const who = wk ? `만족도가 가장 낮은 <b>${esc(wk.name)}</b>(${wk.score}점)` : "가장 약한 수비수";
+    $("swapLine").innerHTML = `<b>대체·보완</b> ${who} 자리를 맡아 팀 수비를 리그 평균 수준으로` +
+      (r.changed && first ? ` → <b>+${first.d_pts.toFixed(1)}점</b>` : " → 이미 평균보다 좋아 효과 작음");
+  }
+  // 모든 팀·포지션이 같은 모양: 선수 · 지표 · 예상 순위 3칸, 후보가 3명보다 적으면 안내 줄
+  const effect = c => (r.mode === "player" || r.changed) && c.d_pts > 0
+    ? `${before}위 → <b>${whatifRank(team, c)}위</b> <span class="up">(+${c.d_pts.toFixed(1)}점)</span>`
+    : `${before}위 → ${before}위 <span class="cap">(–)</span>`;
+  const why = r.mode === "player"
+    ? "그 외 후보는 지금 선수보다 공격 기여(90분당 xG+xA)가 낮아 순위가 오르지 않음"
+    : "그 외 후보 없음 (출전 비중 80% 미만·450분 이상 조건)";
+  el.innerHTML = `<table><thead><tr><th class="l">선수</th><th>${METRIC_KO[r.pos]}</th><th>예상 순위 (승점)</th></tr></thead><tbody>` +
+    r.list.map(c => `<tr><td class="l">${badge(c.team)}<b>${esc(c.name)}</b></td><td>${["MID", "DEF"].includes(r.pos) ? `${c.metric.toFixed(0)}점` : c.metric.toFixed(2)}</td><td>${effect(c)}</td></tr>`).join("") +
+    (r.list.length < 3 ? `<tr class="norow"><td class="l cap" colspan="3">${r.list.length ? why : why.replace("그 외 후보는", "데려올 수 있는 후보가 모두").replace("그 외 후보 없음", "데려올 수 있는 후보 없음")}</td></tr>` : "") +
+    "</tbody></table>";
+  const w = DATA.whatif[team];
+  $("whatifLine").textContent = w && w.changed && pos === top.pos
+    ? ` · 가정: ${w.line === "attack" ? "공격력" : "수비력"}을 시즌 전체에서 리그 평균까지 올린다고 가정하면 예상 ${expRank[team]}위 → ${whatifRank(team, w)}위, 승점 ${byTeam[team].exp_pts.toFixed(1)} → ${w.exp_pts.toFixed(1)}`
+    : "";
+}
+
+function renderPlayers(team) {
+  const d = DATA.players[team], s = DATA.new_signings[team];
+  $("keyTitle").textContent = `${KO[team] || team} 핵심 선수`;
+  $("keyList").innerHTML = `<ul class="plain">${d.key.map(p => `<li><b>${esc(p.name)}</b>${availBadge(p)} (${POS_KO[p.pos]}) ${gradePill(p)} · FPL ${p.points}점${gaText(p)}</li>`).join("")}</ul>`;
+  $("underList").innerHTML = d.under.length
+    ? `<ul class="plain">${d.under.map(p => `<li><b>${esc(p.name)}</b>${availBadge(p)} (${POS_KO[p.pos]}) ${gradePill(p)} · ${underLine(p)}</li>`).join("")}</ul>`
+    : `<p class="cap">해당 선수 없음 — 기대만큼 활약하고 있습니다</p>`;
+  $("sigTitle").textContent = `여름 영입 ${s.count}명 평가`;
+  // 여름 영입 표는 항상 칸 안에서 스크롤 (페이지 길이는 그대로)
+  $("signings").className = "scrollbox";
+  $("signings").innerHTML = s.list.length
+    ? `<table><thead><tr><th class="l">선수</th><th class="l">포지션</th><th>출전</th><th>만족도</th></tr></thead><tbody>${s.list.map(t => `<tr><td class="l"><b>${esc(t.name)}</b>${availBadge(t)}</td><td class="l">${POS_KO[t.pos]}</td><td>${t.minutes.toLocaleString()}분</td><td>${gradePill(t)}</td></tr>`).join("")}</tbody></table>`
+    : `<p class="cap">여름 영입 선수가 없습니다</p>`;
+}
+
+// 모든 페이지 꼬리글의 '출처' 줄은 같은 문구
+function renderSources() {
+  const src = DATA.meta.source.replace(/^데이터:\s*/, "");
+  document.querySelectorAll(".src-line").forEach(e => { e.textContent = src; });
+}
+
+// 지난 3시즌 검증: 14라운드 시점에서 같은 방식으로 예측했을 때 적중 여부
+function renderValidation() {
+  const v = DATA.validation;
+  if (!v) { $("valCard").style.display = "none"; return; }
+  const short = s => s.slice(2);
+  const champ = r => r.title_hit
+    ? `<span class="tag good">적중</span> ${esc(KO[r.champion_actual] || r.champion_actual)}`
+    : `<span class="tag warn">놓침</span> ${esc(KO[r.champion_pred] || r.champion_pred)} 예측 → ${esc(KO[r.champion_actual] || r.champion_actual)}`;
+  const t = v.reduce((a, r) => ({title: a.title + r.title_hit, top4: a.top4 + r.top4_hit, rel: a.rel + r.releg_hit}), {title: 0, top4: 0, rel: 0});
+  $("valBody").innerHTML = `<table><thead><tr><th class="l">시즌</th><th class="l">우승</th><th>4위권</th><th>강등</th><th>평균 순위 오차</th></tr></thead><tbody>` +
+    v.map(r => `<tr><td class="l">${short(r.season)}</td><td class="l">${champ(r)}</td><td>${r.top4_hit}/4</td><td>${r.releg_hit}/3</td><td>±${r.mae.toFixed(1)}계단</td></tr>`).join("") +
+    `</tbody></table><p class="vsum">3시즌 합계 우승 ${t.title}/${v.length} · 4위권 ${t.top4}/${v.length * 4} · 강등 ${t.rel}/${v.length * 3} 적중 → 위·아래 큰 흐름은 맞고, 중위권은 몇 계단씩 흔들림</p>`;
+}
+
+function renderFooter() {
+  const m = DATA.meta;
+  $("subtitle").textContent = `${m.gameweek}라운드 기준`;
+  document.querySelectorAll(".n-sims").forEach(e => { e.textContent = m.n_sims.toLocaleString(); });
+  document.querySelectorAll(".n-sd").forEach(e => { e.textContent = Math.round(m.strength_sd * 100); });
+  renderSources();
+}
+
+function renderBoxingHistory() {
+  const h = DATA.boxing_history;
+  const a = DATA.after_boxing, ppg = Object.fromEntries(h.seasons.map(x => [x.season, x]));
+  $("bdHistTitle").textContent = `지난 ${a.summary.n}시즌 중 ${a.summary.kept}번, 박싱데이 직후 1위가 그대로 우승`;
+  $("bdHist").innerHTML = a.seasons.map(x => {
+    const res = x.kept
+      ? `<span class="tag good">그대로 우승</span>`
+      : `<span class="tag warn">역전 우승</span> 직후 ${x.champ_rank_after}위·${x.gap_after}점 차`;
+    const p = ppg[x.season];
+    return `<tr><td class="l">${esc(x.season)}</td><td class="l">${badge(x.leader)}${ko(x.leader)} <small>${x.leader_pts}점</small></td>
+      <td class="l">${badge(x.champion)}${ko(x.champion)}</td><td class="l">${res}</td>
+      <td><b>${p ? p.champ_ppg.toFixed(2) : "—"}</b>${p ? ` <small>(${p.champ_window_rank}위)</small>` : ""}</td></tr>`;
+  }).join("");
+}
+
+function selectTeam(team) {
+  $("team").value = team;
+  renderKpis(team); renderInsight(team); renderStandings(team); renderRankChart(team);
+  renderBoxingDay(team); renderPositions(team); renderRecruits(team); renderPlayers(team);
+}
+
+const sel = $("team");
+sel.innerHTML = DATA.table.map(r => `<option value="${esc(r.team)}">${ko(r.team)}</option>`).join("");
+sel.addEventListener("change", e => selectTeam(e.target.value));
+window.addEventListener("hashchange", route);
+window.addEventListener("resize", () => { if (location.hash.slice(1) === "overview" || !PAGES.includes(location.hash.slice(1))) fitStandings(); });
+renderFooter(); renderBoxingHistory();
+renderValidation();
+selectTeam(DATA.default_team);
+route();
+}
+</script>
+</body>
+</html>
